@@ -1,8 +1,8 @@
 name: Weekly Market Newsletter
 on:
   schedule:
-    - cron: '0 16 * * 0' # Every Sunday at 16:00 UTC
-  workflow_dispatch:
+    - cron: '0 16 * * 0'  # Automated: Every Sunday at 16:00 UTC
+  workflow_dispatch:      # Manual: Adds a "Run workflow" button in GitHub Actions
 
 jobs:
   generate_and_send:
@@ -16,16 +16,13 @@ jobs:
         with:
           python-version: '3.10'
 
-      - name: Install Gemini Library
+      - name: Install Dependencies
         run: pip install google-generativeai
 
-      - name: Generate Newsletter Content
-        id: generate
+      - name: Run Script
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-        run: |
-          # This runs your python script and saves output to newsletter.md
-          python newsletter.py 
+        run: python newsletter.py
 
       - name: Send Email
         uses: dawidd6/action-send-mail@v3
@@ -34,8 +31,8 @@ jobs:
           server_port: 465
           username: ${{ secrets.EMAIL_USERNAME }}
           password: ${{ secrets.EMAIL_PASSWORD }}
-          subject: "📊 Your Weekly Market Report"
-          to: ${{ secrets.EMAIL_USERNAME }} # Sends it to yourself
-          from: "Gemini AI Assistant"
-          convert_markdown: true # Converts Gemini's Markdown to HTML
+          subject: "📊 Weekly Market Report: ${{ github.run_id }}"
+          to: ${{ secrets.EMAIL_USERNAME }}
+          from: "Gemini Market Bot"
+          convert_markdown: true
           html_body: file://weekly_newsletter.md
