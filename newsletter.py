@@ -20,7 +20,7 @@ I am writing an investment newsletter for the week ending Feb 8, 2026.
 Please provide:
 1. **Market Summary**: A quick recap of US and Canadian markets.
 2. **My Portfolio**: Check for any specific news, earnings, or major price moves for these tickers: {stocks_query}.
-3. **Recommendations**: 3 stocks showing strong momentum this week (include the stock name and current price).
+3. **Recommendations**: the top 3 stocks showing the most momentum this week (include the stock name and current price).
 
 Format as a clean Markdown newsletter with bold headings and bullet points.
 """
