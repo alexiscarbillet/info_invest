@@ -1,6 +1,6 @@
 import os
 from datetime import datetime
-import google.generativeai as genai
+import google.genai as genai
 
 # Initialize Gemini
 # Note: Using 'gemini-2.0-flash' which is the stable model for Feb 2026
