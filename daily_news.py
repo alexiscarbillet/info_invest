@@ -1,6 +1,6 @@
 import os
 from datetime import datetime
-import google.generativeai as genai
+import google.genai as genai
 
 genai.configure(api_key=os.environ["GEMINI_API_KEY"])
 model = genai.GenerativeModel('gemini-2.0-flash')
