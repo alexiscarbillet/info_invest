@@ -2,7 +2,7 @@ import os
 from datetime import datetime
 import google.genai as genai
 
-genai.configure(api_key=os.environ["GEMINI_API_KEY"])
+genai.Client(api_key=os.environ["GEMINI_API_KEY"])
 model = genai.GenerativeModel('gemini-2.0-flash')
 
 today = datetime.now().strftime("%B %d, %Y")
