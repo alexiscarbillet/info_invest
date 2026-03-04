@@ -28,7 +28,7 @@ jobs:
           max_attempts: 5
           # Wait 1800 seconds (30 minutes) between retries
           retry_wait_seconds: 1800
-          command: python daily_news.py
+          command: python cloud_news.py
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
 
