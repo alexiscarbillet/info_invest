@@ -10,11 +10,14 @@ today = datetime.now().strftime("%B %d, %Y")
 
 prompt = f"""
 Today is {today}. You are a Canadian news editor. 
-Provide a concise daily briefing of the top 5 most important news stories in Canada for today.
+Provide a concise daily briefing of the top 3 most important news stories in Canada for today.
 
 Include:
 1. **National Headlines**: Major political or social events
 2. **Economy & Business**: Key moves
+3. **Health & Science**: Significant developments
+
+Also include 2 noteworthy stories happening in the world that could impact Canada.
 
 Format the output in clean Markdown with bold headers and brief summaries for each point. 
 Do not use generic templates; provide specific facts from today's news.

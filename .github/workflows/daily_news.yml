@@ -1,7 +1,9 @@
 name: Daily Canada News
 on:
   schedule:
-    - cron: '0 12 * * *'  # Runs every day at 12:00 UTC
+    # 5:00 AM EST is 10:00 AM UTC (Standard Time) or 9:00 AM UTC (Daylight Savings)
+    # Using 10:00 UTC to safely hit early morning in Canada
+    - cron: '0 10 * * *'  
   workflow_dispatch:
 
 jobs:
@@ -19,12 +21,19 @@ jobs:
       - name: Install Dependencies
         run: pip install google-genai
 
-      - name: Run Daily Script
+      - name: Run Daily Script with Retry
+        uses: nick-fields/retry@v3
+        with:
+          timeout_minutes: 10
+          max_attempts: 5
+          # Wait 1800 seconds (30 minutes) between retries
+          retry_wait_seconds: 1800
+          command: python daily_news.py
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-        run: python daily_news.py
 
       - name: Send Email
+        if: success() # Only runs if the script eventually succeeds
         uses: dawidd6/action-send-mail@v3
         with:
           server_address: smtp.gmail.com
