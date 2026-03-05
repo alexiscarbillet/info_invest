@@ -1,14 +1,15 @@
-name: Daily Canada News
+name: Twice-Weekly Cloud Deep Dive
 on:
   schedule:
-    # 5:00 AM EST is 10:00 AM UTC (Standard Time) or 9:00 AM UTC (Daylight Savings)
-    # Using 10:00 UTC to safely hit early morning in Canada
-    - cron: '0 10 * * *'  
+    # Runs at 10:00 UTC (5:00 AM EST) every Monday (1) and Thursday (4)
+    - cron: '0 10 * * 1,4'  
   workflow_dispatch:
 
 jobs:
-  send_daily_news:
+  newsletter:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write # Crucial for saving the history back to the repo
     steps:
       - name: Checkout Repo
         uses: actions/checkout@v4
@@ -21,27 +22,32 @@ jobs:
       - name: Install Dependencies
         run: pip install google-genai
 
-      - name: Run Daily Script with Retry
+      - name: Run Generator with Retry
         uses: nick-fields/retry@v3
         with:
-          timeout_minutes: 10
-          max_attempts: 5
-          # Wait 1800 seconds (30 minutes) between retries
-          retry_wait_seconds: 1800
-          command: python cloud_news.py
+          timeout_minutes: 5
+          max_attempts: 3
+          retry_wait_seconds: 300 # 5 minute wait if Gemini hits a 429
+          command: python generate_cloud_news.py
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
 
+      - name: Commit & Push History
+        # Only commit if the file actually changed
+        uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: "Update Cloud History: Added latest topic"
+          file_pattern: 'history.txt'
+
       - name: Send Email
-        if: success() # Only runs if the script eventually succeeds
         uses: dawidd6/action-send-mail@v3
         with:
           server_address: smtp.gmail.com
           server_port: 465
           username: ${{ secrets.EMAIL_USERNAME }}
           password: ${{ secrets.EMAIL_PASSWORD }}
-          subject: "🇨🇦 Daily Canada Briefing: ${{ github.run_id }}"
+          subject: "☁️ Bi-Weekly Cloud Deep Dive"
           to: ${{ secrets.EMAIL_USERNAME }}
-          from: "Gemini Canada News"
+          from: "Gemini Cloud Reporter"
           convert_markdown: true
           html_body: file://newsletter.md
