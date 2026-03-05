@@ -44,4 +44,4 @@ jobs:
           to: ${{ secrets.EMAIL_USERNAME }}
           from: "Gemini Canada News"
           convert_markdown: true
-          html_body: file://daily_canada_news.md
+          html_body: file://newsletter.md
