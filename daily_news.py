@@ -14,7 +14,7 @@ Provide a concise daily briefing of the top 3 most important news stories in Can
 
 Include:
 1. **National Headlines**: Major political or social events
-2. **Economy & Business**: Key moves
+2. **Economy & Business**: Key economic developments, market trends, or significant business news
 3. **Health & Science**: Significant developments
 
 Also include 2 noteworthy stories happening in the world that could impact Canada.
