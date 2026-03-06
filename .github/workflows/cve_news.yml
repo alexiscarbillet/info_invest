@@ -1,7 +1,7 @@
 name: Weekly CVE Security Alert
 on:
   schedule:
-    - cron: '0 10 * * 2'  # Every Tuesday at 10:00 UTC (5:00 AM EST)
+    - cron: '0 7 * * 2'  # Every Tuesday at 10:00 UTC (5:00 AM EST)
   workflow_dispatch:
 
 jobs:
