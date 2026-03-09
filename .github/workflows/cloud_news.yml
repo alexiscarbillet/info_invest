@@ -28,7 +28,7 @@ jobs:
           timeout_minutes: 5
           max_attempts: 3
           retry_wait_seconds: 300 # 5 minute wait if Gemini hits a 429
-          command: python generate_cloud_news.py
+          command: python generate_cloud.py
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
 
