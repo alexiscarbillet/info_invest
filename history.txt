@@ -1,1 +1,1 @@
-Newsletter History
+Newsletter History- AWS SQS (Simple Queue Service)
