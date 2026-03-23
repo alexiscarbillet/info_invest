@@ -1,3 +1,4 @@
 Newsletter History- AWS SQS (Simple Queue Service)
 - Azure Azure Container Apps
 - GCP Cloud Functions
+- AWS EC2 Auto Scaling
