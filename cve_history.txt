@@ -1,1 +1,2 @@
 Newsletter cve history- Historical-Update-2026-03-17 (Processed: 2026-03-17)
+- CVE-2026-4258 (Processed: 2026-03-24)
