@@ -1,2 +1,3 @@
 Newsletter electricity history- Capacitors: The Tiny Energy Reservoirs (2026-03-14)
 - Diodes: The One-Way Street for Electricity (2026-03-21)
+- Transistors: The Amplifying Switch (2026-03-28)
