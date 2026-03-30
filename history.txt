@@ -3,3 +3,4 @@ Newsletter History- AWS SQS (Simple Queue Service)
 - GCP Cloud Functions
 - AWS EC2 Auto Scaling
 - AWS CloudWatch
+- GCP Cloud Spanner
