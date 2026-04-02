@@ -4,3 +4,4 @@ Newsletter History- AWS SQS (Simple Queue Service)
 - AWS EC2 Auto Scaling
 - AWS CloudWatch
 - GCP Cloud Spanner
+- Azure Azure Kubernetes Service (AKS)
