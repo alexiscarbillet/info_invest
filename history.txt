@@ -5,3 +5,4 @@ Newsletter History- AWS SQS (Simple Queue Service)
 - AWS CloudWatch
 - GCP Cloud Spanner
 - Azure Azure Kubernetes Service (AKS)
+- AWS Lambda
