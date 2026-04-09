@@ -6,3 +6,4 @@ Newsletter History- AWS SQS (Simple Queue Service)
 - GCP Cloud Spanner
 - Azure Azure Kubernetes Service (AKS)
 - AWS Lambda
+- GCP Cloud Run
