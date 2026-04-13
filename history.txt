@@ -7,3 +7,4 @@ Newsletter History- AWS SQS (Simple Queue Service)
 - Azure Azure Kubernetes Service (AKS)
 - AWS Lambda
 - GCP Cloud Run
+- AWS API Gateway
