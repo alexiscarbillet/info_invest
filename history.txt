@@ -8,3 +8,4 @@ Newsletter History- AWS SQS (Simple Queue Service)
 - AWS Lambda
 - GCP Cloud Run
 - AWS API Gateway
+- Azure Cosmos DB
