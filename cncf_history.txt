@@ -4,3 +4,4 @@ Newsletter CNCF History- Linkerd | 2026-03-11
 - Kubernetes | 2026-04-01
 - etcd | 2026-04-08
 - Helm | 2026-04-15
+- Falco | 2026-04-22
