@@ -10,3 +10,4 @@ Newsletter History- AWS SQS (Simple Queue Service)
 - AWS API Gateway
 - Azure Cosmos DB
 - GCP Cloud Storage
+- AWS Elastic Beanstalk
