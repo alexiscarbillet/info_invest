@@ -12,3 +12,4 @@ Newsletter History- AWS SQS (Simple Queue Service)
 - GCP Cloud Storage
 - AWS Elastic Beanstalk
 - AWS Step Functions
+- Azure Azure Synapse Analytics
