@@ -6,3 +6,4 @@ Newsletter electricity history- Capacitors: The Tiny Energy Reservoirs (2026-03-
 - Logic Gates: The Foundation of Digital Computation (2026-04-18)
 - Voltage Regulators: Keeping the Power Steady (2026-04-25)
 - MOSFETs: The Field-Effect Workhorse (2026-05-02)
+- Microcontrollers: The Brains of Embedded Systems (2026-05-09)
