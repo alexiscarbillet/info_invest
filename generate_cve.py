@@ -69,7 +69,7 @@ INSTRUCTIONS:
 """
 
 # 4. Generate and Defensive Parsing
-response = client.models.generate_content(model="gemini-3.0-flash", contents=prompt)
+response = client.models.generate_content(model="gemini-3-flash-preview", contents=prompt)
 raw_text = response.text
 lines = raw_text.strip().split('\n')
 
