@@ -23,9 +23,7 @@ Today is {today}. You are a senior investment analyst writing a weekly newslette
 Your goal is to provide actual facts, prices, and news for the week ending today.
 
 1. **Market Summary**: 
-   - Discuss the Dow Jones Industrial Average hitting the historic 50,000 milestone (closed at 50,115.67 on Feb 6).
-   - Report on the S&P/TSX Composite (Canada) record highs (closed around 32,470 - 33,000).
-   - Explain the "Friday Rebound" that followed the mid-week tech sell-off.
+   - Discuss the health of the market for a beginner in finance
 
 2. **My Portfolio Analysis**: 
    - Provide the current price and a news update for these tickers: {stocks_query}.
@@ -42,7 +40,7 @@ DO NOT use placeholders like '[Insert Price]'; use real data.
 # 5. Generate and Save using the new SDK syntax
 try:
     response = client.models.generate_content(
-        model='gemini-2.0-flash',
+        model='gemini-3.0-flash',
         contents=prompt
     )
     
