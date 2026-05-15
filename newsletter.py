@@ -40,7 +40,7 @@ DO NOT use placeholders like '[Insert Price]'; use real data.
 # 5. Generate and Save using the new SDK syntax
 try:
     response = client.models.generate_content(
-        model='gemini-3.0-flash',
+        model='gemini-3-flash-preview',
         contents=prompt
     )
     

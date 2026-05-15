@@ -30,7 +30,7 @@ REQUIREMENTS:
 
 # 3. Generate Content
 response = client.models.generate_content(
-    model="gemini-3.0-flash", 
+    model="gemini-3-flash-preview", 
     contents=prompt
 )
 raw_text = response.text
