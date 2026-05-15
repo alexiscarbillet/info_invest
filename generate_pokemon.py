@@ -72,7 +72,7 @@ Include specific prices, percentages, and timelines where applicable.
 """
 
 # 4. Generate and Save
-response = client.models.generate_content(model="gemini-3.0-flash", contents=prompt)
+response = client.models.generate_content(model="gemini-3-flash-preview", contents=prompt)
 raw_text = response.text
 
 with open("pokemon_report.md", "w") as f:
