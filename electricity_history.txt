@@ -7,3 +7,4 @@ Newsletter electricity history- Capacitors: The Tiny Energy Reservoirs (2026-03-
 - Voltage Regulators: Keeping the Power Steady (2026-04-25)
 - MOSFETs: The Field-Effect Workhorse (2026-05-02)
 - Microcontrollers: The Brains of Embedded Systems (2026-05-09)
+- Crystal Oscillators: The Heartbeat of Electronics (2026-05-16) (2026-05-16)
