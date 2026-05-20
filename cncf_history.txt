@@ -6,3 +6,4 @@ Newsletter CNCF History- Linkerd | 2026-03-11
 - Helm | 2026-04-15
 - Falco | 2026-04-22
 - CoreDNS | 2026-05-06
+- Cilium | 2026-05-20
