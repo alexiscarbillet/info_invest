@@ -2,7 +2,7 @@ name: Twice-Weekly Cloud Deep Dive
 on:
   schedule:
     # Runs at 10:00 UTC (5:00 AM EST) every Monday (1) and Thursday (4)
-    - cron: '0 7 * * 1,4'  
+    - cron: '0 7 * * 1'  
   workflow_dispatch:
 
 jobs:
