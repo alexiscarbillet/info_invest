@@ -15,3 +15,4 @@ Newsletter History- AWS SQS (Simple Queue Service)
 - Azure Azure Synapse Analytics
 - AWS EventBridge
 - GCP BigQuery
+- AWS DynamoDB
