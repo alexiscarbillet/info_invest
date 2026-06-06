@@ -10,3 +10,4 @@ Newsletter electricity history- Capacitors: The Tiny Energy Reservoirs (2026-03-
 - Crystal Oscillators: The Heartbeat of Electronics (2026-05-16) (2026-05-16)
 - The 555 Timer IC: The Swiss Army Knife of Timing (2026-05-23)
 - Analog-to-Digital Converters (ADCs): Bridging the Physical and Digital Worlds (2026-05-30) (2026-05-30)
+- Pulse Width Modulation (PWM) – The Art of "Faking" Analog (2026-06-06)
