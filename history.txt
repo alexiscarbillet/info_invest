@@ -14,3 +14,5 @@ Newsletter History- AWS SQS (Simple Queue Service)
 - AWS Step Functions
 - Azure Azure Synapse Analytics
 - AWS EventBridge
+- GCP BigQuery
+- AWS DynamoDB
