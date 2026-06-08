@@ -16,3 +16,4 @@ Newsletter History- AWS SQS (Simple Queue Service)
 - AWS EventBridge
 - GCP BigQuery
 - AWS DynamoDB
+- Azure Service Bus
