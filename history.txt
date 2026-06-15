@@ -17,3 +17,4 @@ Newsletter History- AWS SQS (Simple Queue Service)
 - GCP BigQuery
 - AWS DynamoDB
 - Azure Service Bus
+- AWS Amazon Aurora
