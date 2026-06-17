@@ -9,3 +9,4 @@ Newsletter CNCF History- Linkerd | 2026-03-11
 - Cilium | 2026-05-20
 - Crossplane | 2026-05-27
 - KEDA (Kubernetes Event-driven Autoscaling) | 2026-06-03
+- OpenTelemetry | 2026-06-17
