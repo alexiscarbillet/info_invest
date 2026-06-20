@@ -12,3 +12,4 @@ Newsletter electricity history- Capacitors: The Tiny Energy Reservoirs (2026-03-
 - Analog-to-Digital Converters (ADCs): Bridging the Physical and Digital Worlds (2026-05-30) (2026-05-30)
 - Pulse Width Modulation (PWM) – The Art of "Faking" Analog (2026-06-06)
 - Relays – The Bridge Between Two Worlds (2026-06-13)
+- Transformers – Scaling Voltage and Protecting Circuits (2026-06-20)
