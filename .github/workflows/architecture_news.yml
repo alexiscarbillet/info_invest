@@ -1,4 +1,4 @@
-name: Weekly CVE Security Alert
+name: Weekly IT architecture example
 on:
   schedule:
     - cron: '0 17 * * 4'  # Every Thursday at 17:00 UTC (14:00 EST)
@@ -21,7 +21,7 @@ jobs:
       - name: Install Dependencies
         run: pip install google-genai requests
 
-      - name: Fetch and Generate CVE Report
+      - name: Fetch and Generate Architecture example 
         uses: nick-fields/retry@v3
         with:
           timeout_minutes: 5
