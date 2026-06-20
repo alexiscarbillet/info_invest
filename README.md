@@ -1,21 +1,14 @@
-# Newsletter
-
-## Recap week
-
-| Day | Primary Topic | Secondary Topic | Focus / Source |
-| :--- | :--- | :--- | :--- |
-| **Monday** | Cloud Deep Dive | None | AWS/GCP/Azure services and logic. |
-| **Tuesday** | Security & CVEs | None | New vulnerabilities via NIST API. |
-| **Tuesday** | AI models | None | AI tech, models, etc. |
-| **Wednesday** | CNCF Projects | None | Kubernetes & Cloud-Native ecosystem. |
-| **Thursday** | Crypto | None | Crypto news. |
-| **Thursday** | Cloud Architcture | None | Cloud architecture scenarios. |
-| **Friday** | Hardware 101 | None | CPUs, GPUs, and beginner concepts. |
-| **Saturday** | Electricity 101 | None | Summary of the week's tech learning. |
-| **Sunday** | Finance & Markets | None | TSX/S&P 500 trends and econ basics. |
-
-## Recap monthly
-
-| Day | Primary Topic | Secondary Topic | Focus / Source |
-| :--- | :--- | :--- | :--- |
-| **1st** | Pokemon | None | Booster value. |
+## Weekly Recap
+| Day | Topic | Focus / Source |
+|---|---|---|
+| **Mon** | Cloud Deep Dive | AWS, GCP, and Azure services / core logic. |
+| **Tue** | Security & AI | NIST API vulnerabilities **//** AI tech, models, & structures. |
+| **Wed** | CNCF Projects | Kubernetes & the Cloud-Native ecosystem. |
+| **Thu** | Crypto & Cloud Arch | Market news **//** Practical architectural scenarios. |
+| **Fri** | Hardware 101 | CPUs, GPUs, and infrastructure fundamentals. |
+| **Sat** | Electricity 101 | Weekly aggregation of foundational tech learning. |
+| **Sun** | Finance & Markets | TSX / S&P 500 macro trends & economic basics. |
+## Monthly Recap
+| Day | Topic | Focus / Source |
+|---|---|---|
+| **1st** | Pokémon | Live tracking of TCG booster pack financial values. |
