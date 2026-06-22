@@ -18,3 +18,4 @@ Newsletter History- AWS SQS (Simple Queue Service)
 - AWS DynamoDB
 - Azure Service Bus
 - AWS Amazon Aurora
+- Azure Azure Key Vault
