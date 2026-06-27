@@ -25,17 +25,32 @@ You are an elite Senior AI Research & Deep Learning Architect.
 HISTORY OF PREVIOUSLY DISCUSSED AI ARCHITECTURE TOPICS:
 {history_content}
 
-YOUR TASK:
-1. First, invent a realistic, highly technical business or engineering scenario that requires a modern Deep Learning or Large Language Model (LLM) architecture. 
-   - It must be distinct from topics in the history log.
-   - It should focus on complex AI constraints: choosing specific neural network layers (Transformers, CNNs, RNNs), optimizers (AdamW, Adafactor, SGD), model scaling, real-time inference vs. batch training, LLM context windows, or advanced paradigms like Agents (ReAct, Plan-and-Execute) and Vector Databases (HNSW, IVF-Flat indexing).
+TARGET FOCUS AREA:
+[Insert specific component here, e.g., "AdamW vs. Adafactor optimizers", "HNSW vs. IVF-Flat vector indexing", "FlashAttention layers", or "Mixture of Experts (MoE) routing"]
 
-2. Design the end-to-end AI/ML architecture for this invented scenario.
+YOUR TASK:
+1. First, invent a realistic, highly technical business or engineering scenario where the choice of the TARGET FOCUS AREA is critical to the system's success or failure. 
+   - It must be distinct from topics in the history log.
+   - It should highlight deep engineering constraints (e.g., memory bottlenecks, convergence speed, latency, or scale).
+
+2. Provide a deep-dive architectural analysis of the TARGET FOCUS AREA within this scenario.
 
 OUTPUT FORMAT REQUIREMENTS:
-- On the very first line, provide a unique tracking ID format: "ARCH_ID: [Short-Unique-Name]" (e.g., ARCH_ID: Agentic-RAG-HNSW). No asterisks on this line.
-- On the second line, provide the scenario description format: "SCENARIO: [1-2 sentences describing the AI challenge]"
-- Below that, provide the full structural Markdown report (Executive Summary, Neural Network/Model Strategy, Component Breakdown, Data & Vector Flow, and Trade-offs).
+- On the very first line, provide a unique tracking ID format: "ARCH_ID: [Short-Unique-Name]" (e.g., ARCH_ID: Optimizer-DeepDive-AdamW). No asterisks on this line.
+- On the second line, provide the scenario description format: "SCENARIO: [1-2 sentences describing the specific technical challenge]"
+- Below that, provide the full structural Markdown report using the following sections:
+  
+  ## Executive Summary
+  A brief overview of the scenario and why this specific technology choice is pivotal.
+  
+  ## Deep Dive: [Name of Target Focus Area]
+  Technical explanation of how this component operates in the context of the architecture.
+  
+  ## Pros & Cons Matrix
+  A detailed breakdown (ideally using a Markdown table or clear bullet points) of the advantages and disadvantages of this component/approach under these engineering constraints.
+  
+  ## Production Use Cases (When to Use vs. When to Avoid)
+  Concrete examples of alternative scenarios where this specific technology excels, and specific anti-patterns or conditions where an architect should choose a different approach.
 """
 
 # 3. Generate and Defensive Parsing
