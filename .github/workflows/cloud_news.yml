@@ -22,22 +22,21 @@ jobs:
       - name: Install Dependencies
         run: pip install google-genai
 
-      - name: Run Generator with Retry
+      - name: Generate Cloud Report
         uses: nick-fields/retry@v3
         with:
           timeout_minutes: 5
           max_attempts: 3
-          retry_wait_seconds: 300 # 5 minute wait if Gemini hits a 429
-          command: python generate_cloud.py
+          retry_wait_seconds: 300
+          command: python cli.py cloud
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
 
-      - name: Commit & Push History
-        # Only commit if the file actually changed
+      - name: Commit Cloud Report
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
-          commit_message: "Update Cloud History: Added latest topic"
-          file_pattern: 'history.txt'
+          commit_message: "Update Cloud Report"
+          file_pattern: 'cloud_report.md'
 
       - name: Send Email
         uses: dawidd6/action-send-mail@v3

@@ -1,29 +1,26 @@
+"""
+AI & Deep Learning Architecture Generator
+"""
+
 import os
 import datetime
-import requests
-import json
-from google import genai
+from .base import BaseGenerator
 
-# Configuration
-client = genai.Client(api_key=os.environ["GEMINI_API_KEY"])
-# MODIFIED: Changed history path to ai_history.txt
-HISTORY_PATH = "ai_history.txt"
-REPORT_PATH = "architecture_report.md"
 
-# 1. Load History
-if not os.path.exists(HISTORY_PATH):
-    with open(HISTORY_PATH, "w") as f: 
-        f.write("AI & Deep Learning History Log:\n")
-
-with open(HISTORY_PATH, "r") as f:
-    history_content = f.read()
-
-# 2. Formulate the Architect Prompt (Refocused on Deep Learning & LLM Ecosystems)
-prompt = f"""
+class AIGenerator(BaseGenerator):
+    """Generate AI & Deep Learning architecture deep dives."""
+    
+    def __init__(self):
+        super().__init__(topic="ai")
+        self.report_path = os.path.join(os.path.dirname(os.path.dirname(__file__)), "ai_report.md")
+    
+    def create_prompt(self, history: str) -> str:
+        """Create the AI architecture prompt."""
+        return f"""
 You are an elite Senior Deep Learning and Infrastructure Architect.
 
 HISTORY OF PREVIOUSLY DISCUSSED ARCHITECTURES:
-{history_content}
+{history}
 
 TARGET FOCUS AREA:
 [Insert specific model, layer type, or vector database technology here, e.g., "Transformer Cross-Attention layers", "Mamba/State Space Models (SSMs)", "Pinecone's storage-compute separation", "Milvus segment-based architecture", or "RoPE (Rotary Position Embeddings)"]
@@ -51,39 +48,44 @@ OUTPUT FORMAT REQUIREMENTS:
   ## Ideal Production Deployments (When to Choose)
   Concrete engineering scenarios where this specific model, layer, or database architecture is the perfect tool for the job.
 """
+    
+    def extract_tracking_id(self, response_text: str) -> str:
+        """Extract TECH_ID from response."""
+        lines = response_text.strip().split('\n')
+        for line in lines:
+            if "TECH_ID" in line.upper():
+                return line.replace("TECH_ID:", "").replace("TECH_ID", "").replace("*", "").strip()
+        return f"Dynamic-AI-{datetime.date.today()}"
+    
+    def extract_definition(self, response_text: str) -> str:
+        """Extract DEFINITION from response."""
+        lines = response_text.strip().split('\n')
+        for line in lines:
+            if "DEFINITION" in line.upper():
+                return line.replace("DEFINITION:", "").replace("DEFINITION", "").replace("*", "").strip()
+        return "AI/ML architecture component."
+    
+    def process_response(self, response_text: str):
+        """Process and save the AI response."""
+        tracking_id = self.extract_tracking_id(response_text)
+        definition = self.extract_definition(response_text)
+        
+        # Save to history
+        entry = f"- {tracking_id} | {definition[:80]}... (Date: {datetime.date.today()})"
+        self.save_entry(entry)
+        
+        # Save full report
+        with open(self.report_path, "w") as f:
+            f.write(f"# AI Architecture Deep Dive: {tracking_id}\n")
+            f.write(f"**Generated:** {datetime.date.today()}\n\n")
+            f.write(response_text)
 
-# 3. Generate and Defensive Parsing
-response = client.models.generate_content(model="gemini-3-flash-preview", contents=prompt)
-raw_text = response.text
-lines = raw_text.strip().split('\n')
 
-# Find the ARCH_ID and SCENARIO lines safely
-arch_id_line = next((l for l in lines if "ARCH_ID" in l.upper()), None)
-scenario_line = next((l for l in lines if "SCENARIO" in l.upper()), None)
+def generate_ai():
+    """Generate AI architecture report."""
+    generator = AIGenerator()
+    generator.generate()
 
-# Extract Architecture ID
-if arch_id_line:
-    arch_id = arch_id_line.replace("ARCH_ID:", "").replace("ARCH_ID", "").replace("*", "").strip()
-else:
-    arch_id = f"Dynamic-AI-Arch-{datetime.date.today()}"
 
-# Extract Scenario for local logging
-if scenario_line:
-    scenario_text = scenario_line.replace("SCENARIO:", "").replace("SCENARIO", "").replace("*", "").strip()
-else:
-    scenario_text = "Dynamically generated AI scenario by Gemini."
-
-# Clean up the report body (remove the parser metadata lines)
-report_body = "\n".join([l for l in lines if l != arch_id_line and l != scenario_line]).strip()
-
-# 4. Save Results
-with open(HISTORY_PATH, "a") as f:
-    f.write(f"- {arch_id} | Scenario: {scenario_text[:60]}... (Processed: {datetime.date.today()})\n")
-
-with open(REPORT_PATH, "w") as f:
-    f.write(f"# AI Architecture Design: {arch_id}\n")
-    f.write(f"**Generated on:** {datetime.date.today()}\n\n")
-    f.write(f"## Generated AI Scenario\n>{scenario_text}\n\n")
-    f.write(report_body)
-
-print(f"Successfully dreamed up an AI scenario and generated an AI architecture report for: {arch_id}")
+if __name__ == "__main__":
+    generate_ai()

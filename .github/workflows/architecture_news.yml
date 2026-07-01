@@ -21,20 +21,20 @@ jobs:
       - name: Install Dependencies
         run: pip install google-genai requests
 
-      - name: Fetch and Generate Architecture example 
+      - name: Generate Architecture Report
         uses: nick-fields/retry@v3
         with:
           timeout_minutes: 5
           max_attempts: 3
-          command: python generate_architecture.py
+          command: python cli.py architecture
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
 
-      - name: Commit History
+      - name: Commit Architecture Report
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
-          commit_message: "Update Architecture History"
-          file_pattern: 'architecture_history.txt'
+          commit_message: "Update Architecture Report"
+          file_pattern: 'architecture_report.md'
 
       - name: Send Email
         uses: dawidd6/action-send-mail@v3
