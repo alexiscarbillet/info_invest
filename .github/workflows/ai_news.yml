@@ -1,7 +1,7 @@
 name: Weekly AI
 on:
   schedule:
-    - cron: '0 17 * * 2'  # Every Thursday at 17:00 UTC (14:00 EST)
+    - cron: '0 17 * * 2'  # Every Tuesday at 17:00 UTC (14:00 EST)
   workflow_dispatch:
 
 jobs:
