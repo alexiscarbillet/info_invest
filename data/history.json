@@ -1,0 +1,146 @@
+{
+  "ai": {
+    "entries": [
+      "history for ai newsletter"
+    ],
+    "created_at": "2026-07-01T10:06:13.138434",
+    "updated_at": "2026-07-01T10:06:13.138751",
+    "migrated_from": "ai_history.txt",
+    "entry_count": 1
+  },
+  "architecture": {
+    "entries": [
+      "Sovereign-Genomic-Vault | Scenario: A global biotechnology consortium requires a platform to sto... (Processed: 2026-06-11)",
+      "Edge-Neural-Logistics | Scenario: A global logistics leader requires a real-time command-and-c... (Processed: 2026-06-18)",
+      "Federated-Med-Intelligence | Scenario: A global oncology research network requires a distributed ma... (Processed: 2026-06-25)"
+    ],
+    "created_at": "2026-07-01T10:06:13.140454",
+    "updated_at": "2026-07-01T10:06:13.140465",
+    "migrated_from": "architecture_history.txt",
+    "entry_count": 3
+  },
+  "cloud": {
+    "entries": [
+      "Newsletter History- AWS SQS (Simple Queue Service)",
+      "Azure Azure Container Apps",
+      "GCP Cloud Functions",
+      "AWS EC2 Auto Scaling",
+      "AWS CloudWatch",
+      "GCP Cloud Spanner",
+      "Azure Azure Kubernetes Service (AKS)",
+      "AWS Lambda",
+      "GCP Cloud Run",
+      "AWS API Gateway",
+      "Azure Cosmos DB",
+      "GCP Cloud Storage",
+      "AWS Elastic Beanstalk",
+      "AWS Step Functions",
+      "Azure Azure Synapse Analytics",
+      "AWS EventBridge",
+      "GCP BigQuery",
+      "AWS DynamoDB",
+      "Azure Service Bus",
+      "AWS Amazon Aurora",
+      "Azure Azure Key Vault"
+    ],
+    "created_at": "2026-07-01T10:06:13.141904",
+    "updated_at": "2026-07-01T10:06:13.141923",
+    "migrated_from": "history.txt",
+    "entry_count": 21
+  },
+  "cncf": {
+    "entries": [
+      "Newsletter CNCF History- Linkerd | 2026-03-11",
+      "Argo CD | 2026-03-18",
+      "Prometheus | 2026-03-25",
+      "Kubernetes | 2026-04-01",
+      "etcd | 2026-04-08",
+      "Helm | 2026-04-15",
+      "Falco | 2026-04-22",
+      "CoreDNS | 2026-05-06",
+      "Cilium | 2026-05-20",
+      "Crossplane | 2026-05-27",
+      "KEDA (Kubernetes Event-driven Autoscaling) | 2026-06-03",
+      "OpenTelemetry | 2026-06-17",
+      "Dapr (Distributed Application Runtime) | 2026-06-24",
+      "Kyverno | 2026-07-01"
+    ],
+    "created_at": "2026-07-01T10:06:13.144649",
+    "updated_at": "2026-07-01T10:06:13.144667",
+    "migrated_from": "cncf_history.txt",
+    "entry_count": 14
+  },
+  "cve": {
+    "entries": [
+      "Newsletter cve history- Historical-Update-2026-03-17 (Processed: 2026-03-17)",
+      "CVE-2026-4258 (Processed: 2026-03-24)",
+      "CVE-2026-33195 (Processed: 2026-03-31)",
+      "CVE-2025-32957 (Processed: 2026-04-07)",
+      "CVE-2026-40974 (Processed: 2026-05-05)",
+      "CVE-2026-45321 (Processed: 2026-05-19)",
+      "CVE-2026-8376 (Processed: 2026-06-02)",
+      "CVE-2026-10528 (Processed: 2026-06-09)",
+      "CVE-2026-11631 (Processed: 2026-06-16)",
+      "CVE-2021-44228 (Processed: 2026-06-23)",
+      "CVE-2026-55653 (Processed: 2026-06-30)"
+    ],
+    "created_at": "2026-07-01T10:06:13.146667",
+    "updated_at": "2026-07-01T10:06:13.146685",
+    "migrated_from": "cve_history.txt",
+    "entry_count": 11
+  },
+  "electricity": {
+    "entries": [
+      "Newsletter electricity history- Capacitors: The Tiny Energy Reservoirs (2026-03-14)",
+      "Diodes: The One-Way Street for Electricity (2026-03-21)",
+      "Transistors: The Amplifying Switch (2026-03-28)",
+      "Inductors: The Energy-Storing Coil (2026-04-04)",
+      "Operational Amplifiers (Op-Amps): The Versatile Building Block (2026-04-11)",
+      "Logic Gates: The Foundation of Digital Computation (2026-04-18)",
+      "Voltage Regulators: Keeping the Power Steady (2026-04-25)",
+      "MOSFETs: The Field-Effect Workhorse (2026-05-02)",
+      "Microcontrollers: The Brains of Embedded Systems (2026-05-09)",
+      "Crystal Oscillators: The Heartbeat of Electronics (2026-05-16) (2026-05-16)",
+      "The 555 Timer IC: The Swiss Army Knife of Timing (2026-05-23)",
+      "Analog-to-Digital Converters (ADCs): Bridging the Physical and Digital Worlds (2026-05-30) (2026-05-30)",
+      "Pulse Width Modulation (PWM) \u2013 The Art of \"Faking\" Analog (2026-06-06)",
+      "Relays \u2013 The Bridge Between Two Worlds (2026-06-13)",
+      "Transformers \u2013 Scaling Voltage and Protecting Circuits (2026-06-20)",
+      "Potentiometers \u2013 The Adjustable Gatekeepers of Resistance (2026-06-27)"
+    ],
+    "created_at": "2026-07-01T10:06:13.149677",
+    "updated_at": "2026-07-01T10:06:13.149700",
+    "migrated_from": "electricity_history.txt",
+    "entry_count": 16
+  },
+  "hardware": {
+    "entries": [
+      "Newsletter hardware history- ##  NVMe Gen5 SSDs (2026-03-13)",
+      "AMD Ryzen 9000 Series CPUs (2026-03-20)",
+      "DDR6 RAM (2026-03-27)",
+      "Next-Gen Motherboards with Integrated Quantum Processors (2026-04-03) (2026-04-03)",
+      "NVIDIA RTX 60-Series GPUs (2026-04-10)",
+      "Quantum Cache on Intel Lunar Lake 3 CPUs (2026-04-17)",
+      "**Advanced Liquid Cooling Systems (2026-04-24)** (2026-05-08)",
+      "ATX 4.0 \"Smart\" Power Supplies (PSUs) (2026-05-22)",
+      "**** CXL 3.1 Memory Expansion Modules (2026 Edition) (2026-05-29)",
+      "CAMM2 Memory Modules (2026-06-05)",
+      "**** PCIe 7.0 \"Ultra-Link\" Motherboards (2026 Edition) (2026-06-12)",
+      "Integrated Neural Processing Units (NPUs) - The 100 TOPS Era (2026-06-19)",
+      "Multi-Chiplet GPU Architectures (The MCM Evolution) (2026-06-26)"
+    ],
+    "created_at": "2026-07-01T10:06:13.151752",
+    "updated_at": "2026-07-01T10:06:13.151765",
+    "migrated_from": "hardware_history.txt",
+    "entry_count": 13
+  },
+  "network": {
+    "entries": [
+      "history for ai newsletter"
+    ],
+    "created_at": "2026-07-01T10:06:13.153355",
+    "updated_at": "2026-07-01T10:06:13.153367",
+    "migrated_from": "network_history.txt",
+    "entry_count": 1
+  }
+}

@@ -26,15 +26,15 @@ jobs:
         with:
           timeout_minutes: 5
           max_attempts: 3
-          command: python generate_hardware.py
+          command: python cli.py hardware
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
 
-      - name: Commit History
+      - name: Commit Hardware Report
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
-          commit_message: "Update Hardware History"
-          file_pattern: 'hardware_history.txt'
+          commit_message: "Update Hardware Report"
+          file_pattern: 'hardware_report.md'
 
       - name: Send Email
         uses: dawidd6/action-send-mail@v3

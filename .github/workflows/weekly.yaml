@@ -19,10 +19,10 @@ jobs:
       - name: Install Dependencies
         run: pip install google-genai
 
-      - name: Run Script
+      - name: Generate Newsletter
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-        run: python newsletter.py
+        run: python cli.py newsletter
 
       - name: Send Email
         uses: dawidd6/action-send-mail@v3

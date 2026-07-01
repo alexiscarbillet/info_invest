@@ -21,20 +21,20 @@ jobs:
       - name: Install Dependencies
         run: pip install google-genai requests
 
-      - name: Fetch and Generate CVE Report
+      - name: Generate CVE Report
         uses: nick-fields/retry@v3
         with:
           timeout_minutes: 5
           max_attempts: 3
-          command: python generate_cve.py
+          command: python cli.py cve
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
 
-      - name: Commit History
+      - name: Commit CVE Report
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
-          commit_message: "Update CVE History"
-          file_pattern: 'cve_history.txt'
+          commit_message: "Update CVE Report"
+          file_pattern: 'cve_report.md'
 
       - name: Send Email
         uses: dawidd6/action-send-mail@v3

@@ -21,20 +21,20 @@ jobs:
       - name: Install Dependencies
         run: pip install google-genai requests
 
-      - name: Fetch and Generate AI Report
+      - name: Generate AI Report
         uses: nick-fields/retry@v3
         with:
           timeout_minutes: 5
           max_attempts: 3
-          command: python generate_ai.py
+          command: python cli.py ai
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
 
-      - name: Commit History
+      - name: Commit AI Report
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
-          commit_message: "Update Architecture History"
-          file_pattern: 'architecture_history.txt'
+          commit_message: "Update AI Report"
+          file_pattern: 'ai_report.md'
 
       - name: Send Email
         uses: dawidd6/action-send-mail@v3
@@ -43,8 +43,8 @@ jobs:
           server_port: 465
           username: ${{ secrets.EMAIL_USERNAME }}
           password: ${{ secrets.EMAIL_PASSWORD }}
-          subject: "⚠️ Weekly Architecture Briefing: Architecture Deep Dive"
+          subject: "🤖 Weekly AI Deep Dive"
           to: ${{ secrets.EMAIL_USERNAME }}
-          from: "Gemini Architecture Bot"
+          from: "Gemini AI Architect"
           convert_markdown: true
-          html_body: file://architecture_report.md
+          html_body: file://ai_report.md
