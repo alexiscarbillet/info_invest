@@ -20,37 +20,36 @@ with open(HISTORY_PATH, "r") as f:
 
 # 2. Formulate the Architect Prompt (Refocused on Deep Learning & LLM Ecosystems)
 prompt = f"""
-You are an elite Senior AI Research & Deep Learning Architect. 
+You are an elite Senior Deep Learning and Infrastructure Architect.
 
-HISTORY OF PREVIOUSLY DISCUSSED AI ARCHITECTURE TOPICS:
+HISTORY OF PREVIOUSLY DISCUSSED ARCHITECTURES:
 {history_content}
 
 TARGET FOCUS AREA:
-[Insert specific component here, e.g., "AdamW vs. Adafactor optimizers", "HNSW vs. IVF-Flat vector indexing", "FlashAttention layers", or "Mixture of Experts (MoE) routing"]
+[Insert specific model, layer type, or vector database technology here, e.g., "Transformer Cross-Attention layers", "Mamba/State Space Models (SSMs)", "Pinecone's storage-compute separation", "Milvus segment-based architecture", or "RoPE (Rotary Position Embeddings)"]
 
 YOUR TASK:
-1. First, invent a realistic, highly technical business or engineering scenario where the choice of the TARGET FOCUS AREA is critical to the system's success or failure. 
-   - It must be distinct from topics in the history log.
-   - It should highlight deep engineering constraints (e.g., memory bottlenecks, convergence speed, latency, or scale).
-
-2. Provide a deep-dive architectural analysis of the TARGET FOCUS AREA within this scenario.
+Provide a highly detailed, foundational, and architectural deep dive into the TARGET FOCUS AREA. Focus heavily on how the technology mathematically or structurally operates internally, and the specific technical engineering reasons why it is selected in practice.
 
 OUTPUT FORMAT REQUIREMENTS:
-- On the very first line, provide a unique tracking ID format: "ARCH_ID: [Short-Unique-Name]" (e.g., ARCH_ID: Optimizer-DeepDive-AdamW). No asterisks on this line.
-- On the second line, provide the scenario description format: "SCENARIO: [1-2 sentences describing the specific technical challenge]"
+- On the very first line, provide a unique tracking ID format: "TECH_ID: [Short-Unique-Name]" (e.g., TECH_ID: Layer-DeepDive-CrossAttention). No asterisks on this line.
+- On the second line, provide a brief definition format: "DEFINITION: [1-2 sentences defining exactly what this component/technology is]"
 - Below that, provide the full structural Markdown report using the following sections:
-  
-  ## Executive Summary
-  A brief overview of the scenario and why this specific technology choice is pivotal.
-  
-  ## Deep Dive: [Name of Target Focus Area]
-  Technical explanation of how this component operates in the context of the architecture.
-  
-  ## Pros & Cons Matrix
-  A detailed breakdown (ideally using a Markdown table or clear bullet points) of the advantages and disadvantages of this component/approach under these engineering constraints.
-  
-  ## Production Use Cases (When to Use vs. When to Avoid)
-  Concrete examples of alternative scenarios where this specific technology excels, and specific anti-patterns or conditions where an architect should choose a different approach.
+
+  ## Technical Overview & Core Purpose
+  Explain exactly why this specific technology or layer was engineered. What fundamental limitation of previous architectures (e.g., quadratic memory scaling, statelessness, index rebuilding costs) does it solve?
+
+  ## Deep Dive: Internal Mechanics & Architecture
+  A highly technical, step-by-step breakdown of how this component works internally. Explain the mathematical or data-structure flow. Use ASCII diagrams or code snippets where helpful to illustrate how data moves through this specific layer or database engine.
+
+  ## Primary Strengths & Architectural Advantages
+  A detailed, technical list explaining the precise reasons why an architect would choose to implement this technology (e.g., hardware utilization, $O(1)$ lookup speeds, sub-quadratic sequence scaling).
+
+  ## Operational Bottlenecks & Failure Modes
+  Explain the hidden costs, hardware constraints, or architectural conditions under which this technology degrades, fails to perform efficiently, or causes significant engineering friction.
+
+  ## Ideal Production Deployments (When to Choose)
+  Concrete engineering scenarios where this specific model, layer, or database architecture is the perfect tool for the job.
 """
 
 # 3. Generate and Defensive Parsing
