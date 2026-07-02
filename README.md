@@ -10,7 +10,7 @@ Automated generation of technical deep dives and market analysis reports using A
 | **Tue** | 7:00 | CVE/Security | `cve_report.md` | Security tools, penetration testing, exploits |
 | **Tue** | 17:00 | AI | `ai_report.md` | AI/ML architectures, deep learning models |
 | **Wed** | 7:00 | CNCF | `cncf_report.md` | Kubernetes & cloud-native ecosystem |
-| **Thu** | 16:00 | Crypto | `weekly_crypto_newsletter.md` | Cryptocurrency market analysis & holdings |
+| **Thu** | 8:00 | Crypto | `weekly_crypto_newsletter.md` | Cryptocurrency market analysis & holdings |
 | **Thu** | 17:00 | Architecture | `architecture_report.md` | Cloud architecture scenarios & design patterns |
 | **Fri** | 7:00 | Hardware | `hardware_report.md` | CPUs, GPUs, storage fundamentals |
 | **Fri** | 17:00 | Network | `network_report.md` | Network infrastructure & protocols |
