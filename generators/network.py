@@ -35,8 +35,8 @@ OUTPUT FORMAT REQUIREMENTS:
 - Below that, provide the full structural Markdown report.
 """
     
-    def extract_net_id(self, response_text: str) -> str:
-        """Extract NET_ID from response."""
+    def extract_tracking_id(self, response_text: str) -> str:
+        """Extract NET_ID from response as tracking ID."""
         lines = response_text.strip().split('\n')
         for line in lines:
             if "NET_ID" in line.upper():
@@ -53,7 +53,7 @@ OUTPUT FORMAT REQUIREMENTS:
     
     def process_response(self, response_text: str):
         """Process and save the network response."""
-        net_id = self.extract_net_id(response_text)
+        net_id = self.extract_tracking_id(response_text)
         scenario = self.extract_scenario(response_text)
         
         # Save to history

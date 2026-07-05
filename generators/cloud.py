@@ -31,8 +31,8 @@ REQUIREMENTS:
 - Start your response with the line: "NEW_TOPIC: [Provider] [Service Name]"
 """
     
-    def extract_topic(self, response_text: str) -> str:
-        """Extract NEW_TOPIC from response."""
+    def extract_tracking_id(self, response_text: str) -> str:
+        """Extract NEW_TOPIC from response as tracking ID."""
         lines = response_text.strip().split('\n')
         for line in lines:
             if "NEW_TOPIC" in line.upper():
@@ -41,7 +41,7 @@ REQUIREMENTS:
     
     def process_response(self, response_text: str):
         """Process and save the cloud response."""
-        topic = self.extract_topic(response_text)
+        topic = self.extract_tracking_id(response_text)
         
         # Save to history
         entry = f"- {topic} (Date: {datetime.date.today()})"

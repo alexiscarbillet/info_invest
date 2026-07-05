@@ -33,8 +33,8 @@ STRUCTURE:
 Format in Markdown. Start with: "COMPONENT: [Name]"
 """
     
-    def extract_component(self, response_text: str) -> str:
-        """Extract COMPONENT from response."""
+    def extract_tracking_id(self, response_text: str) -> str:
+        """Extract COMPONENT from response as tracking ID."""
         lines = response_text.strip().split('\n')
         for line in lines:
             if "COMPONENT:" in line:
@@ -43,7 +43,7 @@ Format in Markdown. Start with: "COMPONENT: [Name]"
     
     def process_response(self, response_text: str):
         """Process and save the hardware response."""
-        component = self.extract_component(response_text)
+        component = self.extract_tracking_id(response_text)
         
         # Remove COMPONENT line from body
         lines = response_text.strip().split('\n')

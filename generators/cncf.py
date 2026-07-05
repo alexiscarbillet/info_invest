@@ -31,8 +31,8 @@ RULES:
 4. IMPORTANT: The very first line MUST be: PROJECT_NAME: [Name]
 """
     
-    def extract_project_name(self, response_text: str) -> str:
-        """Extract PROJECT_NAME from response."""
+    def extract_tracking_id(self, response_text: str) -> str:
+        """Extract PROJECT_NAME from response as tracking ID."""
         lines = response_text.strip().split('\n')
         for line in lines:
             if "PROJECT_NAME" in line.upper():
@@ -41,7 +41,7 @@ RULES:
     
     def process_response(self, response_text: str):
         """Process and save the CNCF response."""
-        project_name = self.extract_project_name(response_text)
+        project_name = self.extract_tracking_id(response_text)
         
         # Save to history
         entry = f"- {project_name} | {datetime.date.today()}"

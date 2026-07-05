@@ -38,8 +38,8 @@ OUTPUT FORMAT REQUIREMENTS:
 - Below that, provide the full structural Markdown report.
 """
     
-    def extract_pentest_id(self, response_text: str) -> str:
-        """Extract PENTEST_ID from response."""
+    def extract_tracking_id(self, response_text: str) -> str:
+        """Extract PENTEST_ID from response as tracking ID."""
         lines = response_text.strip().split('\n')
         for line in lines:
             if "PENTEST_ID" in line.upper():
@@ -48,7 +48,7 @@ OUTPUT FORMAT REQUIREMENTS:
     
     def process_response(self, response_text: str):
         """Process and save the CVE response."""
-        pentest_id = self.extract_pentest_id(response_text)
+        pentest_id = self.extract_tracking_id(response_text)
         
         # Save to history
         entry = f"- {pentest_id} (Processed: {datetime.date.today()})"
