@@ -32,8 +32,8 @@ STRUCTURE:
 Format in Markdown. Start with: "TOPIC: [Name]"
 """
     
-    def extract_topic(self, response_text: str) -> str:
-        """Extract TOPIC from response."""
+    def extract_tracking_id(self, response_text: str) -> str:
+        """Extract TOPIC from response as tracking ID."""
         lines = response_text.strip().split('\n')
         for line in lines:
             if "TOPIC:" in line:
@@ -42,7 +42,7 @@ Format in Markdown. Start with: "TOPIC: [Name]"
     
     def process_response(self, response_text: str):
         """Process and save the electricity response."""
-        topic = self.extract_topic(response_text)
+        topic = self.extract_tracking_id(response_text)
         
         # Remove TOPIC line from body
         lines = response_text.strip().split('\n')
