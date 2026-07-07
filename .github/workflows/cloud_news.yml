@@ -49,4 +49,4 @@ jobs:
           to: ${{ secrets.EMAIL_USERNAME }}
           from: "Gemini Cloud Reporter"
           convert_markdown: true
-          html_body: file://newsletter.md
+          html_body: file://cloud_report.md
