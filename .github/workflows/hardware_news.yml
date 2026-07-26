@@ -30,11 +30,11 @@ jobs:
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
 
-      - name: Commit Hardware Report
+      - name: Commit History
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
-          commit_message: "Update Hardware Report"
-          file_pattern: 'hardware_report.md'
+          commit_message: "Update History"
+          file_pattern: 'data/history.json'
 
       - name: Send Email
         uses: dawidd6/action-send-mail@v3
