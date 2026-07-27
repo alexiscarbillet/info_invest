@@ -41,10 +41,11 @@
       "AWS DynamoDB",
       "Azure Service Bus",
       "AWS Amazon Aurora",
-      "Azure Azure Key Vault"
+      "Azure Azure Key Vault",
+      "- GCP Google Cloud Pub/Sub (Date: 2026-07-27)"
     ],
     "created_at": "2026-07-01T10:06:13.141904",
-    "updated_at": "2026-07-01T10:06:13.141923",
+    "updated_at": "2026-07-27T10:38:35.340766",
     "migrated_from": "history.txt",
     "entry_count": 21
   },
