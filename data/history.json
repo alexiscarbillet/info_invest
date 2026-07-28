@@ -1,10 +1,11 @@
 {
   "ai": {
     "entries": [
-      "history for ai newsletter"
+      "history for ai newsletter",
+      "- SSM-Mamba-Architecture | Mamba is a sequence modeling architecture based on Selective State Space Models ... (Date: 2026-07-28)"
     ],
     "created_at": "2026-07-01T10:06:13.138434",
-    "updated_at": "2026-07-01T10:06:13.138751",
+    "updated_at": "2026-07-28T18:20:34.397434",
     "migrated_from": "ai_history.txt",
     "entry_count": 1
   },
