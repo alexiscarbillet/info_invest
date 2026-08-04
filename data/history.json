@@ -88,10 +88,11 @@
       "CVE-2026-11631 (Processed: 2026-06-16)",
       "CVE-2021-44228 (Processed: 2026-06-23)",
       "CVE-2026-55653 (Processed: 2026-06-30)",
-      "- Turbo-Intruder-Race-Concurrency (Processed: 2026-07-28)"
+      "- Turbo-Intruder-Race-Concurrency (Processed: 2026-07-28)",
+      "- Historical-Update-2026-08-04 (Processed: 2026-08-04)"
     ],
     "created_at": "2026-07-01T10:06:13.146667",
-    "updated_at": "2026-07-28T09:33:18.369511",
+    "updated_at": "2026-08-04T09:37:37.497118",
     "migrated_from": "cve_history.txt",
     "entry_count": 11
   },
