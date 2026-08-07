@@ -148,10 +148,11 @@
   "network": {
     "entries": [
       "history for ai newsletter",
-      "- DNS-The-Digital-Directory | You type \"www.fast-pizza.com\" into your browser because you'... (Date: 2026-07-31)"
+      "- DNS-The-Digital-Directory | You type \"www.fast-pizza.com\" into your browser because you'... (Date: 2026-07-31)",
+      "- DNS-Foundations-The-Internet-Phonebook | You type \"www.pizzapalace.com\" into your browser to order di... (Date: 2026-08-07)"
     ],
     "created_at": "2026-07-01T10:06:13.153355",
-    "updated_at": "2026-07-31T18:23:31.530647",
+    "updated_at": "2026-08-07T17:52:09.623264",
     "migrated_from": "network_history.txt",
     "entry_count": 1
   }
