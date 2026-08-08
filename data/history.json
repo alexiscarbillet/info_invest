@@ -116,10 +116,11 @@
       "Relays \u2013 The Bridge Between Two Worlds (2026-06-13)",
       "Transformers \u2013 Scaling Voltage and Protecting Circuits (2026-06-20)",
       "Potentiometers \u2013 The Adjustable Gatekeepers of Resistance (2026-06-27)",
-      "- **Zener Diodes \u2013 The Precision Pressure Valve of Electronics** (2026-08-01)"
+      "- **Zener Diodes \u2013 The Precision Pressure Valve of Electronics** (2026-08-01)",
+      "- Optoisolators (Optocouplers) \u2013 The Ghostly Messenger (2026-08-08)"
     ],
     "created_at": "2026-07-01T10:06:13.149677",
-    "updated_at": "2026-08-01T09:03:57.703118",
+    "updated_at": "2026-08-08T07:46:22.284377",
     "migrated_from": "electricity_history.txt",
     "entry_count": 16
   },
