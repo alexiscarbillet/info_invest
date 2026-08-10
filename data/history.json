@@ -46,10 +46,11 @@
       "AWS Amazon Aurora",
       "Azure Azure Key Vault",
       "- GCP Google Cloud Pub/Sub (Date: 2026-07-27)",
-      "- AWS Fargate (Date: 2026-08-03)"
+      "- AWS Fargate (Date: 2026-08-03)",
+      "- Azure Azure Front Door (Date: 2026-08-10)"
     ],
     "created_at": "2026-07-01T10:06:13.141904",
-    "updated_at": "2026-08-03T10:38:23.379085",
+    "updated_at": "2026-08-10T08:23:53.481425",
     "migrated_from": "history.txt",
     "entry_count": 21
   },
