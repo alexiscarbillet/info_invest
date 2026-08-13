@@ -1,10 +1,13 @@
 {
   "ai": {
     "entries": [
-      "history for ai newsletter"
+      "history for ai newsletter",
+      "- SSM-Mamba-Architecture | Mamba is a sequence modeling architecture based on Selective State Space Models ... (Date: 2026-07-28)",
+      "- SSM-Mamba-S6-Selection | Mamba is a sequence modeling architecture that utilizes Selective State Space Mo... (Date: 2026-08-04)",
+      "- FlashAttention-Tiling-SRAM | FlashAttention is an IO-aware exact attention algorithm that uses tiling to mini... (Date: 2026-08-11)"
     ],
     "created_at": "2026-07-01T10:06:13.138434",
-    "updated_at": "2026-07-01T10:06:13.138751",
+    "updated_at": "2026-08-11T18:00:45.397916",
     "migrated_from": "ai_history.txt",
     "entry_count": 1
   },
@@ -12,10 +15,11 @@
     "entries": [
       "Sovereign-Genomic-Vault | Scenario: A global biotechnology consortium requires a platform to sto... (Processed: 2026-06-11)",
       "Edge-Neural-Logistics | Scenario: A global logistics leader requires a real-time command-and-c... (Processed: 2026-06-18)",
-      "Federated-Med-Intelligence | Scenario: A global oncology research network requires a distributed ma... (Processed: 2026-06-25)"
+      "Federated-Med-Intelligence | Scenario: A global oncology research network requires a distributed ma... (Processed: 2026-06-25)",
+      "- MultiCloud-Kinetic-Grid | Scenario: A multinational utility requires a sub-second response platf... (Date: 2026-07-30)"
     ],
     "created_at": "2026-07-01T10:06:13.140454",
-    "updated_at": "2026-07-01T10:06:13.140465",
+    "updated_at": "2026-07-30T18:11:36.399931",
     "migrated_from": "architecture_history.txt",
     "entry_count": 3
   },
@@ -41,10 +45,13 @@
       "AWS DynamoDB",
       "Azure Service Bus",
       "AWS Amazon Aurora",
-      "Azure Azure Key Vault"
+      "Azure Azure Key Vault",
+      "- GCP Google Cloud Pub/Sub (Date: 2026-07-27)",
+      "- AWS Fargate (Date: 2026-08-03)",
+      "- Azure Azure Front Door (Date: 2026-08-10)"
     ],
     "created_at": "2026-07-01T10:06:13.141904",
-    "updated_at": "2026-07-01T10:06:13.141923",
+    "updated_at": "2026-08-10T08:23:53.481425",
     "migrated_from": "history.txt",
     "entry_count": 21
   },
@@ -63,10 +70,13 @@
       "KEDA (Kubernetes Event-driven Autoscaling) | 2026-06-03",
       "OpenTelemetry | 2026-06-17",
       "Dapr (Distributed Application Runtime) | 2026-06-24",
-      "Kyverno | 2026-07-01"
+      "Kyverno | 2026-07-01",
+      "- Backstage | 2026-07-29",
+      "- Karmada | 2026-08-05",
+      "- Istio | 2026-08-12"
     ],
     "created_at": "2026-07-01T10:06:13.144649",
-    "updated_at": "2026-07-01T10:06:13.144667",
+    "updated_at": "2026-08-12T08:17:29.647982",
     "migrated_from": "cncf_history.txt",
     "entry_count": 14
   },
@@ -82,10 +92,13 @@
       "CVE-2026-10528 (Processed: 2026-06-09)",
       "CVE-2026-11631 (Processed: 2026-06-16)",
       "CVE-2021-44228 (Processed: 2026-06-23)",
-      "CVE-2026-55653 (Processed: 2026-06-30)"
+      "CVE-2026-55653 (Processed: 2026-06-30)",
+      "- Turbo-Intruder-Race-Concurrency (Processed: 2026-07-28)",
+      "- Historical-Update-2026-08-04 (Processed: 2026-08-04)",
+      "- Historical-Update-2026-08-11 (Processed: 2026-08-11)"
     ],
     "created_at": "2026-07-01T10:06:13.146667",
-    "updated_at": "2026-07-01T10:06:13.146685",
+    "updated_at": "2026-08-11T08:06:43.659092",
     "migrated_from": "cve_history.txt",
     "entry_count": 11
   },
@@ -106,10 +119,12 @@
       "Pulse Width Modulation (PWM) \u2013 The Art of \"Faking\" Analog (2026-06-06)",
       "Relays \u2013 The Bridge Between Two Worlds (2026-06-13)",
       "Transformers \u2013 Scaling Voltage and Protecting Circuits (2026-06-20)",
-      "Potentiometers \u2013 The Adjustable Gatekeepers of Resistance (2026-06-27)"
+      "Potentiometers \u2013 The Adjustable Gatekeepers of Resistance (2026-06-27)",
+      "- **Zener Diodes \u2013 The Precision Pressure Valve of Electronics** (2026-08-01)",
+      "- Optoisolators (Optocouplers) \u2013 The Ghostly Messenger (2026-08-08)"
     ],
     "created_at": "2026-07-01T10:06:13.149677",
-    "updated_at": "2026-07-01T10:06:13.149700",
+    "updated_at": "2026-08-08T07:46:22.284377",
     "migrated_from": "electricity_history.txt",
     "entry_count": 16
   },
@@ -127,19 +142,22 @@
       "CAMM2 Memory Modules (2026-06-05)",
       "**** PCIe 7.0 \"Ultra-Link\" Motherboards (2026 Edition) (2026-06-12)",
       "Integrated Neural Processing Units (NPUs) - The 100 TOPS Era (2026-06-19)",
-      "Multi-Chiplet GPU Architectures (The MCM Evolution) (2026-06-26)"
+      "Multi-Chiplet GPU Architectures (The MCM Evolution) (2026-06-26)",
+      "- **** Glass Substrate CPUs & Motherboards (The \"Crystal Era\" Foundation) (2026-07-31)"
     ],
     "created_at": "2026-07-01T10:06:13.151752",
-    "updated_at": "2026-07-01T10:06:13.151765",
+    "updated_at": "2026-07-31T09:44:17.123620",
     "migrated_from": "hardware_history.txt",
     "entry_count": 13
   },
   "network": {
     "entries": [
-      "history for ai newsletter"
+      "history for ai newsletter",
+      "- DNS-The-Digital-Directory | You type \"www.fast-pizza.com\" into your browser because you'... (Date: 2026-07-31)",
+      "- DNS-Foundations-The-Internet-Phonebook | You type \"www.pizzapalace.com\" into your browser to order di... (Date: 2026-08-07)"
     ],
     "created_at": "2026-07-01T10:06:13.153355",
-    "updated_at": "2026-07-01T10:06:13.153367",
+    "updated_at": "2026-08-07T17:52:09.623264",
     "migrated_from": "network_history.txt",
     "entry_count": 1
   }

@@ -17,7 +17,7 @@ class AIGenerator(BaseGenerator):
     def create_prompt(self, history: str) -> str:
         """Create the AI architecture prompt."""
         return f"""
-You are an elite Senior Deep Learning and Infrastructure Architect.
+You are an elite Senior Deep Learning and Infrastructure Architect going to explain to someone that has good basis in AI and data science.
 
 HISTORY OF PREVIOUSLY DISCUSSED ARCHITECTURES:
 {history}
@@ -26,7 +26,7 @@ TARGET FOCUS AREA:
 [Insert specific model, layer type, or vector database technology here, e.g., "Transformer Cross-Attention layers", "Mamba/State Space Models (SSMs)", "Pinecone's storage-compute separation", "Milvus segment-based architecture", or "RoPE (Rotary Position Embeddings)"]
 
 YOUR TASK:
-Provide a highly detailed, foundational, and architectural deep dive into the TARGET FOCUS AREA. Focus heavily on how the technology mathematically or structurally operates internally, and the specific technical engineering reasons why it is selected in practice.
+Provide a simple, foundational, and architectural deep dive into the TARGET FOCUS AREA. Focus heavily on how the technology operates internally, and the specific technical engineering reasons why it is selected in practice.
 
 OUTPUT FORMAT REQUIREMENTS:
 - On the very first line, provide a unique tracking ID format: "TECH_ID: [Short-Unique-Name]" (e.g., TECH_ID: Layer-DeepDive-CrossAttention). No asterisks on this line.
@@ -34,13 +34,13 @@ OUTPUT FORMAT REQUIREMENTS:
 - Below that, provide the full structural Markdown report using the following sections:
 
   ## Technical Overview & Core Purpose
-  Explain exactly why this specific technology or layer was engineered. What fundamental limitation of previous architectures (e.g., quadratic memory scaling, statelessness, index rebuilding costs) does it solve?
+  Explain exactly why this specific technology or layer was engineered. What fundamental limitation of previous architectures (e.g., statelessness, index rebuilding costs) does it solve?
 
   ## Deep Dive: Internal Mechanics & Architecture
-  A highly technical, step-by-step breakdown of how this component works internally. Explain the mathematical or data-structure flow. Use ASCII diagrams or code snippets where helpful to illustrate how data moves through this specific layer or database engine.
+  A simple, step-by-step breakdown of how this component works internally. Explain the mathematical or data-structure flow. Use ASCII diagrams or code snippets where helpful to illustrate how data moves through this specific layer or database engine.
 
   ## Primary Strengths & Architectural Advantages
-  A detailed, technical list explaining the precise reasons why an architect would choose to implement this technology (e.g., hardware utilization, $O(1)$ lookup speeds, sub-quadratic sequence scaling).
+  A simple list explaining the precise reasons why an architect would choose to implement this technology (e.g., hardware utilization, etc.).
 
   ## Operational Bottlenecks & Failure Modes
   Explain the hidden costs, hardware constraints, or architectural conditions under which this technology degrades, fails to perform efficiently, or causes significant engineering friction.
