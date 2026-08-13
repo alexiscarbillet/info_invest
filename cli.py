@@ -8,12 +8,13 @@ Usage:
     python cli.py architecture      # Generate cloud architecture report
     python cli.py cloud             # Generate cloud services report
     python cli.py cncf              # Generate CNCF project report
-    python cli.py crypto            # Generate crypto newsletter
-    python cli.py cve               # Generate security/CVE report
     python cli.py electricity       # Generate electricity guide
     python cli.py hardware          # Generate hardware guide
     python cli.py network           # Generate network guide
-    python cli.py newsletter        # Generate stock market newsletter
+    python cli.py sql               # Generate SQL tips
+    python cli.py bash              # Generate Bash tips
+    python cli.py python            # Generate Python tips
+    python cli.py linux             # Generate Linux tips
     python cli.py all               # Run all generators sequentially
 """
 
@@ -24,12 +25,13 @@ from generators import (
     generate_architecture,
     generate_cloud,
     generate_cncf,
-    generate_crypto,
-    generate_cve,
     generate_electricity,
     generate_hardware,
     generate_network,
-    generate_newsletter,
+    generate_sql,
+    generate_bash,
+    generate_python,
+    generate_linux,
 )
 
 
@@ -38,12 +40,13 @@ GENERATORS = {
     "architecture": generate_architecture,
     "cloud": generate_cloud,
     "cncf": generate_cncf,
-    "crypto": generate_crypto,
-    "cve": generate_cve,
     "electricity": generate_electricity,
     "hardware": generate_hardware,
     "network": generate_network,
-    "newsletter": generate_newsletter,
+    "sql": generate_sql,
+    "bash": generate_bash,
+    "python": generate_python,
+    "linux": generate_linux,
 }
 
 
@@ -63,7 +66,7 @@ Examples:
     parser.add_argument(
         "generators",
         nargs="+",
-        help="Generator(s) to run: ai, architecture, cloud, cncf, crypto, cve, electricity, hardware, network, newsletter, or 'all'",
+        help="Generator(s) to run: ai, architecture, cloud, cncf, electricity, hardware, network, sql, bash, python, linux, or 'all'",
     )
     
     args = parser.parse_args()

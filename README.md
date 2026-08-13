@@ -7,15 +7,16 @@ Automated generation of technical deep dives and market analysis reports using A
 | Day | Time (UTC) | Generator | Report | Focus |
 |-----|-----------|-----------|--------|-------|
 | **Mon** | 7:00 | Cloud | `cloud_report.md` | AWS, GCP, Azure services & architecture |
-| **Tue** | 7:00 | CVE/Security | `cve_report.md` | Security tools, penetration testing, exploits |
+| **Mon** | 17:00 | SQL | `sql_tips.md` | SQL query patterns, indexing, and performance tuning |
 | **Tue** | 17:00 | AI | `ai_report.md` | AI/ML architectures, deep learning models |
 | **Wed** | 7:00 | CNCF | `cncf_report.md` | Kubernetes & cloud-native ecosystem |
-| **Thu** | 8:00 | Crypto | `weekly_crypto_newsletter.md` | Cryptocurrency market analysis & holdings |
+| **Wed** | 17:00 | Bash | `bash_tips.md` | Shell scripting, automation, and command-line productivity |
+| **Thu** | 7:00 | Python | `python_tips.md` | Python idioms, tooling, and production patterns |
 | **Thu** | 17:00 | Architecture | `architecture_report.md` | Cloud architecture scenarios & design patterns |
 | **Fri** | 7:00 | Hardware | `hardware_report.md` | CPUs, GPUs, storage fundamentals |
 | **Fri** | 17:00 | Network | `network_report.md` | Network infrastructure & protocols |
 | **Sat** | 7:00 | Electricity | `electricity_report.md` | Electronics & electrical engineering basics |
-| **Sun** | 16:00 | Newsletter | `weekly_newsletter.md` | Stock market analysis & portfolio tracking |
+| **Sat** | 17:00 | Linux | `linux_tips.md` | Linux administration, troubleshooting, and system design |
 
 ## 🚀 Quick Start
 
@@ -27,7 +28,7 @@ python cli.py ai                      # Generate AI report
 
 # Run multiple topics
 
-# Run all 11 generators
+# Run all 12 generators
 python cli.py all
 ```
 
@@ -44,13 +45,12 @@ info_invest/
 ├── cli.py                           # Main CLI entry point
 ├── generators/                      # Generator modules
 │   ├── base.py                      # Shared base class & data management
-│   ├── ai.py, cloud.py, etc.        # 11 individual generators
+│   ├── ai.py, cloud.py, etc.        # 12 individual generators
 │   └── __init__.py
 ├── data/
 │   └── history.json                 # Consolidated history (all topics)
-├── .github/workflows/               # GitHub Actions (11 scheduled workflows)
-├── portfolio.txt                    # Stock portfolio (for newsletter)
-├── portfolio_crypto.txt             # Crypto holdings (for crypto newsletter)
+├── .github/workflows/               # GitHub Actions (scheduled workflows)
+├── portfolio.txt                    # Stock portfolio
 └── [generated reports]
     ├── ai_report.md
     ├── cloud_report.md
@@ -59,9 +59,10 @@ info_invest/
     ├── electricity_report.md
     ├── hardware_report.md
     ├── network_report.md
-    ├── cve_report.md
-    ├── weekly_newsletter.md
-    ├── weekly_crypto_newsletter.md
+    ├── sql_tips.md
+    ├── bash_tips.md
+    ├── python_tips.md
+    ├── linux_tips.md
 ```
 
 ## 📊 Data Storage
@@ -95,15 +96,6 @@ MU
 ...
 ```
 
-### Crypto Portfolio
-Edit `portfolio_crypto.txt` (one ticker per line):
-```
-BTC
-ETH
-SOL
-...
-```
-
 
 ## 🤖 Generators
 
@@ -115,16 +107,17 @@ Each generator uses Gemini AI to create targeted reports:
 | `architecture.py` | Cloud architecture scenarios | `architecture_report.md` |
 | `cloud.py` | AWS/GCP/Azure service deep dives | `cloud_report.md` |
 | `cncf.py` | CNCF project analysis | `cncf_report.md` |
-| `crypto.py` | Cryptocurrency market & portfolio | `weekly_crypto_newsletter.md` |
-| `cve.py` | Security & penetration testing | `cve_report.md` |
+| `sql.py` | SQL performance, patterns, and query design | `sql_tips.md` |
+| `bash.py` | Shell automation and command-line workflows | `bash_tips.md` |
+| `python.py` | Python productivity, performance, and code quality | `python_tips.md` |
+| `linux.py` | Linux admin, troubleshooting, and system design | `linux_tips.md` |
 | `electricity.py` | Electronics & electrical engineering | `electricity_report.md` |
 | `hardware.py` | Hardware components & computing | `hardware_report.md` |
 | `network.py` | Network infrastructure & protocols | `network_report.md` |
-| `newsletter.py` | Stock market & portfolio analysis | `weekly_newsletter.md` |
 
 ## 🔄 GitHub Actions
 
-All 11 workflows run on their schedule using the unified CLI:
+The active generator set runs on schedule using the unified CLI:
 
 ```yaml
 - run: python cli.py ai        # Runs the AI generator
