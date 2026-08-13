@@ -1,0 +1,50 @@
+name: Weekly SQL Tips
+on:
+  schedule:
+    - cron: '0 17 * * 1'  # Every Monday at 17:00 UTC
+  workflow_dispatch:
+
+jobs:
+  sql_tips:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout Repo
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v4
+        with:
+          python-version: '3.11'
+
+      - name: Install Dependencies
+        run: pip install google-genai requests
+
+      - name: Generate SQL Tips
+        uses: nick-fields/retry@v3
+        with:
+          timeout_minutes: 5
+          max_attempts: 3
+          command: python cli.py sql
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+
+      - name: Commit History
+        uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: "Update History"
+          file_pattern: 'data/history.json'
+
+      - name: Send Email
+        uses: dawidd6/action-send-mail@v3
+        with:
+          server_address: smtp.gmail.com
+          server_port: 465
+          username: ${{ secrets.EMAIL_USERNAME }}
+          password: ${{ secrets.EMAIL_PASSWORD }}
+          subject: "🗃️ Weekly SQL Tips"
+          to: ${{ secrets.EMAIL_USERNAME }}
+          from: "Gemini SQL Mentor"
+          convert_markdown: true
+          html_body: file://sql_tips.md
