@@ -164,5 +164,12 @@
     "updated_at": "2026-08-14T17:56:51.900693",
     "migrated_from": "network_history.txt",
     "entry_count": 1
+  },
+  "linux": {
+    "entries": [
+      "- Boot-Performance-Audit | Systemd Boot Performance Analysis (Date: 2026-08-15)"
+    ],
+    "created_at": "2026-08-15T17:25:25.587640",
+    "updated_at": "2026-08-15T17:25:33.461378"
   }
 }
