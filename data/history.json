@@ -150,10 +150,11 @@
       "Integrated Neural Processing Units (NPUs) - The 100 TOPS Era (2026-06-19)",
       "Multi-Chiplet GPU Architectures (The MCM Evolution) (2026-06-26)",
       "- **** Glass Substrate CPUs & Motherboards (The \"Crystal Era\" Foundation) (2026-07-31)",
-      "- Optical Interconnect Motherboards (Silicon Photonics) (2026-08-14)"
+      "- Optical Interconnect Motherboards (Silicon Photonics) (2026-08-14)",
+      "- GDDR7 Video Memory (VRAM) (2026-08-21)"
     ],
     "created_at": "2026-07-01T10:06:13.151752",
-    "updated_at": "2026-08-14T08:13:37.177271",
+    "updated_at": "2026-08-21T07:39:50.942440",
     "migrated_from": "hardware_history.txt",
     "entry_count": 13
   },
