@@ -186,10 +186,11 @@
   },
   "linux": {
     "entries": [
-      "- Boot-Performance-Audit | Systemd Boot Performance Analysis (Date: 2026-08-15)"
+      "- Boot-Performance-Audit | Systemd Boot Performance Analysis (Date: 2026-08-15)",
+      "- Open-File-Detective | Troubleshooting with `lsof` (Date: 2026-08-22)"
     ],
     "created_at": "2026-08-15T17:25:25.587640",
-    "updated_at": "2026-08-15T17:25:33.461378"
+    "updated_at": "2026-08-22T17:25:43.639009"
   },
   "sql": {
     "entries": [
