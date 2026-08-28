@@ -156,10 +156,11 @@
       "Multi-Chiplet GPU Architectures (The MCM Evolution) (2026-06-26)",
       "- **** Glass Substrate CPUs & Motherboards (The \"Crystal Era\" Foundation) (2026-07-31)",
       "- Optical Interconnect Motherboards (Silicon Photonics) (2026-08-14)",
-      "- GDDR7 Video Memory (VRAM) (2026-08-21)"
+      "- GDDR7 Video Memory (VRAM) (2026-08-21)",
+      "- **** HBM4 (High Bandwidth Memory) Integrated GPUs (2026-08-28)"
     ],
     "created_at": "2026-07-01T10:06:13.151752",
-    "updated_at": "2026-08-21T07:39:50.942440",
+    "updated_at": "2026-08-28T19:14:31.766991",
     "migrated_from": "hardware_history.txt",
     "entry_count": 13
   },
