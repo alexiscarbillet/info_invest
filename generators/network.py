@@ -23,7 +23,7 @@ MY CURRENT KNOWLEDGE LEVEL:
 I am a beginner with very limited knowledge of networking concepts. I want to learn how the internet and data networks actually work through practical, real-world examples.
 
 TARGET FOCUS AREA:
-[Insert networking concept here, e.g., "DNS Resolution", "TCP vs UDP", "HTTP vs HTTPS", "IP Routing & Subnetting", or "Load Balancers"]
+[Insert networking concept here, e.g., "TCP vs UDP", "HTTP vs HTTPS", "IP Routing & Subnetting", etc.]
 
 YOUR TASK:
 1. First, invent a realistic, easy-to-understand business or engineering scenario where the TARGET FOCUS AREA is critical to making a website or app work (e.g., "An online gaming app lagging," or "A shopping website crashing during Black Friday").
