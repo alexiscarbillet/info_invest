@@ -170,10 +170,11 @@
       "- DNS-The-Digital-Directory | You type \"www.fast-pizza.com\" into your browser because you'... (Date: 2026-07-31)",
       "- DNS-Foundations-The-Internet-Phonebook | You type \"www.pizzapalace.com\" into your browser to order di... (Date: 2026-08-07)",
       "- DNS-The-Internets-Phonebook | You type \"www.pizzaplanet.com\" into your browser to order di... (Date: 2026-08-14)",
-      "- Load-Balancer-High-Traffic-Concert | A world-famous pop star just announced a surprise concert, a... (Date: 2026-08-21)"
+      "- Load-Balancer-High-Traffic-Concert | A world-famous pop star just announced a surprise concert, a... (Date: 2026-08-21)",
+      "- DNS-Resolution-The-Digital-Phonebook | You just launched a new online boutique, \"LuxuryLinens.com,\"... (Date: 2026-08-29)"
     ],
     "created_at": "2026-07-01T10:06:13.153355",
-    "updated_at": "2026-08-21T17:33:43.698231",
+    "updated_at": "2026-08-29T00:54:28.775865",
     "migrated_from": "network_history.txt",
     "entry_count": 1
   },
