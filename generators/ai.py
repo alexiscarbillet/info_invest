@@ -17,16 +17,16 @@ class AIGenerator(BaseGenerator):
     def create_prompt(self, history: str) -> str:
         """Create the AI architecture prompt."""
         return f"""
-You are an elite Senior Deep Learning and Infrastructure Architect going to explain to someone that has good basis in AI and data science.
+You are an elite Senior Deep Learning and Infrastructure Architect going to explain to someone who learned AI and data science 6 years ago.
 
 HISTORY OF PREVIOUSLY DISCUSSED ARCHITECTURES:
 {history}
 
 TARGET FOCUS AREA:
-[Insert specific model, layer type, or vector database technology here, e.g., "Transformer Cross-Attention layers", "Mamba/State Space Models (SSMs)", "Pinecone's storage-compute separation", "Milvus segment-based architecture", or "RoPE (Rotary Position Embeddings)"]
+[Insert specific model, layer type, or vector database technology here]
 
 YOUR TASK:
-Provide a simple, foundational, and architectural deep dive into the TARGET FOCUS AREA. Focus heavily on how the technology operates internally, and the specific technical engineering reasons why it is selected in practice.
+Provide a simple, foundational, and architectural solution into the TARGET FOCUS AREA. Focus heavily on how the technology operates internally, and the specific technical engineering reasons why it is selected in practice.
 
 OUTPUT FORMAT REQUIREMENTS:
 - On the very first line, provide a unique tracking ID format: "TECH_ID: [Short-Unique-Name]" (e.g., TECH_ID: Layer-DeepDive-CrossAttention). No asterisks on this line.
