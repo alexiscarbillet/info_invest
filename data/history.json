@@ -55,10 +55,11 @@
       "- AWS Fargate (Date: 2026-08-03)",
       "- Azure Azure Front Door (Date: 2026-08-10)",
       "- GCP Google Cloud Dataflow (Date: 2026-08-17)",
-      "- AWS Kinesis Data Streams (Date: 2026-08-24)"
+      "- AWS Kinesis Data Streams (Date: 2026-08-24)",
+      "- Azure Azure App Service (Date: 2026-08-31)"
     ],
     "created_at": "2026-07-01T10:06:13.141904",
-    "updated_at": "2026-08-24T07:53:47.259603",
+    "updated_at": "2026-08-31T14:46:48.991343",
     "migrated_from": "history.txt",
     "entry_count": 21
   },
