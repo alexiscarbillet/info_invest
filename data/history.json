@@ -204,10 +204,11 @@
   "sql": {
     "entries": [
       "- SARGABLE_QUERIES | Writing Search-Argumentable (SARGable) Queries for Performance (Date: 2026-08-17)",
-      "- WINDOW_RANKING_LOGIC | Window Functions for Deduplication and Ranking (Date: 2026-08-24)"
+      "- WINDOW_RANKING_LOGIC | Window Functions for Deduplication and Ranking (Date: 2026-08-24)",
+      "- LATERAL_JOINS | Leveraging LATERAL Joins (and CROSS APPLY) for Row-Wise Logic (Date: 2026-08-31)"
     ],
     "created_at": "2026-08-17T17:33:43.271415",
-    "updated_at": "2026-08-24T17:37:04.919326"
+    "updated_at": "2026-08-31T21:51:37.352524"
   },
   "bash": {
     "entries": [
