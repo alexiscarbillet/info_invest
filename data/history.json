@@ -6,10 +6,11 @@
       "- SSM-Mamba-S6-Selection | Mamba is a sequence modeling architecture that utilizes Selective State Space Mo... (Date: 2026-08-04)",
       "- FlashAttention-Tiling-SRAM | FlashAttention is an IO-aware exact attention algorithm that uses tiling to mini... (Date: 2026-08-11)",
       "- RoPE-Rotary-Embeddings | Rotary Position Embedding (RoPE) is a type of positional encoding that encodes r... (Date: 2026-08-18)",
-      "- MoE-Sparse-Routing-Architecture | Mixture-of-Experts (MoE) is a sparse neural network architecture that replaces d... (Date: 2026-08-25)"
+      "- MoE-Sparse-Routing-Architecture | Mixture-of-Experts (MoE) is a sparse neural network architecture that replaces d... (Date: 2026-08-25)",
+      "- KV-Cache-Optimization | KV-Caching (Key-Value Caching) is a memory management technique used during auto... (Date: 2026-09-01)"
     ],
     "created_at": "2026-07-01T10:06:13.138434",
-    "updated_at": "2026-08-25T17:38:53.098977",
+    "updated_at": "2026-09-01T19:49:56.922303",
     "migrated_from": "ai_history.txt",
     "entry_count": 1
   },
