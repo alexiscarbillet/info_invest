@@ -212,9 +212,10 @@
   "python": {
     "entries": [
       "- Mastery-Of-Context-Managers | Custom Context Managers and Resource Safety (Date: 2026-08-20)",
-      "- Data-Class-Power | Dataclasses for Clean Data Modeling (Date: 2026-08-27)"
+      "- Data-Class-Power | Dataclasses for Clean Data Modeling (Date: 2026-08-27)",
+      "- Lazy-Power-Generators | Iterators, Generators, and Lazy Evaluation (Date: 2026-09-03)"
     ],
     "created_at": "2026-08-20T07:40:24.885224",
-    "updated_at": "2026-08-27T18:07:06.307680"
+    "updated_at": "2026-09-03T11:57:46.449765"
   }
 }
