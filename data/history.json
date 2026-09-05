@@ -137,10 +137,11 @@
       "- Optoisolators (Optocouplers) \u2013 The Ghostly Messenger (2026-08-08)",
       "- **Bridge Rectifiers \u2013 The Great AC-to-DC Converter** (2026-08-15) (2026-08-15)",
       "- Shift Registers \u2013 Doing More with Less (2026-08-22)",
-      "- Hall Effect Sensors \u2013 The Invisible Magnetic Compass (2026-08-29)"
+      "- Hall Effect Sensors \u2013 The Invisible Magnetic Compass (2026-08-29)",
+      "- The Buck Converter \u2013 The Efficient Voltage Stepper (2026-09-05)"
     ],
     "created_at": "2026-07-01T10:06:13.149677",
-    "updated_at": "2026-08-29T12:57:03.356487",
+    "updated_at": "2026-09-05T11:07:01.024239",
     "migrated_from": "electricity_history.txt",
     "entry_count": 16
   },
