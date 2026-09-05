@@ -15,6 +15,7 @@ from .sql import generate_sql
 from .bash import generate_bash
 from .python import generate_python
 from .linux import generate_linux
+from .canada_news import generate_canada_news
 
 __all__ = [
     "generate_ai",
@@ -29,4 +30,5 @@ __all__ = [
     "generate_bash",
     "generate_python",
     "generate_linux",
+    "generate_canada_news",
 ]
