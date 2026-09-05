@@ -6,10 +6,11 @@
       "- SSM-Mamba-S6-Selection | Mamba is a sequence modeling architecture that utilizes Selective State Space Mo... (Date: 2026-08-04)",
       "- FlashAttention-Tiling-SRAM | FlashAttention is an IO-aware exact attention algorithm that uses tiling to mini... (Date: 2026-08-11)",
       "- RoPE-Rotary-Embeddings | Rotary Position Embedding (RoPE) is a type of positional encoding that encodes r... (Date: 2026-08-18)",
-      "- MoE-Sparse-Routing-Architecture | Mixture-of-Experts (MoE) is a sparse neural network architecture that replaces d... (Date: 2026-08-25)"
+      "- MoE-Sparse-Routing-Architecture | Mixture-of-Experts (MoE) is a sparse neural network architecture that replaces d... (Date: 2026-08-25)",
+      "- KV-Cache-Optimization | KV-Caching (Key-Value Caching) is a memory management technique used during auto... (Date: 2026-09-01)"
     ],
     "created_at": "2026-07-01T10:06:13.138434",
-    "updated_at": "2026-08-25T17:38:53.098977",
+    "updated_at": "2026-09-01T19:49:56.922303",
     "migrated_from": "ai_history.txt",
     "entry_count": 1
   },
@@ -21,10 +22,11 @@
       "- MultiCloud-Kinetic-Grid | Scenario: A multinational utility requires a sub-second response platf... (Date: 2026-07-30)",
       "- Azure-Subsurface-Orbital | Scenario: A global subsea infrastructure firm requires a platform to m... (Date: 2026-08-13)",
       "- Neural-Provenance-Shield | Scenario: A global digital media conglomerate requires an automated, u... (Date: 2026-08-20)",
-      "- AWS-Orbital-Mesh-Lattice | Scenario: A global satellite telecommunications provider requires a lo... (Date: 2026-08-28)"
+      "- AWS-Orbital-Mesh-Lattice | Scenario: A global satellite telecommunications provider requires a lo... (Date: 2026-08-28)",
+      "- GCP-NeuroChem-Foundry | Scenario: A global life-sciences conglomerate requires a distributed p... (Date: 2026-09-03)"
     ],
     "created_at": "2026-07-01T10:06:13.140454",
-    "updated_at": "2026-08-28T01:14:16.623034",
+    "updated_at": "2026-09-03T19:34:26.691950",
     "migrated_from": "architecture_history.txt",
     "entry_count": 3
   },
@@ -83,10 +85,11 @@
       "- Karmada | 2026-08-05",
       "- Istio | 2026-08-12",
       "- Flux | 2026-08-19",
-      "- KubeVirt | 2026-08-26"
+      "- KubeVirt | 2026-08-26",
+      "- Harbor | 2026-09-02"
     ],
     "created_at": "2026-07-01T10:06:13.144649",
-    "updated_at": "2026-08-26T07:47:01.408841",
+    "updated_at": "2026-09-02T11:58:34.520068",
     "migrated_from": "cncf_history.txt",
     "entry_count": 14
   },
@@ -134,10 +137,11 @@
       "- Optoisolators (Optocouplers) \u2013 The Ghostly Messenger (2026-08-08)",
       "- **Bridge Rectifiers \u2013 The Great AC-to-DC Converter** (2026-08-15) (2026-08-15)",
       "- Shift Registers \u2013 Doing More with Less (2026-08-22)",
-      "- Hall Effect Sensors \u2013 The Invisible Magnetic Compass (2026-08-29)"
+      "- Hall Effect Sensors \u2013 The Invisible Magnetic Compass (2026-08-29)",
+      "- The Buck Converter \u2013 The Efficient Voltage Stepper (2026-09-05)"
     ],
     "created_at": "2026-07-01T10:06:13.149677",
-    "updated_at": "2026-08-29T12:57:03.356487",
+    "updated_at": "2026-09-05T11:07:01.024239",
     "migrated_from": "electricity_history.txt",
     "entry_count": 16
   },
@@ -159,10 +163,11 @@
       "- **** Glass Substrate CPUs & Motherboards (The \"Crystal Era\" Foundation) (2026-07-31)",
       "- Optical Interconnect Motherboards (Silicon Photonics) (2026-08-14)",
       "- GDDR7 Video Memory (VRAM) (2026-08-21)",
-      "- **** HBM4 (High Bandwidth Memory) Integrated GPUs (2026-08-28)"
+      "- **** HBM4 (High Bandwidth Memory) Integrated GPUs (2026-08-28)",
+      "- **** The \"Angstrom Era\" CPUs (Intel 14A & TSMC A14 Nodes) (2026-09-04)"
     ],
     "created_at": "2026-07-01T10:06:13.151752",
-    "updated_at": "2026-08-28T19:14:31.766991",
+    "updated_at": "2026-09-04T11:59:42.494890",
     "migrated_from": "hardware_history.txt",
     "entry_count": 13
   },
@@ -173,10 +178,11 @@
       "- DNS-Foundations-The-Internet-Phonebook | You type \"www.pizzapalace.com\" into your browser to order di... (Date: 2026-08-07)",
       "- DNS-The-Internets-Phonebook | You type \"www.pizzaplanet.com\" into your browser to order di... (Date: 2026-08-14)",
       "- Load-Balancer-High-Traffic-Concert | A world-famous pop star just announced a surprise concert, a... (Date: 2026-08-21)",
-      "- DNS-Resolution-The-Digital-Phonebook | You just launched a new online boutique, \"LuxuryLinens.com,\"... (Date: 2026-08-29)"
+      "- DNS-Resolution-The-Digital-Phonebook | You just launched a new online boutique, \"LuxuryLinens.com,\"... (Date: 2026-08-29)",
+      "- IP-Architecture-Office-Expansion | A fast-growing startup called \"QuickStream\" has moved into a... (Date: 2026-09-04)"
     ],
     "created_at": "2026-07-01T10:06:13.153355",
-    "updated_at": "2026-08-29T00:54:28.775865",
+    "updated_at": "2026-09-04T19:21:48.800170",
     "migrated_from": "network_history.txt",
     "entry_count": 1
   },
@@ -185,10 +191,11 @@
       "Pok\u00e9mon Pack Report History:",
       "Monthly Report Generated (May 15, 2026)",
       "Monthly Report Generated (June 01, 2026)",
-      "- Pokemon-Report-2026-08-01"
+      "- Pokemon-Report-2026-08-01",
+      "- Pokemon-Report-2026-09-01"
     ],
     "created_at": "2026-07-01T10:06:13.154708",
-    "updated_at": "2026-08-01T10:41:01.299607",
+    "updated_at": "2026-09-01T13:58:22.919276",
     "migrated_from": "pokemon_history.txt",
     "entry_count": 3
   },
@@ -196,10 +203,11 @@
     "entries": [
       "- Boot-Performance-Audit | Systemd Boot Performance Analysis (Date: 2026-08-15)",
       "- Open-File-Detective | Troubleshooting with `lsof` (Date: 2026-08-22)",
-      "- Inode-Investigation | Filesystem Metadata and Inode Management (Date: 2026-08-29)"
+      "- Inode-Investigation | Filesystem Metadata and Inode Management (Date: 2026-08-29)",
+      "- Socket-State-Mastery | Network Troubleshooting with `ss` (Date: 2026-09-05)"
     ],
     "created_at": "2026-08-15T17:25:25.587640",
-    "updated_at": "2026-08-29T19:38:43.468216"
+    "updated_at": "2026-09-05T18:55:34.886518"
   },
   "sql": {
     "entries": [
@@ -213,17 +221,19 @@
   "bash": {
     "entries": [
       "- StrictMode | Bash Strict Mode (`set -euo pipefail`) (Date: 2026-08-19)",
-      "- Parameter-Expansion-Power | Bash Parameter Expansion (Date: 2026-08-26)"
+      "- Parameter-Expansion-Power | Bash Parameter Expansion (Date: 2026-08-26)",
+      "- Robust-Cleanup-Trap | Resource Cleanup with the `trap` Command (Date: 2026-09-02)"
     ],
     "created_at": "2026-08-19T17:16:59.939897",
-    "updated_at": "2026-08-26T18:49:21.577661"
+    "updated_at": "2026-09-02T19:33:12.516299"
   },
   "python": {
     "entries": [
       "- Mastery-Of-Context-Managers | Custom Context Managers and Resource Safety (Date: 2026-08-20)",
-      "- Data-Class-Power | Dataclasses for Clean Data Modeling (Date: 2026-08-27)"
+      "- Data-Class-Power | Dataclasses for Clean Data Modeling (Date: 2026-08-27)",
+      "- Lazy-Power-Generators | Iterators, Generators, and Lazy Evaluation (Date: 2026-09-03)"
     ],
     "created_at": "2026-08-20T07:40:24.885224",
-    "updated_at": "2026-08-27T18:07:06.307680"
+    "updated_at": "2026-09-03T11:57:46.449765"
   }
 }
