@@ -32,6 +32,7 @@ from generators import (
     generate_bash,
     generate_python,
     generate_linux,
+    generate_canada_news,
 )
 
 
@@ -47,6 +48,7 @@ GENERATORS = {
     "bash": generate_bash,
     "python": generate_python,
     "linux": generate_linux,
+    "canada_news": generate_canada_news,
 }
 
 
@@ -66,7 +68,7 @@ Examples:
     parser.add_argument(
         "generators",
         nargs="+",
-        help="Generator(s) to run: ai, architecture, cloud, cncf, electricity, hardware, network, sql, bash, python, linux, or 'all'",
+        help="Generator(s) to run: ai, architecture, cloud, cncf, electricity, hardware, network, sql, bash, python, linux, canada_news, or 'all'",
     )
     
     args = parser.parse_args()
