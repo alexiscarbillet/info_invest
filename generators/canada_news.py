@@ -20,10 +20,26 @@ class CanadaNewsGenerator(BaseGenerator):
         "Technology": "https://www.cbc.ca/cmlink/rss-technology",
         "Montreal (Global News)": "https://globalnews.ca/montreal/feed/",
         "Canada (Global News)": "https://globalnews.ca/canada/feed/",
+        "Grenoble (France Bleu)": "https://www.francebleu.fr/rss/grenoble",
+        "France (Le Monde)": "https://www.lemonde.fr/rss/une.xml",
+        "Europe (Euractiv)": "https://www.euractiv.com/feed/",
+        "Europe (Reuters)": "https://feeds.reuters.com/reuters/worldNews",
     }
 
     TOPICS = {
         "Montreal": re.compile(r"montreal|quebec|laval|longueuil|south shore", re.I),
+        "Grenoble": re.compile(
+            r"grenoble|isère|alpes|saint martin d'hères|echirolles|voiron|vienne|ghislieri|la tronche|gieres",
+            re.I,
+        ),
+        "France": re.compile(
+            r"france|paris|lyon|marseille|bordeaux|toulouse|nantes|rennes|french|macron|government|president|tax|budget|election|immigration|justice",
+            re.I,
+        ),
+        "EU and Europe": re.compile(
+            r"europe|european union|eu|eurozone|brussels|brexit|schengen|commission|parliament|euro|migration|defense|trade|sanctions",
+            re.I,
+        ),
         "Canada-US relations": re.compile(
             r"united states|u\.s\.|\bus\b|american|washington|trump|tariff|border|trade", re.I
         ),
@@ -125,6 +141,9 @@ PREVIOUS BRIEFING HISTORY:
 Write Markdown with this exact structure:
 # Canada Daily Briefing - {self.now.date().isoformat()}
 ## Montreal
+## Grenoble
+## France
+## EU and Europe
 ## Canada-US Relations
 ## Technology and Innovation in Canada
 ## What to Watch
