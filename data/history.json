@@ -88,10 +88,11 @@
       "- Istio | 2026-08-12",
       "- Flux | 2026-08-19",
       "- KubeVirt | 2026-08-26",
-      "- Harbor | 2026-09-02"
+      "- Harbor | 2026-09-02",
+      "- Envoy Proxy | 2026-09-09"
     ],
     "created_at": "2026-07-01T10:06:13.144649",
-    "updated_at": "2026-09-02T11:58:34.520068",
+    "updated_at": "2026-09-09T12:10:41.528255",
     "migrated_from": "cncf_history.txt",
     "entry_count": 14
   },
