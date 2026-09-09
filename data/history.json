@@ -213,10 +213,11 @@
     "entries": [
       "- StrictMode | Bash Strict Mode (`set -euo pipefail`) (Date: 2026-08-19)",
       "- Parameter-Expansion-Power | Bash Parameter Expansion (Date: 2026-08-26)",
-      "- Robust-Cleanup-Trap | Resource Cleanup with the `trap` Command (Date: 2026-09-02)"
+      "- Robust-Cleanup-Trap | Resource Cleanup with the `trap` Command (Date: 2026-09-02)",
+      "- Indexed-Array-Mastery | Bash Indexed Arrays (Date: 2026-09-09)"
     ],
     "created_at": "2026-08-19T17:16:59.939897",
-    "updated_at": "2026-09-02T19:33:12.516299"
+    "updated_at": "2026-09-09T19:33:28.356326"
   },
   "python": {
     "entries": [
