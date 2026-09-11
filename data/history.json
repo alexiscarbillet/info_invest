@@ -168,10 +168,11 @@
       "- Optical Interconnect Motherboards (Silicon Photonics) (2026-08-14)",
       "- GDDR7 Video Memory (VRAM) (2026-08-21)",
       "- **** HBM4 (High Bandwidth Memory) Integrated GPUs (2026-08-28)",
-      "- **** The \"Angstrom Era\" CPUs (Intel 14A & TSMC A14 Nodes) (2026-09-04)"
+      "- **** The \"Angstrom Era\" CPUs (Intel 14A & TSMC A14 Nodes) (2026-09-04)",
+      "- ** Backside Power Delivery (BSPD) Motherboards & CPUs** (2026-09-11)"
     ],
     "created_at": "2026-07-01T10:06:13.151752",
-    "updated_at": "2026-09-04T11:59:42.494890",
+    "updated_at": "2026-09-11T12:01:15.141203",
     "migrated_from": "hardware_history.txt",
     "entry_count": 13
   },
