@@ -15,36 +15,45 @@ class CanadaNewsGenerator(BaseGenerator):
     """Collect the last 24 hours of Canada-focused RSS stories."""
 
     FEEDS = {
-        "Montreal": "https://www.cbc.ca/cmlink/rss-montreal",
-        "Canada": "https://www.cbc.ca/cmlink/rss-canada",
-        "Technology": "https://www.cbc.ca/cmlink/rss-technology",
+        "Montreal (CBC)": "https://www.cbc.ca/cmlink/rss-canada-montreal",
         "Montreal (Global News)": "https://globalnews.ca/montreal/feed/",
+        "Canada (CBC)": "https://www.cbc.ca/cmlink/rss-canada",
         "Canada (Global News)": "https://globalnews.ca/canada/feed/",
-        "Grenoble (France Bleu)": "https://www.francebleu.fr/rss/grenoble",
+        "Technology (CBC)": "https://www.cbc.ca/cmlink/rss-technology",
+        "Grenoble (Le Dauphiné Libéré)": "https://www.ledauphine.com/isere/rss",
+        "Grenoble (France 3 Alpes)": "https://france3-regions.francetvinfo.fr/auvergne-rhone-alpes/isere/grenoble/rss",
+        "Grenoble (Actu Grenoble)": "https://actu.fr/grenoble/rss.xml",
+        "Grenoble (Place Gre'net)": "https://www.placegrenet.fr/feed",
         "France (Le Monde)": "https://www.lemonde.fr/rss/une.xml",
-        "Europe (Euractiv)": "https://www.euractiv.com/feed/",
-        "Europe (Reuters)": "https://feeds.reuters.com/reuters/worldNews",
+        "France (Franceinfo)": "https://www.francetvinfo.fr/titres.rss",
+        "Europe (France 24)": "https://www.france24.com/fr/europe/rss",
+        "Europe (BBC)": "https://feeds.bbci.co.uk/news/world/europe/rss.xml",
     }
 
     TOPICS = {
-        "Montreal": re.compile(r"montreal|quebec|laval|longueuil|south shore", re.I),
+        "Montreal": re.compile(
+            r"montreal|montréal|quebec|québec|laval|longueuil|south shore|rive-sud|legault|plante",
+            re.I,
+        ),
         "Grenoble": re.compile(
-            r"grenoble|isère|alpes|saint martin d'hères|echirolles|voiron|vienne|ghislieri|la tronche|gieres",
+            r"grenoble|isère|isere|alpes|dauphiné|dauphine|échirolles|echirolles|saint-martin-d'hères|saint martin d'hères|meylan|fontaine|voiron|vienne|la tronche|gières|gieres|chartreuse|vercors|belledonne|piolle|ruffin",
             re.I,
         ),
         "France": re.compile(
-            r"france|paris|lyon|marseille|bordeaux|toulouse|nantes|rennes|french|macron|government|president|tax|budget|election|immigration|justice",
+            r"france|paris|lyon|marseille|bordeaux|toulouse|nantes|rennes|french|français|française|macron|barnier|matignon|élysée|elysee|assemblée nationale|senat|sénat|gouvernement français",
             re.I,
         ),
         "EU and Europe": re.compile(
-            r"europe|european union|eu|eurozone|brussels|brexit|schengen|commission|parliament|euro|migration|defense|trade|sanctions",
+            r"europe|european union|union européenne|\beu\b|\bue\b|eurozone|brussels|bruxelles|brexit|schengen|commission européenne|european commission|parlement européen|ukraine|zelensky|nato|otan",
             re.I,
         ),
         "Canada-US relations": re.compile(
-            r"united states|u\.s\.|\bus\b|american|washington|trump|tariff|border|trade", re.I
+            r"united states|u\.s\.|\bus\b|american|états-unis|washington|trump|tariff|tarif|douane|border|frontière|trade dispute|cma|usmca|aceum",
+            re.I,
         ),
         "Technology and innovation": re.compile(
-            r"technology|tech|artificial intelligence|\bai\b|cyber|startup|innovation|quantum|semiconductor|software", re.I
+            r"technology|technologie|tech|artificial intelligence|intelligence artificielle|\bai\b|\bia\b|cyber|startup|start-up|innovation|quantum|quantique|semiconductor|semiconducteur|software|logiciel",
+            re.I,
         ),
     }
     MAX_STORIES_PER_TOPIC = 8
@@ -65,7 +74,9 @@ class CanadaNewsGenerator(BaseGenerator):
             try:
                 response = requests.get(
                     url,
-                    headers={"User-Agent": "info-invest-canada-news/1.0"},
+                    headers={
+                        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko)"
+                    },
                     timeout=15,
                 )
                 response.raise_for_status()
@@ -115,11 +126,26 @@ class CanadaNewsGenerator(BaseGenerator):
         self.stories = stories
         topic_blocks = []
         for topic, pattern in self.TOPICS.items():
-            matching_stories = [
-                story
-                for story in stories
-                if pattern.search(f"{story['title']} {story['description']}")
-            ][: self.MAX_STORIES_PER_TOPIC]
+            # Match stories by keyword pattern or by designated regional feed origin
+            matching_stories = []
+            for story in stories:
+                # Direct match from specialized regional feeds or text regex match
+                is_match = False
+                if topic == "Grenoble" and story["source"].startswith("Grenoble"):
+                    is_match = True
+                elif topic == "France" and story["source"].startswith("France"):
+                    is_match = True
+                elif topic == "EU and Europe" and story["source"].startswith("Europe"):
+                    is_match = True
+                elif topic == "Montreal" and story["source"].startswith("Montreal"):
+                    is_match = True
+                elif pattern.search(f"{story['title']} {story['description']}"):
+                    is_match = True
+
+                if is_match:
+                    matching_stories.append(story)
+
+            matching_stories = matching_stories[: self.MAX_STORIES_PER_TOPIC]
             story_text = "\n".join(
                 f"- [{story['source']}] {story['title']} | {story['link']}\n  {story['description']}"
                 for story in matching_stories
@@ -128,7 +154,13 @@ class CanadaNewsGenerator(BaseGenerator):
         grouped_topics = "\n\n".join(topic_blocks)
 
         return f"""
-You are writing a concise daily email briefing about news in Canada.
+You are writing a concise daily executive news email briefing.
+
+CRITICAL GEOGRAPHICAL INSTRUCTIONS:
+- Grenoble is a city located in the Auvergne-Rhône-Alpes region in south-eastern FRANCE (Isère department), NOT in Canada.
+- France is a sovereign country in Europe, NOT part of Canada.
+- Montreal is a city in Quebec, Canada.
+- Never state, imply, or confuse Grenoble or France as being in Canada. Keep the geographic contexts distinct and accurate.
 
 The briefing must use only the RSS stories below. Do not invent facts. Clearly say when a topic has no relevant stories.
 
@@ -139,16 +171,23 @@ PREVIOUS BRIEFING HISTORY:
 {history}
 
 Write Markdown with this exact structure:
-# Canada Daily Briefing - {self.now.date().isoformat()}
+# Daily News Briefing - {self.now.date().isoformat()}
 ## Montreal
 ## Grenoble
 ## France
 ## EU and Europe
 ## Canada-US Relations
-## Technology and Innovation in Canada
+## Technology and Innovation
 ## What to Watch
 
-For each section, select the most relevant stories, summarize each in 2-3 sentences, explain why it matters, and include the source link. Keep the email readable in under five minutes. Mention the publication date when useful. Do not repeat the same story in multiple sections unless it genuinely belongs in both.
+For each section:
+- Select the most relevant stories.
+- Summarize each in 2-3 concise sentences explaining the news and why it matters.
+- Include the source link for every story.
+- Maintain accurate geography (e.g., Grenoble is in France / Isère; Montreal is in Canada).
+- Keep the email readable in under five minutes.
+- Mention publication details when helpful.
+- Do not duplicate the exact same story across multiple sections unless it genuinely belongs to both.
 """
 
     def extract_tracking_id(self, response_text: str) -> str:
