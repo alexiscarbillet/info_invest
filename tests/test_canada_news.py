@@ -17,7 +17,16 @@ class CanadaNewsGeneratorTest(unittest.TestCase):
         self.assertIn("## Grenoble", prompt)
         self.assertIn("## France", prompt)
         self.assertIn("## EU and Europe", prompt)
+        self.assertIn("Grenoble is a city located in the Auvergne-Rhône-Alpes region in south-eastern FRANCE", prompt)
+        self.assertIn("France is a sovereign country in Europe", prompt)
+
+    def test_grenoble_feeds_present(self):
+        self.assertIn("Grenoble (Le Dauphiné Libéré)", CanadaNewsGenerator.FEEDS)
+        self.assertIn("Grenoble (France 3 Alpes)", CanadaNewsGenerator.FEEDS)
+        self.assertIn("Grenoble (Actu Grenoble)", CanadaNewsGenerator.FEEDS)
+        self.assertIn("Grenoble (Place Gre'net)", CanadaNewsGenerator.FEEDS)
 
 
 if __name__ == "__main__":
     unittest.main()
+
