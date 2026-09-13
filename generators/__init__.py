@@ -15,6 +15,7 @@ from .bash import generate_bash
 from .python import generate_python
 from .linux import generate_linux
 from .canada_news import generate_canada_news
+from .cve_alerts import generate_cve_alerts
 
 __all__ = [
     "generate_ai",
@@ -29,4 +30,6 @@ __all__ = [
     "generate_python",
     "generate_linux",
     "generate_canada_news",
+    "generate_cve_alerts",
 ]
+

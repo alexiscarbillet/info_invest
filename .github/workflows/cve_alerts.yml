@@ -1,0 +1,62 @@
+name: Daily CVE Alerts
+
+on:
+  schedule:
+    - cron: '0 14 * * *'
+  workflow_dispatch:
+
+jobs:
+  cve_alerts:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout Repo
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install Dependencies
+        run: pip install google-genai requests
+
+      - name: Check for new CVEs
+        uses: nick-fields/retry@v3
+        with:
+          timeout_minutes: 5
+          max_attempts: 3
+          command: python cli.py cve_alerts
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+
+      - name: Check if new CVE report was created
+        id: check_cve
+        run: |
+          if [ -s cve_alerts.md ]; then
+            echo "has_cves=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "has_cves=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Commit tracked CVE history
+        if: steps.check_cve.outputs.has_cves == 'true'
+        uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: "Update tracked CVE alerts and history"
+          file_pattern: 'cve_alerts.md data/history.json'
+
+      - name: Send CVE alert email
+        if: steps.check_cve.outputs.has_cves == 'true'
+        uses: dawidd6/action-send-mail@v3
+        with:
+          server_address: smtp.gmail.com
+          server_port: 465
+          username: ${{ secrets.EMAIL_USERNAME }}
+          password: ${{ secrets.EMAIL_PASSWORD }}
+          subject: "Daily CVE Alert: Azure, GCP & GitHub"
+          to: ${{ secrets.EMAIL_USERNAME }}
+          from: "CVE Alerts Monitor"
+          convert_markdown: true
+          html_body: file://cve_alerts.md

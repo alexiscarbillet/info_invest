@@ -15,6 +15,7 @@ Usage:
     python cli.py bash              # Generate Bash tips
     python cli.py python            # Generate Python tips
     python cli.py linux             # Generate Linux tips
+    python cli.py cve_alerts        # Check and alert for new Azure/GCP/GitHub CVEs
     python cli.py all               # Run all generators sequentially
 """
 
@@ -33,6 +34,7 @@ from generators import (
     generate_python,
     generate_linux,
     generate_canada_news,
+    generate_cve_alerts,
 )
 
 
@@ -49,6 +51,7 @@ GENERATORS = {
     "python": generate_python,
     "linux": generate_linux,
     "canada_news": generate_canada_news,
+    "cve_alerts": generate_cve_alerts,
 }
 
 
@@ -68,7 +71,7 @@ Examples:
     parser.add_argument(
         "generators",
         nargs="+",
-        help="Generator(s) to run: ai, architecture, cloud, cncf, electricity, hardware, network, sql, bash, python, linux, canada_news, or 'all'",
+        help="Generator(s) to run: ai, architecture, cloud, cncf, electricity, hardware, network, sql, bash, python, linux, canada_news, cve_alerts, or 'all'",
     )
     
     args = parser.parse_args()
@@ -83,7 +86,7 @@ Examples:
     failed = []
     for gen_name in generators_to_run:
         if gen_name not in GENERATORS:
-            print(f"❌ Unknown generator: {gen_name}")
+            print(f"[ERROR] Unknown generator: {gen_name}")
             failed.append(gen_name)
             continue
         
@@ -93,17 +96,17 @@ Examples:
             print(f"{'='*50}")
             GENERATORS[gen_name]()
         except Exception as e:
-            print(f"❌ Error generating {gen_name}: {e}")
+            print(f"[ERROR] Error generating {gen_name}: {e}")
             failed.append(gen_name)
     
     # Summary
     print(f"\n{'='*50}")
     if failed:
-        print(f"⚠️  {len(failed)} generator(s) failed:")
+        print(f"[WARNING] {len(failed)} generator(s) failed:")
         for name in failed:
             print(f"   - {name}")
     else:
-        print(f"✅ All generators completed successfully!")
+        print("[SUCCESS] All generators completed successfully!")
     print(f"{'='*50}\n")
     
     return 1 if failed else 0
