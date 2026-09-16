@@ -1,20 +1,42 @@
-# Daily CVE Alerts - 2026-09-15
+# Daily CVE Alerts - 2026-09-16
 
-Found **11** new CVE(s) across Azure, GCP, and GitHub since the previous check.
+Found **32** new CVE(s) across Azure, GCP, and GitHub since the previous check.
 
 ## Azure
-- [CVE-2026-58201](https://nvd.nist.gov/vuln/detail/CVE-2026-58201) - Lokka is a Model Context Protocol server for Microsoft 365, including Microsoft Graph and other services. Prior to 2.1.2, the Lokka-Microsoft tool in src/mcp/sr...
+- [CVE-2026-86465](https://nvd.nist.gov/vuln/detail/CVE-2026-86465) - Apache Airflow Akeyless provider: the Akeyless secrets backend's team-scope guard can be bypassed with a user-controlled key. In a multi-team deployment, a Dag ...
+- [CVE-2026-86466](https://nvd.nist.gov/vuln/detail/CVE-2026-86466) - Apache Airflow FAB provider: the Authentik OAuth path in the FAB auth manager does not validate the issuer or audience claims of the id_token it accepts. An att...
 
 ## GCP
-- [CVE-2026-19407](https://nvd.nist.gov/vuln/detail/CVE-2026-19407) - Bucket Squatting in Google Cloud Gemini Enterprise Agent Platform SDK for Python versions prior to 1.166.1 allows an attacker to achieve Remote Code Execution (...
+No new CVEs detected.
 
 ## GitHub
-- [CVE-2026-90814](https://nvd.nist.gov/vuln/detail/CVE-2026-90814) - A flaw has been found in cosmicstack-labs mercury-agent up to 1.1.13. Affected by this vulnerability is the function githubRequest of the file src/utils/github....
-- [CVE-2026-90818](https://nvd.nist.gov/vuln/detail/CVE-2026-90818) - A security flaw has been discovered in netease-youdao LobsterAI 2026.6.15/2026.8.28/2026.9.3/2026.9.4. Impacted is the function OpenClawConfigSync.buildBrowserC...
-- [CVE-2026-49254](https://nvd.nist.gov/vuln/detail/CVE-2026-49254) - Dragonfly is an open source P2P-based file distribution and image acceleration system. Prior to 2.4.4, manager/router/router.go registers GET /api/v1/oauth and ...
-- [CVE-2026-54167](https://nvd.nist.gov/vuln/detail/CVE-2026-54167) - Pipelines-as-Code is a CI/CD system that lets users define Tekton pipelines in source code repositories. Prior to 0.37.8, 0.39.6, 0.42.1, and 0.48.0, the GitHub...
-- [CVE-2026-54168](https://nvd.nist.gov/vuln/detail/CVE-2026-54168) - Pipelines-as-Code is a CI/CD system that lets users define Tekton pipelines in source code repositories. Prior to 0.37.8, 0.39.6, 0.42.1, and 0.48.0, a GitHub A...
-- [CVE-2026-55158](https://nvd.nist.gov/vuln/detail/CVE-2026-55158) - Conflibot warns in advance when merging a pull request will cause conflicts in other open pull requests. Prior to 1.2.1, src/index.ts builds git checkout, git m...
-- [CVE-2026-55701](https://nvd.nist.gov/vuln/detail/CVE-2026-55701) - The OpenTelemetry Collector Contrib repository contains components for the OpenTelemetry Collector. Prior to 0.151.0, the githubreceiver validates the receiver/...
-- [CVE-2026-76081](https://nvd.nist.gov/vuln/detail/CVE-2026-76081) - ZITADEL: Improper Role Revocation on Granted Projects during Multiple Role Deletions
-- [CVE-2026-56668](https://nvd.nist.gov/vuln/detail/CVE-2026-56668) - ZITADEL: Unauthorized Token Privilege Escalation in OAuth2 Token Exchange
+- [CVE-2026-58502](https://nvd.nist.gov/vuln/detail/CVE-2026-58502) - githubtoplanguages generates a user's top GitHub languages as an SVG. The .github/workflows/discord-issue.yml workflow runs when an issue is opened or closed an...
+- [CVE-2026-92381](https://nvd.nist.gov/vuln/detail/CVE-2026-92381) - A weakness has been identified in PbootCMS up to 3.2.22. This affects the function decode_string of the file apps/admin/controller/content/ContentController.php...
+- [CVE-2026-68904](https://nvd.nist.gov/vuln/detail/CVE-2026-68904) - node-opcua: TCP Socket Leak (FIN-WAIT-2) via keepalive reconnection cycle - Resource Exhaustion
+- [CVE-2026-61593](https://nvd.nist.gov/vuln/detail/CVE-2026-61593) - djust has Cross-Site Request Forgery on the Server-Sent-Events transport: a cross-origin page can drive a victim-authenticated SSE session
+- [CVE-2025-59953](https://nvd.nist.gov/vuln/detail/CVE-2025-59953) - LMdeploy has Remote Code Execution by Pickle Deserialization via zmq_rpc.call_and_response() in InterLM/lmdeploy
+- [CVE-2026-61595](https://nvd.nist.gov/vuln/detail/CVE-2026-61595) - djust: Multi-tenant isolation fails open on the WebSocket/SSE path, disclosing other tenants' data
+- [CVE-2026-61598](https://nvd.nist.gov/vuln/detail/CVE-2026-61598) - djust: Client mass-assignment of arbitrary view attributes via the default dj-model update_model handler
+- [CVE-2026-81192](https://nvd.nist.gov/vuln/detail/CVE-2026-81192) - OpenTelemetry.Resources.Host vulnerable to arbitrary code execution via local PATH hijacking on macOS
+- [CVE-2026-61590](https://nvd.nist.gov/vuln/detail/CVE-2026-61590) - djust's observability endpoints are network-exposed: the localhost gate is an opt-in middleware the docs omit, and the views enforce only DEBUG
+- [CVE-2026-61560](https://nvd.nist.gov/vuln/detail/CVE-2026-61560) - @zereight/mcp-gitlab: Unauthenticated arbitrary file read via `upload_markdown` enables PAT exfiltration and full account takeover
+- [CVE-2026-61559](https://nvd.nist.gov/vuln/detail/CVE-2026-61559) - @zereight/mcp-gitlab Vulnerable to Server-Side Request Forgery
+- [CVE-2026-61568](https://nvd.nist.gov/vuln/detail/CVE-2026-61568) - @zereight/mcp-gitlab: DNS rebinding reaches local Streamable HTTP MCP transport
+- [GHSA-5648-rgj9-v224](https://github.com/advisories/GHSA-5648-rgj9-v224) - @zereight/mcp-gitlab has multiple safety-control bypasses: execute_graphql read-only + allow-list bypass, unauthenticated transports, session-exhaustion DoS
+- [CVE-2026-61554](https://nvd.nist.gov/vuln/detail/CVE-2026-61554) - emp3r0r has an unauthenticated HTTP Polling DoS
+- [CVE-2026-88975](https://nvd.nist.gov/vuln/detail/CVE-2026-88975) - Http4s: Ember HTTP/2 buffers a frame's declared payload before checking SETTINGS_MAX_FRAME_SIZE
+- [CVE-2026-61544](https://nvd.nist.gov/vuln/detail/CVE-2026-61544) - libp2p-quic: Remote panic via certificate expiry race during QUIC handshake
+- [CVE-2026-69201](https://nvd.nist.gov/vuln/detail/CVE-2026-69201) - Http4s: ResourceService and Webjar Service path escape via percent-encoded separators
+- [CVE-2026-69218](https://nvd.nist.gov/vuln/detail/CVE-2026-69218) - Http4s Ember HTTP/2: unbounded continuation frame accumulation
+- [CVE-2026-69216](https://nvd.nist.gov/vuln/detail/CVE-2026-69216) - Http4s: Ember chunk parser lenience (TE.TE request smuggling)
+- [CVE-2026-69215](https://nvd.nist.gov/vuln/detail/CVE-2026-69215) - Http4s: CookieJar middleware matches by substring, leaking cookies cross-origin
+- [CVE-2026-69214](https://nvd.nist.gov/vuln/detail/CVE-2026-69214) - Http4s: CookieJar middleware accepts arbitrary Set-Cookie domain
+- [CVE-2026-69213](https://nvd.nist.gov/vuln/detail/CVE-2026-69213) - Http4s Ember HTTP/2 has an unbounded outbound frame queue
+- [CVE-2026-69208](https://nvd.nist.gov/vuln/detail/CVE-2026-69208) - Http4s: DigestAuth nonce map grows unbounded
+- [CVE-2026-69206](https://nvd.nist.gov/vuln/detail/CVE-2026-69206) - Http4s: DigestAuth allows replay of captured requests
+- [CVE-2026-69205](https://nvd.nist.gov/vuln/detail/CVE-2026-69205) - Http4s Ember Transfer-Encoding value parsing (TE.CL / TE.0 request smuggling)
+- [CVE-2026-69204](https://nvd.nist.gov/vuln/detail/CVE-2026-69204) - Http4s Ember accepts Transfer-Encoding combined with Content-Length (CL.TE request smuggling)
+- [CVE-2026-69203](https://nvd.nist.gov/vuln/detail/CVE-2026-69203) - Http4s Ember HTTP/2 does not enforce SETTINGS_MAX_CONCURRENT_STREAMS
+- [CVE-2026-69202](https://nvd.nist.gov/vuln/detail/CVE-2026-69202) - Http4s Ember HTTP/2: unbounded inbound body buffering
+- [GHSA-rf68-8gjr-36q7](https://github.com/advisories/GHSA-rf68-8gjr-36q7) - Nezha: OAuth2 redirect_uri Host header injection regression when dashboard_host is empty
+- [CVE-2026-32599](https://nvd.nist.gov/vuln/detail/CVE-2026-32599) - Netmaker has a boolean‑based SQL Injection
