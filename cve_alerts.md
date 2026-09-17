@@ -1,42 +1,44 @@
-# Daily CVE Alerts - 2026-09-16
+# Daily CVE Alerts - 2026-09-17
 
-Found **32** new CVE(s) across Azure, GCP, and GitHub since the previous check.
+Found **33** new CVE(s) across Azure, GCP, and GitHub since the previous check.
 
 ## Azure
-- [CVE-2026-86465](https://nvd.nist.gov/vuln/detail/CVE-2026-86465) - Apache Airflow Akeyless provider: the Akeyless secrets backend's team-scope guard can be bypassed with a user-controlled key. In a multi-team deployment, a Dag ...
-- [CVE-2026-86466](https://nvd.nist.gov/vuln/detail/CVE-2026-86466) - Apache Airflow FAB provider: the Authentik OAuth path in the FAB auth manager does not validate the issuer or audience claims of the id_token it accepts. An att...
+No new CVEs detected.
 
 ## GCP
 No new CVEs detected.
 
 ## GitHub
-- [CVE-2026-58502](https://nvd.nist.gov/vuln/detail/CVE-2026-58502) - githubtoplanguages generates a user's top GitHub languages as an SVG. The .github/workflows/discord-issue.yml workflow runs when an issue is opened or closed an...
-- [CVE-2026-92381](https://nvd.nist.gov/vuln/detail/CVE-2026-92381) - A weakness has been identified in PbootCMS up to 3.2.22. This affects the function decode_string of the file apps/admin/controller/content/ContentController.php...
-- [CVE-2026-68904](https://nvd.nist.gov/vuln/detail/CVE-2026-68904) - node-opcua: TCP Socket Leak (FIN-WAIT-2) via keepalive reconnection cycle - Resource Exhaustion
-- [CVE-2026-61593](https://nvd.nist.gov/vuln/detail/CVE-2026-61593) - djust has Cross-Site Request Forgery on the Server-Sent-Events transport: a cross-origin page can drive a victim-authenticated SSE session
-- [CVE-2025-59953](https://nvd.nist.gov/vuln/detail/CVE-2025-59953) - LMdeploy has Remote Code Execution by Pickle Deserialization via zmq_rpc.call_and_response() in InterLM/lmdeploy
-- [CVE-2026-61595](https://nvd.nist.gov/vuln/detail/CVE-2026-61595) - djust: Multi-tenant isolation fails open on the WebSocket/SSE path, disclosing other tenants' data
-- [CVE-2026-61598](https://nvd.nist.gov/vuln/detail/CVE-2026-61598) - djust: Client mass-assignment of arbitrary view attributes via the default dj-model update_model handler
-- [CVE-2026-81192](https://nvd.nist.gov/vuln/detail/CVE-2026-81192) - OpenTelemetry.Resources.Host vulnerable to arbitrary code execution via local PATH hijacking on macOS
-- [CVE-2026-61590](https://nvd.nist.gov/vuln/detail/CVE-2026-61590) - djust's observability endpoints are network-exposed: the localhost gate is an opt-in middleware the docs omit, and the views enforce only DEBUG
-- [CVE-2026-61560](https://nvd.nist.gov/vuln/detail/CVE-2026-61560) - @zereight/mcp-gitlab: Unauthenticated arbitrary file read via `upload_markdown` enables PAT exfiltration and full account takeover
-- [CVE-2026-61559](https://nvd.nist.gov/vuln/detail/CVE-2026-61559) - @zereight/mcp-gitlab Vulnerable to Server-Side Request Forgery
-- [CVE-2026-61568](https://nvd.nist.gov/vuln/detail/CVE-2026-61568) - @zereight/mcp-gitlab: DNS rebinding reaches local Streamable HTTP MCP transport
-- [GHSA-5648-rgj9-v224](https://github.com/advisories/GHSA-5648-rgj9-v224) - @zereight/mcp-gitlab has multiple safety-control bypasses: execute_graphql read-only + allow-list bypass, unauthenticated transports, session-exhaustion DoS
-- [CVE-2026-61554](https://nvd.nist.gov/vuln/detail/CVE-2026-61554) - emp3r0r has an unauthenticated HTTP Polling DoS
-- [CVE-2026-88975](https://nvd.nist.gov/vuln/detail/CVE-2026-88975) - Http4s: Ember HTTP/2 buffers a frame's declared payload before checking SETTINGS_MAX_FRAME_SIZE
-- [CVE-2026-61544](https://nvd.nist.gov/vuln/detail/CVE-2026-61544) - libp2p-quic: Remote panic via certificate expiry race during QUIC handshake
-- [CVE-2026-69201](https://nvd.nist.gov/vuln/detail/CVE-2026-69201) - Http4s: ResourceService and Webjar Service path escape via percent-encoded separators
-- [CVE-2026-69218](https://nvd.nist.gov/vuln/detail/CVE-2026-69218) - Http4s Ember HTTP/2: unbounded continuation frame accumulation
-- [CVE-2026-69216](https://nvd.nist.gov/vuln/detail/CVE-2026-69216) - Http4s: Ember chunk parser lenience (TE.TE request smuggling)
-- [CVE-2026-69215](https://nvd.nist.gov/vuln/detail/CVE-2026-69215) - Http4s: CookieJar middleware matches by substring, leaking cookies cross-origin
-- [CVE-2026-69214](https://nvd.nist.gov/vuln/detail/CVE-2026-69214) - Http4s: CookieJar middleware accepts arbitrary Set-Cookie domain
-- [CVE-2026-69213](https://nvd.nist.gov/vuln/detail/CVE-2026-69213) - Http4s Ember HTTP/2 has an unbounded outbound frame queue
-- [CVE-2026-69208](https://nvd.nist.gov/vuln/detail/CVE-2026-69208) - Http4s: DigestAuth nonce map grows unbounded
-- [CVE-2026-69206](https://nvd.nist.gov/vuln/detail/CVE-2026-69206) - Http4s: DigestAuth allows replay of captured requests
-- [CVE-2026-69205](https://nvd.nist.gov/vuln/detail/CVE-2026-69205) - Http4s Ember Transfer-Encoding value parsing (TE.CL / TE.0 request smuggling)
-- [CVE-2026-69204](https://nvd.nist.gov/vuln/detail/CVE-2026-69204) - Http4s Ember accepts Transfer-Encoding combined with Content-Length (CL.TE request smuggling)
-- [CVE-2026-69203](https://nvd.nist.gov/vuln/detail/CVE-2026-69203) - Http4s Ember HTTP/2 does not enforce SETTINGS_MAX_CONCURRENT_STREAMS
-- [CVE-2026-69202](https://nvd.nist.gov/vuln/detail/CVE-2026-69202) - Http4s Ember HTTP/2: unbounded inbound body buffering
-- [GHSA-rf68-8gjr-36q7](https://github.com/advisories/GHSA-rf68-8gjr-36q7) - Nezha: OAuth2 redirect_uri Host header injection regression when dashboard_host is empty
-- [CVE-2026-32599](https://nvd.nist.gov/vuln/detail/CVE-2026-32599) - Netmaker has a boolean‑based SQL Injection
+- [CVE-2026-92773](https://nvd.nist.gov/vuln/detail/CVE-2026-92773) - Trigger.dev before 4.6.0 fails to verify that an authenticated user controls a GitHub App installation before binding it to their organization. Attackers can cl...
+- [CVE-2026-92802](https://nvd.nist.gov/vuln/detail/CVE-2026-92802) - kan through 0.6.0 fails to properly validate board creation permissions in the GitHub project import endpoint, allowing guests to create boards despite lacking ...
+- [CVE-2026-85469](https://nvd.nist.gov/vuln/detail/CVE-2026-85469) - A flaw was found in quay-builder-qemu. A remote attacker could exploit this by compromising the upstream `Noelware/docker-manifest-action` used in the release w...
+- [CVE-2026-86039](https://nvd.nist.gov/vuln/detail/CVE-2026-86039) - libp2p: PeerStore accepts attacker-signed PeerRecords for a victim peer ID and stores certified attacker addresses
+- [CVE-2026-75523](https://nvd.nist.gov/vuln/detail/CVE-2026-75523) - Steeltoe.Management.Endpoint: HttpExchanges URI masking leaks query-string secrets
+- [CVE-2026-75831](https://nvd.nist.gov/vuln/detail/CVE-2026-75831) - Grav: Stored XSS via Markdown audio/video media <source> URL
+- [CVE-2026-86038](https://nvd.nist.gov/vuln/detail/CVE-2026-86038) - libp2p: Gossipsub StrictSign accepts attacker-signed messages as a victim RSA peer ID
+- [CVE-2026-72832](https://nvd.nist.gov/vuln/detail/CVE-2026-72832) - Grav: Stored XSS via quoted-attribute bypass in detectXss
+- [CVE-2026-85717](https://nvd.nist.gov/vuln/detail/CVE-2026-85717) - AsyncHttpClient re-sends client-wide realm credentials to a cross-origin redirect target
+- [CVE-2026-85720](https://nvd.nist.gov/vuln/detail/CVE-2026-85720) - AsyncHttpClient sends origin credentials to the proxy on the plaintext CONNECT request
+- [CVE-2026-85721](https://nvd.nist.gov/vuln/detail/CVE-2026-85721) - AsyncHttpClient's unbounded HTTP/1.1 response decompression enables a decompression-bomb denial of service
+- [CVE-2026-85716](https://nvd.nist.gov/vuln/detail/CVE-2026-85716) - AsyncHttpClient doesn't verify SCRAM and Digest mutual-authentication responses
+- [CVE-2026-85756](https://nvd.nist.gov/vuln/detail/CVE-2026-85756) - SSH.NET: ScpClient allows server-side RCE via default SCP path handling
+- [CVE-2026-73245](https://nvd.nist.gov/vuln/detail/CVE-2026-73245) - Kestra: Unauthenticated management/actuator endpoints exposed on port 8081 (/env, /loggers) bypass API basic-auth
+- [CVE-2026-69147](https://nvd.nist.gov/vuln/detail/CVE-2026-69147) - vLLM: Request-selected PyNvVideoCodec GPU decode bypasses static VRAM reservation
+- [CVE-2026-69089](https://nvd.nist.gov/vuln/detail/CVE-2026-69089) - Grav: Path Traversal in ImageMedium::watermark() — arbitrary file disclosure via publicly-cached images
+- [CVE-2026-69088](https://nvd.nist.gov/vuln/detail/CVE-2026-69088) - Grav: Incomplete callable validation in blueprint dynamic fields allows arbitrary static method invocation and file disclosure
+- [CVE-2026-85732](https://nvd.nist.gov/vuln/detail/CVE-2026-85732) - oras-go: Blind SSRF via unvalidated Link header URL in pagination allows internal network probing
+- [CVE-2026-85731](https://nvd.nist.gov/vuln/detail/CVE-2026-85731) - oras-go: Arbitrary file write outside file.Store root via symlink-chain bypass in tar extraction (pushDir)
+- [CVE-2026-73247](https://nvd.nist.gov/vuln/detail/CVE-2026-73247) - Kestra: SSRF via Pebble http() function allows unauthenticated access to internal services & cloud metadata
+- [CVE-2026-65608](https://nvd.nist.gov/vuln/detail/CVE-2026-65608) - Grav: FlexDirectory::dynamicDataField() executes arbitrary callables from blueprint data with no validation
+- [CVE-2026-86043](https://nvd.nist.gov/vuln/detail/CVE-2026-86043) - Skipper has OPA body-authz bypass: truncated_body mitigation fails open on chunked/HTTP-2 (incomplete fix GHSA-8qqm-fp2q-v734)
+- [CVE-2026-77412](https://nvd.nist.gov/vuln/detail/CVE-2026-77412) - RabbitMQ amqp091-go: Denial of Service via Malicious Field Length in AMQP Client
+- [CVE-2026-77411](https://nvd.nist.gov/vuln/detail/CVE-2026-77411) - RabbitMQ amqp091-go: Protocol Desynchronization and Frame Injection via Integer Overflow in readLongstr
+- [CVE-2026-77410](https://nvd.nist.gov/vuln/detail/CVE-2026-77410) - RabbitMQ amqp091-go: Resource Exhaustion (OOM) via Unbounded Body Buffer Allocation
+- [CVE-2026-77408](https://nvd.nist.gov/vuln/detail/CVE-2026-77408) - RabbitMQ amqp091-go: Silent Data Truncation and State Corruption via Shortstr Integer Overflow
+- [CVE-2026-77407](https://nvd.nist.gov/vuln/detail/CVE-2026-77407) - RabbitMQ amqp091-go: Plaintext Credential Exposure via Exported PLAIN Authentication Struct Fields
+- [CVE-2026-77406](https://nvd.nist.gov/vuln/detail/CVE-2026-77406) - RabbitMQ amqp091-go: Consumer Message Flooding via Signed-to-Unsigned Integer Casting in Qos Configuration
+- [CVE-2026-77405](https://nvd.nist.gov/vuln/detail/CVE-2026-77405) - RabbitMQ amqp091-go: Missing Explicit TLS Minimum Version Configuration In URI Parser
+- [CVE-2026-77404](https://nvd.nist.gov/vuln/detail/CVE-2026-77404) - RabbitMQ amqp091-go: Connection Configuration Overwrite via Unsanitized TLS Path Parameter Injection
+- [CVE-2026-77403](https://nvd.nist.gov/vuln/detail/CVE-2026-77403) - RabbitMQ amqp091-go: Denial of Service via Sub-Spec Frame Size Negotiation
+- [CVE-2026-86071](https://nvd.nist.gov/vuln/detail/CVE-2026-86071) - Junrar: LocalFolderExtractor mkdir escape allows directory creation outside extraction root
+- [CVE-2026-77401](https://nvd.nist.gov/vuln/detail/CVE-2026-77401) - Zope AccessControl vulnerable to information disclosure through Python string `format` and `format_map` functions
