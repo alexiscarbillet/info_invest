@@ -1,44 +1,54 @@
-# Daily CVE Alerts - 2026-09-17
+# Daily CVE Alerts - 2026-09-18
 
-Found **33** new CVE(s) across Azure, GCP, and GitHub since the previous check.
+Found **45** new CVE(s) across Azure, GCP, and GitHub since the previous check.
 
 ## Azure
-No new CVEs detected.
+- [CVE-2026-68791](https://nvd.nist.gov/vuln/detail/CVE-2026-68791) - Incorrect authorization in Azure Machine Learning allows an unauthorized attacker to disclose information over a network.
+- [CVE-2026-69399](https://nvd.nist.gov/vuln/detail/CVE-2026-69399) - Azure Arc Elevation of Privilege Vulnerability
+- [CVE-2026-70009](https://nvd.nist.gov/vuln/detail/CVE-2026-70009) - Improper limitation of a pathname to a restricted directory ('path traversal') in Azure Arc allows an unauthorized attacker to elevate privileges over a network...
+- [CVE-2026-70200](https://nvd.nist.gov/vuln/detail/CVE-2026-70200) - Improper limitation of a pathname to a restricted directory ('path traversal') in Azure Logic Apps allows an unauthorized attacker to elevate privileges over a ...
+- [CVE-2026-83944](https://nvd.nist.gov/vuln/detail/CVE-2026-83944) - Improper access control in Azure Logic Apps allows an unauthorized attacker to elevate privileges over a network.
+- [CVE-2026-85889](https://nvd.nist.gov/vuln/detail/CVE-2026-85889) - Missing authentication for critical function in Azure AI Foundry allows an unauthorized attacker to elevate privileges over a network.
+- [CVE-2026-85917](https://nvd.nist.gov/vuln/detail/CVE-2026-85917) - Server-side request forgery (ssrf) in Azure AI Foundry allows an unauthorized attacker to elevate privileges over a network.
+- [CVE-2026-87701](https://nvd.nist.gov/vuln/detail/CVE-2026-87701) - Improper neutralization of special elements in output used by a downstream component ('injection') in Azure Cosmos DB allows an authorized attacker to elevate p...
+- [CVE-2026-62874](https://nvd.nist.gov/vuln/detail/CVE-2026-62874) - Insufficient verification of data authenticity in Azure Billing allows an unauthorized attacker to elevate privileges over a network.
+- [CVE-2026-83946](https://nvd.nist.gov/vuln/detail/CVE-2026-83946) - Improper neutralization of input during web page generation ('cross-site scripting') in Azure Portal allows an unauthorized attacker to perform spoofing over a ...
+- [CVE-2026-85878](https://nvd.nist.gov/vuln/detail/CVE-2026-85878) - Improper authorization in Azure Database for PostgreSQL allows an authorized attacker to elevate privileges over a network.
 
 ## GCP
-No new CVEs detected.
+- [CVE-2026-89278](https://nvd.nist.gov/vuln/detail/CVE-2026-89278) - The GPTranslate – Multilingual AI Translation Agent for WordPress: Translate Your Site with AI plugin for WordPress is vulnerable to Sensitive Information Expos...
+- [CVE-2026-81505](https://nvd.nist.gov/vuln/detail/CVE-2026-81505) - Convoy is a cloud native webhooks gateway. Prior to 26.6.8, Convoy's GET /api/v1/projects/{projectID}/sources/{sourceID} endpoint authorizes access to the proje...
 
 ## GitHub
-- [CVE-2026-92773](https://nvd.nist.gov/vuln/detail/CVE-2026-92773) - Trigger.dev before 4.6.0 fails to verify that an authenticated user controls a GitHub App installation before binding it to their organization. Attackers can cl...
-- [CVE-2026-92802](https://nvd.nist.gov/vuln/detail/CVE-2026-92802) - kan through 0.6.0 fails to properly validate board creation permissions in the GitHub project import endpoint, allowing guests to create boards despite lacking ...
-- [CVE-2026-85469](https://nvd.nist.gov/vuln/detail/CVE-2026-85469) - A flaw was found in quay-builder-qemu. A remote attacker could exploit this by compromising the upstream `Noelware/docker-manifest-action` used in the release w...
-- [CVE-2026-86039](https://nvd.nist.gov/vuln/detail/CVE-2026-86039) - libp2p: PeerStore accepts attacker-signed PeerRecords for a victim peer ID and stores certified attacker addresses
-- [CVE-2026-75523](https://nvd.nist.gov/vuln/detail/CVE-2026-75523) - Steeltoe.Management.Endpoint: HttpExchanges URI masking leaks query-string secrets
-- [CVE-2026-75831](https://nvd.nist.gov/vuln/detail/CVE-2026-75831) - Grav: Stored XSS via Markdown audio/video media <source> URL
-- [CVE-2026-86038](https://nvd.nist.gov/vuln/detail/CVE-2026-86038) - libp2p: Gossipsub StrictSign accepts attacker-signed messages as a victim RSA peer ID
-- [CVE-2026-72832](https://nvd.nist.gov/vuln/detail/CVE-2026-72832) - Grav: Stored XSS via quoted-attribute bypass in detectXss
-- [CVE-2026-85717](https://nvd.nist.gov/vuln/detail/CVE-2026-85717) - AsyncHttpClient re-sends client-wide realm credentials to a cross-origin redirect target
-- [CVE-2026-85720](https://nvd.nist.gov/vuln/detail/CVE-2026-85720) - AsyncHttpClient sends origin credentials to the proxy on the plaintext CONNECT request
-- [CVE-2026-85721](https://nvd.nist.gov/vuln/detail/CVE-2026-85721) - AsyncHttpClient's unbounded HTTP/1.1 response decompression enables a decompression-bomb denial of service
-- [CVE-2026-85716](https://nvd.nist.gov/vuln/detail/CVE-2026-85716) - AsyncHttpClient doesn't verify SCRAM and Digest mutual-authentication responses
-- [CVE-2026-85756](https://nvd.nist.gov/vuln/detail/CVE-2026-85756) - SSH.NET: ScpClient allows server-side RCE via default SCP path handling
-- [CVE-2026-73245](https://nvd.nist.gov/vuln/detail/CVE-2026-73245) - Kestra: Unauthenticated management/actuator endpoints exposed on port 8081 (/env, /loggers) bypass API basic-auth
-- [CVE-2026-69147](https://nvd.nist.gov/vuln/detail/CVE-2026-69147) - vLLM: Request-selected PyNvVideoCodec GPU decode bypasses static VRAM reservation
-- [CVE-2026-69089](https://nvd.nist.gov/vuln/detail/CVE-2026-69089) - Grav: Path Traversal in ImageMedium::watermark() — arbitrary file disclosure via publicly-cached images
-- [CVE-2026-69088](https://nvd.nist.gov/vuln/detail/CVE-2026-69088) - Grav: Incomplete callable validation in blueprint dynamic fields allows arbitrary static method invocation and file disclosure
-- [CVE-2026-85732](https://nvd.nist.gov/vuln/detail/CVE-2026-85732) - oras-go: Blind SSRF via unvalidated Link header URL in pagination allows internal network probing
-- [CVE-2026-85731](https://nvd.nist.gov/vuln/detail/CVE-2026-85731) - oras-go: Arbitrary file write outside file.Store root via symlink-chain bypass in tar extraction (pushDir)
-- [CVE-2026-73247](https://nvd.nist.gov/vuln/detail/CVE-2026-73247) - Kestra: SSRF via Pebble http() function allows unauthenticated access to internal services & cloud metadata
-- [CVE-2026-65608](https://nvd.nist.gov/vuln/detail/CVE-2026-65608) - Grav: FlexDirectory::dynamicDataField() executes arbitrary callables from blueprint data with no validation
-- [CVE-2026-86043](https://nvd.nist.gov/vuln/detail/CVE-2026-86043) - Skipper has OPA body-authz bypass: truncated_body mitigation fails open on chunked/HTTP-2 (incomplete fix GHSA-8qqm-fp2q-v734)
-- [CVE-2026-77412](https://nvd.nist.gov/vuln/detail/CVE-2026-77412) - RabbitMQ amqp091-go: Denial of Service via Malicious Field Length in AMQP Client
-- [CVE-2026-77411](https://nvd.nist.gov/vuln/detail/CVE-2026-77411) - RabbitMQ amqp091-go: Protocol Desynchronization and Frame Injection via Integer Overflow in readLongstr
-- [CVE-2026-77410](https://nvd.nist.gov/vuln/detail/CVE-2026-77410) - RabbitMQ amqp091-go: Resource Exhaustion (OOM) via Unbounded Body Buffer Allocation
-- [CVE-2026-77408](https://nvd.nist.gov/vuln/detail/CVE-2026-77408) - RabbitMQ amqp091-go: Silent Data Truncation and State Corruption via Shortstr Integer Overflow
-- [CVE-2026-77407](https://nvd.nist.gov/vuln/detail/CVE-2026-77407) - RabbitMQ amqp091-go: Plaintext Credential Exposure via Exported PLAIN Authentication Struct Fields
-- [CVE-2026-77406](https://nvd.nist.gov/vuln/detail/CVE-2026-77406) - RabbitMQ amqp091-go: Consumer Message Flooding via Signed-to-Unsigned Integer Casting in Qos Configuration
-- [CVE-2026-77405](https://nvd.nist.gov/vuln/detail/CVE-2026-77405) - RabbitMQ amqp091-go: Missing Explicit TLS Minimum Version Configuration In URI Parser
-- [CVE-2026-77404](https://nvd.nist.gov/vuln/detail/CVE-2026-77404) - RabbitMQ amqp091-go: Connection Configuration Overwrite via Unsanitized TLS Path Parameter Injection
-- [CVE-2026-77403](https://nvd.nist.gov/vuln/detail/CVE-2026-77403) - RabbitMQ amqp091-go: Denial of Service via Sub-Spec Frame Size Negotiation
-- [CVE-2026-86071](https://nvd.nist.gov/vuln/detail/CVE-2026-86071) - Junrar: LocalFolderExtractor mkdir escape allows directory creation outside extraction root
-- [CVE-2026-77401](https://nvd.nist.gov/vuln/detail/CVE-2026-77401) - Zope AccessControl vulnerable to information disclosure through Python string `format` and `format_map` functions
+- [CVE-2026-54752](https://nvd.nist.gov/vuln/detail/CVE-2026-54752) - NetBox Device Type Library is a collection of community-sourced device type definitions for import into NetBox. The validation test harness can deserialize pull...
+- [CVE-2026-54916](https://nvd.nist.gov/vuln/detail/CVE-2026-54916) - NetBox Device Type Library is a collection of community-sourced device type definitions for import into NetBox. The absence of tests/init.py and the lack of --i...
+- [CVE-2026-93559](https://nvd.nist.gov/vuln/detail/CVE-2026-93559) - A vulnerability was identified in Forget-C Jellyfish AI Short Drama Studio 0.1.0-alpha/0.2.0/0.3.0/0.3.1/0.3.2. This affects an unknown function of the file bac...
+- [CVE-2026-91127](https://nvd.nist.gov/vuln/detail/CVE-2026-91127) - File Viewer: DOM XSS via unsafe hyperlink schemes in the legacy DOC renderer
+- [CVE-2026-77301](https://nvd.nist.gov/vuln/detail/CVE-2026-77301) - adm-zip: Uncontrolled memory allocation via the declared uncompressed size (DoS)
+- [CVE-2026-77339](https://nvd.nist.gov/vuln/detail/CVE-2026-77339) - Process Compose: Browser DNS rebinding lets websites control local process-compose MCP tools
+- [CVE-2026-84992](https://nvd.nist.gov/vuln/detail/CVE-2026-84992) - md-editor-v3: XSS via fenced-code language rendering bypass
+- [CVE-2026-63406](https://nvd.nist.gov/vuln/detail/CVE-2026-63406) - AnyCable: Telemetry Subsystem Contains Hardcoded Authentication Token and Transmits CLI Arguments Including Secrets
+- [CVE-2026-63349](https://nvd.nist.gov/vuln/detail/CVE-2026-63349) - AnyIO run_process/open_process ignores extra_groups and can retain parent supplementary groups
+- [CVE-2026-63374](https://nvd.nist.gov/vuln/detail/CVE-2026-63374) - AnyIO: TLSStream IDNA 2003 host name encoding enables potential TLS certificate spoofing
+- [CVE-2026-64847](https://nvd.nist.gov/vuln/detail/CVE-2026-64847) - AnyIO process-pool workers can block indefinitely on undrained stderr
+- [CVE-2026-63405](https://nvd.nist.gov/vuln/detail/CVE-2026-63405) - AnyCable: Pusher REST API Does Not Verify Request Body MD5 Enabling Signed-Request Replay with Arbitrary Body
+- [CVE-2026-58197](https://nvd.nist.gov/vuln/detail/CVE-2026-58197) - ToolHive: containerized MCP servers can reach host services via host.docker.internal, enabling lateral movement
+- [CVE-2026-61682](https://nvd.nist.gov/vuln/detail/CVE-2026-61682) - kcp front-proxy does not strip inbound X-Remote-* identity headers, allowing any authenticated client to inject groups/warrants and impersonate system:masters in any workspace
+- [CVE-2026-61833](https://nvd.nist.gov/vuln/detail/CVE-2026-61833) - zot: Bearer authentication maps DELETE to push scope, allowing unauthorized deletion
+- [CVE-2026-61795](https://nvd.nist.gov/vuln/detail/CVE-2026-61795) - Capsule: hostnameRegexHandler.OnUpdate validates stale (old) Tenant regex, allowing invalid AllowedHostnames regex to bypass webhook validation
+- [CVE-2026-61672](https://nvd.nist.gov/vuln/detail/CVE-2026-61672) - Capsule: Tenant owner bypasses Capsule's forbidden namespace/service/node label and annotation enforcement
+- [CVE-2026-61794](https://nvd.nist.gov/vuln/detail/CVE-2026-61794) - Capsule: Malformed ForbiddenAnnotations.Regex can bypass Tenant validation and trigger namespace admission panic
+- [GHSA-39wr-7q6h-cf68](https://github.com/advisories/GHSA-39wr-7q6h-cf68) - LMDeploy has an SSRF bypass
+- [CVE-2026-33625](https://nvd.nist.gov/vuln/detail/CVE-2026-33625) - LMDeploy vulnerable to arbitrary code execution via eval() of untrusted quant_dtype in model config loading
+- [CVE-2025-66455](https://nvd.nist.gov/vuln/detail/CVE-2025-66455) - LMDeploy has Remote Code Execution by Pickle Deserialization via handle_zmq_recv in lmdeploy/lmdeploy/pytorch/disagg/conn/engine_conn.py
+- [GHSA-jr78-w6w5-m8f8](https://github.com/advisories/GHSA-jr78-w6w5-m8f8) - Semantic MediaWiki'a missing authorization in the smwtask API module allows unauthenticated access to admin-only maintenance tasks
+- [GHSA-9rcc-pmj8-ffhr](https://github.com/advisories/GHSA-9rcc-pmj8-ffhr) - Semantic MediaWiki's Special:FacetedSearch cstate hidden inputs enable reflected XSS (residual of CVE-2025-10354)
+- [CVE-2026-77616](https://nvd.nist.gov/vuln/detail/CVE-2026-77616) - Semantic MediaWiki affected by reflected XSS in `Special:Ask` via a forged cursor pagination token
+- [CVE-2026-77610](https://nvd.nist.gov/vuln/detail/CVE-2026-77610) - Semantic MediaWiki has a query debug output XSS (`DebugFormatter`)
+- [CVE-2026-77609](https://nvd.nist.gov/vuln/detail/CVE-2026-77609) - Semantic MediaWiki has an open redirect in Special:URIResolver
+- [CVE-2026-77607](https://nvd.nist.gov/vuln/detail/CVE-2026-77607) - Semantic MediaWiki affected by Special:Ask table `sep` parameter reflected XSS
+- [CVE-2026-77608](https://nvd.nist.gov/vuln/detail/CVE-2026-77608) - Semantic MediaWiki has reflected XSS in `Special:SearchByProperty` (`property` and `value` parameters)
+- [CVE-2026-77606](https://nvd.nist.gov/vuln/detail/CVE-2026-77606) - Semantic MediaWiki has reflected XSS in Special:Ask plain table headers
+- [CVE-2025-61682](https://nvd.nist.gov/vuln/detail/CVE-2025-61682) - Semantic MediaWiki vulnerable to stored XSS through wikitext via improper use of non-reserved data attributes
+- [CVE-2025-53837](https://nvd.nist.gov/vuln/detail/CVE-2025-53837) - org.xwiki.rendering:xwiki-rendering-xml has an Eval Injection issue
+- [CVE-2026-77615](https://nvd.nist.gov/vuln/detail/CVE-2026-77615) - Opencast: Stored XSS in Paella player via WebVTT/DFXP caption cue text
