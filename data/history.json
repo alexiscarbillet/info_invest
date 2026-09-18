@@ -173,10 +173,11 @@
       "- GDDR7 Video Memory (VRAM) (2026-08-21)",
       "- **** HBM4 (High Bandwidth Memory) Integrated GPUs (2026-08-28)",
       "- **** The \"Angstrom Era\" CPUs (Intel 14A & TSMC A14 Nodes) (2026-09-04)",
-      "- ** Backside Power Delivery (BSPD) Motherboards & CPUs** (2026-09-11)"
+      "- ** Backside Power Delivery (BSPD) Motherboards & CPUs** (2026-09-11)",
+      "- **LPCAMM2 Desktop Transition (The End of the RAM Stick)** (2026-09-18)"
     ],
     "created_at": "2026-07-01T10:06:13.151752",
-    "updated_at": "2026-09-11T12:01:15.141203",
+    "updated_at": "2026-09-18T12:04:14.120646",
     "migrated_from": "hardware_history.txt",
     "entry_count": 13
   },
