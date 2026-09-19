@@ -146,10 +146,11 @@
       "- Shift Registers \u2013 Doing More with Less (2026-08-22)",
       "- Hall Effect Sensors \u2013 The Invisible Magnetic Compass (2026-08-29)",
       "- The Buck Converter \u2013 The Efficient Voltage Stepper (2026-09-05)",
-      "- The Boost Converter \u2013 The Electrical Trampoline (2026-09-12)"
+      "- The Boost Converter \u2013 The Electrical Trampoline (2026-09-12)",
+      "- The H-Bridge \u2013 The Steering Wheel of DC Motors (2026-09-19)"
     ],
     "created_at": "2026-07-01T10:06:13.149677",
-    "updated_at": "2026-09-12T11:27:11.122235",
+    "updated_at": "2026-09-19T11:46:59.951829",
     "migrated_from": "electricity_history.txt",
     "entry_count": 16
   },
