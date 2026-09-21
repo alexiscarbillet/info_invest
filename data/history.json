@@ -63,10 +63,11 @@
       "- GCP Google Cloud Dataflow (Date: 2026-08-17)",
       "- AWS Kinesis Data Streams (Date: 2026-08-24)",
       "- Azure Azure App Service (Date: 2026-08-31)",
-      "- GCP AlloyDB for PostgreSQL (Date: 2026-09-07)"
+      "- GCP AlloyDB for PostgreSQL (Date: 2026-09-07)",
+      "- AWS AppSync (Date: 2026-09-21)"
     ],
     "created_at": "2026-07-01T10:06:13.141904",
-    "updated_at": "2026-09-07T13:14:17.785026",
+    "updated_at": "2026-09-21T13:34:05.671679",
     "migrated_from": "history.txt",
     "entry_count": 21
   },
