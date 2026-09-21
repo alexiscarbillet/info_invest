@@ -218,10 +218,11 @@
       "- WINDOW_RANKING_LOGIC | Window Functions for Deduplication and Ranking (Date: 2026-08-24)",
       "- LATERAL_JOINS | Leveraging LATERAL Joins (and CROSS APPLY) for Row-Wise Logic (Date: 2026-08-31)",
       "- RECURSIVE_CTES | Navigating Hierarchical Data with Recursive CTEs (Date: 2026-09-07)",
-      "- CONDITIONAL_AGGREGATION | Efficient Reporting with Conditional Aggregation (Date: 2026-09-14)"
+      "- CONDITIONAL_AGGREGATION | Efficient Reporting with Conditional Aggregation (Date: 2026-09-14)",
+      "- TEMP_TABLES_VS_CTES | CTEs vs. Temporary Tables: When to Materialize (Date: 2026-09-21)"
     ],
     "created_at": "2026-08-17T17:33:43.271415",
-    "updated_at": "2026-09-14T20:51:49.920005"
+    "updated_at": "2026-09-21T20:56:22.094949"
   },
   "bash": {
     "entries": [
