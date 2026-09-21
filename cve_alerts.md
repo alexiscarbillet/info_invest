@@ -1,20 +1,16 @@
-# Daily CVE Alerts - 2026-09-19
+# Daily CVE Alerts - 2026-09-21
 
-Found **9** new CVE(s) across Azure, GCP, and GitHub since the previous check.
+Found **6** new CVE(s) across Azure, GCP, and GitHub since the previous check.
 
 ## Azure
 No new CVEs detected.
 
 ## GCP
-No new CVEs detected.
+- [CVE-2026-63373](https://nvd.nist.gov/vuln/detail/CVE-2026-63373) - draw.io is a configurable diagramming and whiteboarding application. Prior to version 30.2.7, the OAuth callback handler in src/main/java/com/mxgraph/online/Abs...
 
 ## GitHub
-- [GHSA-jgh3-fggc-mcpm](https://github.com/advisories/GHSA-jgh3-fggc-mcpm) - Obot: Server-Side Request Forgery via remote MCP server URL
-- [GHSA-pr6h-vr44-xq8j](https://github.com/advisories/GHSA-pr6h-vr44-xq8j) - Obot: MCP Registry API readable without authentication
-- [GHSA-xwmw-prc4-v3cr](https://github.com/advisories/GHSA-xwmw-prc4-v3cr) - Obot: OAuth Dynamic Client Registration Enables API Token Theft via Audience Confusion
-- [CVE-2026-71537](https://nvd.nist.gov/vuln/detail/CVE-2026-71537) - Paymenter has a credit-refund double-spend race condition in service downgrade (doUpgrade)
-- [CVE-2026-85058](https://nvd.nist.gov/vuln/detail/CVE-2026-85058) - io.moquette:moquette-broker has a Missing Authorization issue
-- [CVE-2026-59163](https://nvd.nist.gov/vuln/detail/CVE-2026-59163) - Mnemosyne has JWT signature verification bypass sync server that allows authentication bypass
-- [CVE-2026-63445](https://nvd.nist.gov/vuln/detail/CVE-2026-63445) - Perses's unvalidated project parameter enables filesystem path traversal
-- [CVE-2026-63199](https://nvd.nist.gov/vuln/detail/CVE-2026-63199) - Perses's missing authorization in datasource proxy allows cross-scope secret disclosure
-- [CVE-2026-63458](https://nvd.nist.gov/vuln/detail/CVE-2026-63458) - Perses's project query parameter authorization bypass exposes cross-project resources
+- [CVE-2026-65652](https://nvd.nist.gov/vuln/detail/CVE-2026-65652) - github.com/temporalio/tchannel-go did not validate the one-byte checksum-type field in inbound TChannel call frames. A network peer that can reach a listener ca...
+- [CVE-2026-65653](https://nvd.nist.gov/vuln/detail/CVE-2026-65653) - github.com/temporalio/tchannel-go did not reject TChannel call fragments containing checksum metadata but no length-prefixed argument chunks. The fragment reade...
+- [CVE-2026-65654](https://nvd.nist.gov/vuln/detail/CVE-2026-65654) - github.com/temporalio/ringpop-go enforces configured LabelOptions limits when an application changes the local node's labels, but affected versions do not apply...
+- [CVE-2026-55563](https://nvd.nist.gov/vuln/detail/CVE-2026-55563) - Feast is the open source feature store for AI and machine learning. Prior to 0.65.0, .github/workflows/pr_integration_tests.yml uses pull_request_target with th...
+- [CVE-2026-61687](https://nvd.nist.gov/vuln/detail/CVE-2026-61687) - Hatchet - Unauthenticated OAuth state CSRF / login-CSRF via empty-state collision in ValidateOAuthState
