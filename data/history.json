@@ -9,10 +9,11 @@
       "- MoE-Sparse-Routing-Architecture | Mixture-of-Experts (MoE) is a sparse neural network architecture that replaces d... (Date: 2026-08-25)",
       "- KV-Cache-Optimization | KV-Caching (Key-Value Caching) is a memory management technique used during auto... (Date: 2026-09-01)",
       "- GQA-Grouped-Query-Attention | Grouped-Query Attention (GQA) is an architectural optimization for Transformers ... (Date: 2026-09-08)",
-      "- VectorDB-HNSW-Indexing | Hierarchical Navigable Small World (HNSW) is a graph-based indexing algorithm fo... (Date: 2026-09-15)"
+      "- VectorDB-HNSW-Indexing | Hierarchical Navigable Small World (HNSW) is a graph-based indexing algorithm fo... (Date: 2026-09-15)",
+      "- Speculative-Decoding-Inference-Acceleration | Speculative Decoding is an inference optimization technique where a small, compu... (Date: 2026-09-22)"
     ],
     "created_at": "2026-07-01T10:06:13.138434",
-    "updated_at": "2026-09-15T20:07:43.476769",
+    "updated_at": "2026-09-22T20:05:39.189012",
     "migrated_from": "ai_history.txt",
     "entry_count": 1
   },
