@@ -1,44 +1,41 @@
-# Daily CVE Alerts - 2026-09-23
+# Daily CVE Alerts - 2026-09-24
 
-Found **34** new CVE(s) across Azure, GCP, and GitHub since the previous check.
+Found **30** new CVE(s) across Azure, GCP, and GitHub since the previous check.
 
 ## Azure
 No new CVEs detected.
 
 ## GCP
-- [CVE-2026-86708](https://nvd.nist.gov/vuln/detail/CVE-2026-86708) - ZohoCorp ManageEngine Applications Manager versions 182200 and below were vulnerable to exposure of a Google Cloud service-account private key in the Applicatio...
+No new CVEs detected.
 
 ## GitHub
-- [CVE-2026-75101](https://nvd.nist.gov/vuln/detail/CVE-2026-75101) - An authorization bypass vulnerability was identified in GitHub Enterprise Server that allowed any authenticated user of the instance to read the raw diff or pat...
-- [CVE-2026-77912](https://nvd.nist.gov/vuln/detail/CVE-2026-77912) - A stored cross-site scripting (XSS) vulnerability was identified in GitHub Enterprise Server that allowed an authenticated attacker to inject arbitrary HTML att...
-- [CVE-2026-77987](https://nvd.nist.gov/vuln/detail/CVE-2026-77987) - A server-side request forgery (SSRF) vulnerability was identified in the notebook viewer of GitHub Enterprise Server. The notebook viewer validated the scheme a...
-- [CVE-2026-77421](https://nvd.nist.gov/vuln/detail/CVE-2026-77421) - JLine: ReDoS in Nano Editor Regex Search Mode
-- [CVE-2026-77422](https://nvd.nist.gov/vuln/detail/CVE-2026-77422) - JLine: ReDoS in Built-in grep Command Amplified by Automatic `.*` Wrapping
-- [CVE-2026-56679](https://nvd.nist.gov/vuln/detail/CVE-2026-56679) - 9router: Mass assignment in PATCH /api/settings allows authenticated authorization downgrade
-- [CVE-2026-56678](https://nvd.nist.gov/vuln/detail/CVE-2026-56678) - 9router: Kiro region injection allows authenticated SSRF with Authorization header forwarding
-- [CVE-2026-56676](https://nvd.nist.gov/vuln/detail/CVE-2026-56676) - 9router: Image prefetch DNS rebinding allows SSRF to internal services
-- [CVE-2026-56675](https://nvd.nist.gov/vuln/detail/CVE-2026-56675) - 9router /v1 APIs has unauthenticated access via reverse proxy locality collapse
-- [CVE-2026-77420](https://nvd.nist.gov/vuln/detail/CVE-2026-77420) - JLine: ReDoS via `HISTORY_IGNORE` Configuration Variable
-- [CVE-2026-85724](https://nvd.nist.gov/vuln/detail/CVE-2026-85724) - Moquette: Pattern-ACL wildcard injection (cross-tenant authorization bypass) plus a remote-unauthenticated DoS cluster, a Will-message authorization bypass, and a cross-session durable-corruption bug
-- [CVE-2026-73858](https://nvd.nist.gov/vuln/detail/CVE-2026-73858) - Solspace Freeform: Limited Twig template injection via submitted field values
-- [CVE-2026-88974](https://nvd.nist.gov/vuln/detail/CVE-2026-88974) - WPGraphQL: Contributor can publish and modify posts without the required capabilities via updatePost
-- [CVE-2026-63000](https://nvd.nist.gov/vuln/detail/CVE-2026-63000) - REDAXO: Missing CSRF Protection on Package Update Action Allows Forced Addon Updates
-- [CVE-2026-63002](https://nvd.nist.gov/vuln/detail/CVE-2026-63002) - REDAXO: Stored XSS in Mediapool Sync Page via Unescaped Filesystem Filenames
-- [CVE-2026-63001](https://nvd.nist.gov/vuln/detail/CVE-2026-63001) - REDAXO: Stored XSS via Unescaped Media Manager Type Name in `mediaIsInUse()`
-- [CVE-2026-54892](https://nvd.nist.gov/vuln/detail/CVE-2026-54892) - Plug: quadratic-time decoding of nested query/body parameters enables denial of service
-- [CVE-2026-61541](https://nvd.nist.gov/vuln/detail/CVE-2026-61541) - Zapros has an Unbounded Content-Encoding decompression chain that allows denial of service
-- [CVE-2026-61652](https://nvd.nist.gov/vuln/detail/CVE-2026-61652) - Zapros: Streaming decoders ignored the requested chunk size, allowing a single compressed response chunk to allocate unbounded memory (decompression bomb)
-- [CVE-2026-57149](https://nvd.nist.gov/vuln/detail/CVE-2026-57149) - plone.app.portlets Vulnerable to Remote Code Execution via TALES Injection
-- [CVE-2026-91130](https://nvd.nist.gov/vuln/detail/CVE-2026-91130) - Home Assistant: XSS in Statistics Graph Card
-- [CVE-2026-91129](https://nvd.nist.gov/vuln/detail/CVE-2026-91129) - Home Assistant: mDNS Server-Side Request Forgery
-- [CVE-2026-88010](https://nvd.nist.gov/vuln/detail/CVE-2026-88010) - Traefik: BasicAuth singleflight coalescing reintroduces an unauthenticated username-enumeration timing oracle
-- [CVE-2026-88978](https://nvd.nist.gov/vuln/detail/CVE-2026-88978) - Hatchet DurableTask WorkerStatus gRPC resolves caller-supplied durable-task UUIDs via ListSatisfiedEntries with no tenant_id filter
-- [CVE-2026-84298](https://nvd.nist.gov/vuln/detail/CVE-2026-84298) - Hatchet: Cross-tenant durable callback payload disclosure in Hatchet V1 Dispatcher
-- [CVE-2026-79913](https://nvd.nist.gov/vuln/detail/CVE-2026-79913) - Cloudreve: SSRF guard bypass: checkIP does not decode IPv6-transition wrappers (NAT64, IPv4-compatible, 6to4) reaching internal and cloud-metadata addresses
-- [CVE-2026-79767](https://nvd.nist.gov/vuln/detail/CVE-2026-79767) - Gardener: Authorization Bypass via Group Subject Injection
-- [CVE-2026-77637](https://nvd.nist.gov/vuln/detail/CVE-2026-77637) - Cloudreve: Privilege Scope Bypass: State-Mutating Admin Operations Accessible via Read-Only OAuth Scope
-- [CVE-2026-77633](https://nvd.nist.gov/vuln/detail/CVE-2026-77633) - Cloudreve: Storage-quota TOCTOU race allows quota bypass and storage-based denial of service
-- [CVE-2026-94462](https://nvd.nist.gov/vuln/detail/CVE-2026-94462) - Spree: Broken Access Control in `PATCH /api/v3/store/carts/:id/associate` (IDOR)
-- [CVE-2026-86062](https://nvd.nist.gov/vuln/detail/CVE-2026-86062) - lightrag-hku: Stored Cross-Site Scripting (XSS) in the LightRAG WebUI chat/answer renderer via ingested content
-- [CVE-2026-85740](https://nvd.nist.gov/vuln/detail/CVE-2026-85740) - lightrag-hku: SSRF via IPv6-transition address bypass (NAT64, IPv4-compatible, 6to4) of the native-markdown image-download guard
-- [CVE-2026-85734](https://nvd.nist.gov/vuln/detail/CVE-2026-85734) - lightrag-hku: No Rate Limiting on /login Endpoint Allows Brute-Force Attacks
+- [CVE-2026-63498](https://nvd.nist.gov/vuln/detail/CVE-2026-63498) - Snipe-IT: Stored XSS via Inline XML Rendering in the Uploaded Files API
+- [CVE-2026-85056](https://nvd.nist.gov/vuln/detail/CVE-2026-85056) - ZITADEL: MFA bypass via session reuse in Login V2
+- [CVE-2026-85057](https://nvd.nist.gov/vuln/detail/CVE-2026-85057) - ZITADEL: Actions V1 sandbox escape: host file read via require()
+- [CVE-2026-62368](https://nvd.nist.gov/vuln/detail/CVE-2026-62368) - Snipe-IT: Stored XSS via Custom Field name in asset-list column headers
+- [CVE-2026-62286](https://nvd.nist.gov/vuln/detail/CVE-2026-62286) - Dozzle label filters do not restrict container event and statistics streams
+- [CVE-2026-63493](https://nvd.nist.gov/vuln/detail/CVE-2026-63493) - Snipe-IT: 2FA bypass via the API token flow
+- [CVE-2026-19730](https://nvd.nist.gov/vuln/detail/CVE-2026-19730) - podman quadlet install --replace does not fully replace the old file
+- [CVE-2026-92164](https://nvd.nist.gov/vuln/detail/CVE-2026-92164) - Streamlink: HTTPSession follows HTTP redirects into file:// URLs, reading local files
+- [CVE-2026-59167](https://nvd.nist.gov/vuln/detail/CVE-2026-59167) - SunEditor: Critical XSS vulnerability - sanitizer bypass
+- [CVE-2026-62998](https://nvd.nist.gov/vuln/detail/CVE-2026-62998) - REDAXO: Unwhitelisted ORDER BY Column in rex_list Allows Authenticated Column Enumeration
+- [CVE-2026-56669](https://nvd.nist.gov/vuln/detail/CVE-2026-56669) - elysia has Inefficient Algorithmic Complexity and Interpretation Conflict
+- [CVE-2026-61685](https://nvd.nist.gov/vuln/detail/CVE-2026-61685) - ReactPress has SQL injection via dynamic column names in TypeORM query builders
+- [GHSA-8pcw-h6w9-h46g](https://github.com/advisories/GHSA-8pcw-h6w9-h46g) - plone.app.contenttypes has a Denial of Service in File Upload due to excessive filename length
+- [CVE-2026-57576](https://nvd.nist.gov/vuln/detail/CVE-2026-57576) - plone.app.dexterity has a Denial of Service due to excessive title or description length
+- [CVE-2026-77394](https://nvd.nist.gov/vuln/detail/CVE-2026-77394) - OpenC3 COSMOS: Stored, cross-user XSS via Telemetry screen BUTTON widget
+- [CVE-2026-82407](https://nvd.nist.gov/vuln/detail/CVE-2026-82407) - Klever-Go: Validator registration accepts an unvalidated BLS public key → consensus liveness DoS
+- [CVE-2026-82409](https://nvd.nist.gov/vuln/detail/CVE-2026-82409) - Klever-Go: Elasticsearch bulk / painless injection via on-chain account name -> explorer/indexer data forgery
+- [CVE-2026-82406](https://nvd.nist.gov/vuln/detail/CVE-2026-82406) - Klever-Go: Zombie-order theft: `Buy` missing `IsClaimed` guard in native marketplace
+- [CVE-2026-76089](https://nvd.nist.gov/vuln/detail/CVE-2026-76089) - Formie: Missing authorization on sent notification resend modal exposes submission PII
+- [CVE-2026-61814](https://nvd.nist.gov/vuln/detail/CVE-2026-61814) - Jawn: Quadratic parsing effort in AsyncParser
+- [CVE-2026-59990](https://nvd.nist.gov/vuln/detail/CVE-2026-59990) - Jawn: Uncontrolled nesting depth in JSON parser
+- [CVE-2026-82405](https://nvd.nist.gov/vuln/detail/CVE-2026-82405) - Klever-Go Account takeover: `kleverUpdateAccountPermission` authorizes on attacker-controlled `RecipientAddr` instead of the authenticated caller
+- [CVE-2026-86065](https://nvd.nist.gov/vuln/detail/CVE-2026-86065) - Klever-Go: Unauthenticated WebSocket /subscribe: no read-size limit, no connection cap, permissive origin -> remote node memory/goroutine exhaustion (DoS)
+- [CVE-2026-86064](https://nvd.nist.gov/vuln/detail/CVE-2026-86064) - Klever-Go: /log controls global node logging
+- [CVE-2026-93421](https://nvd.nist.gov/vuln/detail/CVE-2026-93421) - Mesop: Unauthenticated ANSI Escape Sequence Injection in CSP Reporting Endpoint
+- [CVE-2026-77602](https://nvd.nist.gov/vuln/detail/CVE-2026-77602) - OpenC3 COSMOS: Authenticated remote code execution via the user-writable config overlay (table definitions, cmd/tlm definitions, and script suites)
+- [CVE-2026-77601](https://nvd.nist.gov/vuln/detail/CVE-2026-77601) - OpenC3 COSMOS: Authenticated OS command injection via the `pypi_url` setting
+- [CVE-2026-61695](https://nvd.nist.gov/vuln/detail/CVE-2026-61695) - Wire Swift runtime: negative LENGTH_DELIMITED length in skipGroup() crashes any protobuf-decoding service
+- [CVE-2026-76087](https://nvd.nist.gov/vuln/detail/CVE-2026-76087) - Formie: Unauthenticated users can overwrite incomplete submissions via submit action
+- [CVE-2026-76086](https://nvd.nist.gov/vuln/detail/CVE-2026-76086) - Formie: Integration form-settings action allows SSRF and exfiltration of stored integration credentials
