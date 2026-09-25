@@ -1,41 +1,42 @@
-# Daily CVE Alerts - 2026-09-24
+# Daily CVE Alerts - 2026-09-25
 
-Found **30** new CVE(s) across Azure, GCP, and GitHub since the previous check.
+Found **32** new CVE(s) across Azure, GCP, and GitHub since the previous check.
 
 ## Azure
-No new CVEs detected.
+- [CVE-2026-97636](https://nvd.nist.gov/vuln/detail/CVE-2026-97636) - Apache Airflow HashiCorp provider: the HashiCorp Vault secrets backend's team-scope guard can be bypassed with a user-controlled key. In a multi-team deployment...
 
 ## GCP
 No new CVEs detected.
 
 ## GitHub
-- [CVE-2026-63498](https://nvd.nist.gov/vuln/detail/CVE-2026-63498) - Snipe-IT: Stored XSS via Inline XML Rendering in the Uploaded Files API
-- [CVE-2026-85056](https://nvd.nist.gov/vuln/detail/CVE-2026-85056) - ZITADEL: MFA bypass via session reuse in Login V2
-- [CVE-2026-85057](https://nvd.nist.gov/vuln/detail/CVE-2026-85057) - ZITADEL: Actions V1 sandbox escape: host file read via require()
-- [CVE-2026-62368](https://nvd.nist.gov/vuln/detail/CVE-2026-62368) - Snipe-IT: Stored XSS via Custom Field name in asset-list column headers
-- [CVE-2026-62286](https://nvd.nist.gov/vuln/detail/CVE-2026-62286) - Dozzle label filters do not restrict container event and statistics streams
-- [CVE-2026-63493](https://nvd.nist.gov/vuln/detail/CVE-2026-63493) - Snipe-IT: 2FA bypass via the API token flow
-- [CVE-2026-19730](https://nvd.nist.gov/vuln/detail/CVE-2026-19730) - podman quadlet install --replace does not fully replace the old file
-- [CVE-2026-92164](https://nvd.nist.gov/vuln/detail/CVE-2026-92164) - Streamlink: HTTPSession follows HTTP redirects into file:// URLs, reading local files
-- [CVE-2026-59167](https://nvd.nist.gov/vuln/detail/CVE-2026-59167) - SunEditor: Critical XSS vulnerability - sanitizer bypass
-- [CVE-2026-62998](https://nvd.nist.gov/vuln/detail/CVE-2026-62998) - REDAXO: Unwhitelisted ORDER BY Column in rex_list Allows Authenticated Column Enumeration
-- [CVE-2026-56669](https://nvd.nist.gov/vuln/detail/CVE-2026-56669) - elysia has Inefficient Algorithmic Complexity and Interpretation Conflict
-- [CVE-2026-61685](https://nvd.nist.gov/vuln/detail/CVE-2026-61685) - ReactPress has SQL injection via dynamic column names in TypeORM query builders
-- [GHSA-8pcw-h6w9-h46g](https://github.com/advisories/GHSA-8pcw-h6w9-h46g) - plone.app.contenttypes has a Denial of Service in File Upload due to excessive filename length
-- [CVE-2026-57576](https://nvd.nist.gov/vuln/detail/CVE-2026-57576) - plone.app.dexterity has a Denial of Service due to excessive title or description length
-- [CVE-2026-77394](https://nvd.nist.gov/vuln/detail/CVE-2026-77394) - OpenC3 COSMOS: Stored, cross-user XSS via Telemetry screen BUTTON widget
-- [CVE-2026-82407](https://nvd.nist.gov/vuln/detail/CVE-2026-82407) - Klever-Go: Validator registration accepts an unvalidated BLS public key → consensus liveness DoS
-- [CVE-2026-82409](https://nvd.nist.gov/vuln/detail/CVE-2026-82409) - Klever-Go: Elasticsearch bulk / painless injection via on-chain account name -> explorer/indexer data forgery
-- [CVE-2026-82406](https://nvd.nist.gov/vuln/detail/CVE-2026-82406) - Klever-Go: Zombie-order theft: `Buy` missing `IsClaimed` guard in native marketplace
-- [CVE-2026-76089](https://nvd.nist.gov/vuln/detail/CVE-2026-76089) - Formie: Missing authorization on sent notification resend modal exposes submission PII
-- [CVE-2026-61814](https://nvd.nist.gov/vuln/detail/CVE-2026-61814) - Jawn: Quadratic parsing effort in AsyncParser
-- [CVE-2026-59990](https://nvd.nist.gov/vuln/detail/CVE-2026-59990) - Jawn: Uncontrolled nesting depth in JSON parser
-- [CVE-2026-82405](https://nvd.nist.gov/vuln/detail/CVE-2026-82405) - Klever-Go Account takeover: `kleverUpdateAccountPermission` authorizes on attacker-controlled `RecipientAddr` instead of the authenticated caller
-- [CVE-2026-86065](https://nvd.nist.gov/vuln/detail/CVE-2026-86065) - Klever-Go: Unauthenticated WebSocket /subscribe: no read-size limit, no connection cap, permissive origin -> remote node memory/goroutine exhaustion (DoS)
-- [CVE-2026-86064](https://nvd.nist.gov/vuln/detail/CVE-2026-86064) - Klever-Go: /log controls global node logging
-- [CVE-2026-93421](https://nvd.nist.gov/vuln/detail/CVE-2026-93421) - Mesop: Unauthenticated ANSI Escape Sequence Injection in CSP Reporting Endpoint
-- [CVE-2026-77602](https://nvd.nist.gov/vuln/detail/CVE-2026-77602) - OpenC3 COSMOS: Authenticated remote code execution via the user-writable config overlay (table definitions, cmd/tlm definitions, and script suites)
-- [CVE-2026-77601](https://nvd.nist.gov/vuln/detail/CVE-2026-77601) - OpenC3 COSMOS: Authenticated OS command injection via the `pypi_url` setting
-- [CVE-2026-61695](https://nvd.nist.gov/vuln/detail/CVE-2026-61695) - Wire Swift runtime: negative LENGTH_DELIMITED length in skipGroup() crashes any protobuf-decoding service
-- [CVE-2026-76087](https://nvd.nist.gov/vuln/detail/CVE-2026-76087) - Formie: Unauthenticated users can overwrite incomplete submissions via submit action
-- [CVE-2026-76086](https://nvd.nist.gov/vuln/detail/CVE-2026-76086) - Formie: Integration form-settings action allows SSRF and exfiltration of stored integration credentials
+- [CVE-2026-97731](https://nvd.nist.gov/vuln/detail/CVE-2026-97731) - MinIO through 7aac2a2 does not verify that every x-amz-* header present on a request also appears in the client-supplied X-Amz-SignedHeaders list. extractSigned...
+- [CVE-2026-92161](https://nvd.nist.gov/vuln/detail/CVE-2026-92161) - FriendsOfFlarum OAuth: Unauthenticated account takeover via unverified email trust in Discord OAuth provider
+- [CVE-2026-57440](https://nvd.nist.gov/vuln/detail/CVE-2026-57440) - Mediawiki EmbedVideo Extension has stored XSS via malformed src url with $wgEmbedVideoRequireConsent disabled
+- [CVE-2026-61823](https://nvd.nist.gov/vuln/detail/CVE-2026-61823) - code16 Sharp vulnerable to stored XSS via iframe srcdoc Attribute
+- [CVE-2026-61825](https://nvd.nist.gov/vuln/detail/CVE-2026-61825) - code16/sharp has a stored XSS via data-html-content Sanitizer Bypass
+- [CVE-2026-57232](https://nvd.nist.gov/vuln/detail/CVE-2026-57232) - Contao: Server-Side Request Forgery (SSRF) via Unvalidated RSS Feed URL in Feed Reader Module
+- [CVE-2026-57179](https://nvd.nist.gov/vuln/detail/CVE-2026-57179) - social-auth-core has a Session Fixation issue
+- [CVE-2026-57178](https://nvd.nist.gov/vuln/detail/CVE-2026-57178) - social-auth-core: VK App backend accepts unsigned callback data when auth_key is missing
+- [CVE-2026-57177](https://nvd.nist.gov/vuln/detail/CVE-2026-57177) - social-auth-core has Login CSRF via Missing State Parameter in LoginRadius Backend
+- [CVE-2026-57176](https://nvd.nist.gov/vuln/detail/CVE-2026-57176) - social-auth-core Vulnerable to Account Takeover via Identity Binding Flaw in Vend Backend
+- [CVE-2026-57175](https://nvd.nist.gov/vuln/detail/CVE-2026-57175) - social-auth-core has an Improper Authentication issue
+- [CVE-2026-55736](https://nvd.nist.gov/vuln/detail/CVE-2026-55736) - Ash: Private action arguments can be set by user input via string-keyed params and atomic changesets
+- [CVE-2026-57171](https://nvd.nist.gov/vuln/detail/CVE-2026-57171) - Trestle is vulnerable to arbitrary file write via path traversal in author generate commands (Incomplete fix of CVE-2026-46345)
+- [CVE-2026-57170](https://nvd.nist.gov/vuln/detail/CVE-2026-57170) - Trestle SSTI in Jinja2 include tags allows arbitrary code execution (Incomplete fix of CVE-2026-46439)
+- [CVE-2026-59723](https://nvd.nist.gov/vuln/detail/CVE-2026-59723) - Cline: Cross-Origin WebSocket Hijacking in Cline Hub Dashboard (`/browser` endpoint)
+- [CVE-2026-61815](https://nvd.nist.gov/vuln/detail/CVE-2026-61815) - zbateson/mail-mime-parser has CRLF header injection via attachment filename
+- [CVE-2026-61816](https://nvd.nist.gov/vuln/detail/CVE-2026-61816) - zbateson/mail-mime-parser has uncontrolled resource consumption (CPU/memory DoS) parsing untrusted MIME
+- [CVE-2026-59980](https://nvd.nist.gov/vuln/detail/CVE-2026-59980) - hpack: Unbounded variable integer decoding can cause run-away computation on malformed input
+- [CVE-2026-61782](https://nvd.nist.gov/vuln/detail/CVE-2026-61782) - @rsdoctor/rspack-plugin has Unauthenticated HTTP API that Exposes Project Source Code and Build Metadata
+- [CVE-2026-57231](https://nvd.nist.gov/vuln/detail/CVE-2026-57231) - Podman: Malformed Image can trick podman run into leaking host environment variables into the container
+- [CVE-2026-56742](https://nvd.nist.gov/vuln/detail/CVE-2026-56742) - Cilium: Namespaced HTTPRoutes can redirect traffic to other namespaces
+- [CVE-2026-61788](https://nvd.nist.gov/vuln/detail/CVE-2026-61788) - @bytebase/dbhub's read-only mode does not prevent database writes
+- [CVE-2026-61742](https://nvd.nist.gov/vuln/detail/CVE-2026-61742) - DBHub HTTP transport DNS rebinding allows unauthenticated browser-origin SQL execution
+- [CVE-2026-61741](https://nvd.nist.gov/vuln/detail/CVE-2026-61741) - http4s-scala-xml has an XML External Entity (XXE) processing issue
+- [CVE-2026-61784](https://nvd.nist.gov/vuln/detail/CVE-2026-61784) - xhtml-purifier has HTML attribute-injection (sanitizer bypass) that leads to XSS
+- [CVE-2026-56744](https://nvd.nist.gov/vuln/detail/CVE-2026-56744) - `@bsv/wallet-toolbox` / `-client` / `-mobile` don't verify storage-supplied recipient output scripts against caller-requested outputs in createAction
+- [CVE-2026-56738](https://nvd.nist.gov/vuln/detail/CVE-2026-56738) - phpMyFAQ has SQL Injection in `StopWords::add()` — Unescaped Stop Word Insertion
+- [CVE-2026-56737](https://nvd.nist.gov/vuln/detail/CVE-2026-56737) - phpMyFAQ's two-factor authentication login bypasses the password factor
+- [CVE-2026-56736](https://nvd.nist.gov/vuln/detail/CVE-2026-56736) - phpMyFAQ has Stored XSS in Admin FAQ Editor via HTML Entity Bypass in Frontend FAQ Submission
+- [GHSA-g28h-2cmm-rj9x](https://github.com/advisories/GHSA-g28h-2cmm-rj9x) - langchain-nvidia-ai-endpoints has local file disclosure through VLM image inputs
+- [CVE-2026-57439](https://nvd.nist.gov/vuln/detail/CVE-2026-57439) - CyberChef: Prototype pollution in Series Chart operation
