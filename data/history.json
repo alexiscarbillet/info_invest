@@ -197,10 +197,11 @@
       "- DNS-Resolution-The-Digital-Phonebook | You just launched a new online boutique, \"LuxuryLinens.com,\"... (Date: 2026-08-29)",
       "- IP-Architecture-Office-Expansion | A fast-growing startup called \"QuickStream\" has moved into a... (Date: 2026-09-04)",
       "- Protocol-Duel-TCP-UDP | You are watching a high-stakes live championship football ma... (Date: 2026-09-11)",
-      "- Protocol-Reliability-TCP-UDP | You are building \"GlobalStream,\" an app that combines a high... (Date: 2026-09-18)"
+      "- Protocol-Reliability-TCP-UDP | You are building \"GlobalStream,\" an app that combines a high... (Date: 2026-09-18)",
+      "- Speed-vs-Accuracy-TCP-UDP | You are watching a live championship football game on your p... (Date: 2026-09-25)"
     ],
     "created_at": "2026-07-01T10:06:13.153355",
-    "updated_at": "2026-09-18T19:29:35.567797",
+    "updated_at": "2026-09-25T20:20:41.218103",
     "migrated_from": "network_history.txt",
     "entry_count": 1
   },
