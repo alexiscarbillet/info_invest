@@ -45,7 +45,7 @@ jobs:
           username: ${{ secrets.EMAIL_USERNAME }}
           password: ${{ secrets.EMAIL_PASSWORD }}
           subject: "Canada Daily News"
-          to: ${{ secrets.EMAIL_ADDITIONAL_RECIPIENT && format('{0},{1}', secrets.EMAIL_USERNAME, vars.EMAIL_ADDITIONAL_RECIPIENT) || secrets.EMAIL_USERNAME }}
+          to: ${{ secrets.EMAIL_ADDITIONAL_RECIPIENT && format('{0},{1}', secrets.EMAIL_USERNAME, secrets.EMAIL_ADDITIONAL_RECIPIENT) || secrets.EMAIL_USERNAME }}
           from: "Canada Daily News"
           convert_markdown: true
           html_body: file://canada_news.md
