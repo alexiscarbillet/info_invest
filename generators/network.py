@@ -14,7 +14,7 @@ class NetworkGenerator(BaseGenerator):
         super().__init__(topic="network")
         self.report_path = os.path.join(os.path.dirname(os.path.dirname(__file__)), "network_report.md")
     
-def create_prompt(self, history: str) -> str:
+    def create_prompt(self, history: str) -> str:
         """Create the network prompt."""
         return f"""
 You are an elite Senior Network Infrastructure & Cloud Architect who is also a patient, world-class educator. 
