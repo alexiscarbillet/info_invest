@@ -30,7 +30,7 @@ YOUR TASK:
 2. Provide a foundational, step-by-step architectural breakdown of the TARGET FOCUS AREA within this scenario.
 
 OUTPUT FORMAT REQUIREMENTS:
-- On the very first line, provide a unique tracking ID format: "NET_ID: [Short-Unique-Name]" (e.g., NET_ID: Protocol-DeepDive-TCP-UDP). No asterisks on this line.
+- On the very first line, provide a unique tracking ID format: "NET_ID: [Short-Unique-Name]" (e.g., NET_ID: Protocol-DeepDive-TCP-UDP). No asterisks on this line. Do not use a previous topic (e.g., UDP vs TCP).
 - On the second line, provide the scenario description format: "SCENARIO: [1-2 sentences describing the specific everyday digital problem]"
 - Below that, provide the full structural Markdown report.
 """
