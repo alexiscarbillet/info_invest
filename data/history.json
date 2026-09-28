@@ -227,10 +227,11 @@
       "- LATERAL_JOINS | Leveraging LATERAL Joins (and CROSS APPLY) for Row-Wise Logic (Date: 2026-08-31)",
       "- RECURSIVE_CTES | Navigating Hierarchical Data with Recursive CTEs (Date: 2026-09-07)",
       "- CONDITIONAL_AGGREGATION | Efficient Reporting with Conditional Aggregation (Date: 2026-09-14)",
-      "- TEMP_TABLES_VS_CTES | CTEs vs. Temporary Tables: When to Materialize (Date: 2026-09-21)"
+      "- TEMP_TABLES_VS_CTES | CTEs vs. Temporary Tables: When to Materialize (Date: 2026-09-21)",
+      "- ANTI_JOIN_PATTERNS | Efficiently Finding Missing Records with Anti-Joins (Date: 2026-09-28)"
     ],
     "created_at": "2026-08-17T17:33:43.271415",
-    "updated_at": "2026-09-21T20:56:22.094949"
+    "updated_at": "2026-09-28T22:30:32.601823"
   },
   "bash": {
     "entries": [
