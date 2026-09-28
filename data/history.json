@@ -66,10 +66,11 @@
       "- AWS Kinesis Data Streams (Date: 2026-08-24)",
       "- Azure Azure App Service (Date: 2026-08-31)",
       "- GCP AlloyDB for PostgreSQL (Date: 2026-09-07)",
-      "- AWS AppSync (Date: 2026-09-21)"
+      "- AWS AppSync (Date: 2026-09-21)",
+      "- Azure Azure Logic Apps (Date: 2026-09-28)"
     ],
     "created_at": "2026-07-01T10:06:13.141904",
-    "updated_at": "2026-09-21T13:34:05.671679",
+    "updated_at": "2026-09-28T14:53:33.275512",
     "migrated_from": "history.txt",
     "entry_count": 21
   },
