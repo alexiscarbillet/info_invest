@@ -1,41 +1,44 @@
-# Daily CVE Alerts - 2026-09-29
+# Daily CVE Alerts - 2026-09-30
 
-Found **30** new CVE(s) across Azure, GCP, and GitHub since the previous check.
+Found **34** new CVE(s) across Azure, GCP, and GitHub since the previous check.
 
 ## Azure
-No new CVEs detected.
+- [CVE-2026-93853](https://nvd.nist.gov/vuln/detail/CVE-2026-93853) - Unverified ownership in Barman snapshot backup deletion allows a principal who can write the backup catalog to cause Barman to delete unrelated cloud snapshots....
 
 ## GCP
 No new CVEs detected.
 
 ## GitHub
-- [GHSA-rcw4-f5rp-g42v](https://github.com/advisories/GHSA-rcw4-f5rp-g42v) - adm-zip: Decompression-bomb protection (fix for CVE-2026-39244) can be bypassed by declaring uncompressed size as 0
-- [CVE-2026-102282](https://nvd.nist.gov/vuln/detail/CVE-2026-102282) - adm-zip extraction preserves SUID/SGID bits from untrusted ZIPs -> local privilege escalation
-- [CVE-2026-102279](https://nvd.nist.gov/vuln/detail/CVE-2026-102279) - Laravel: XSS in Debug Page Information
-- [GHSA-8vvx-rff5-p5rq](https://github.com/advisories/GHSA-8vvx-rff5-p5rq) - Nodemailer: Nested structured recipient arrays bypass the parser depth limit and cause stack exhaustion DoS
-- [CVE-2026-102274](https://nvd.nist.gov/vuln/detail/CVE-2026-102274) - PyJWT: Malformed RSA JWK aborts parsing of an entire JWK Set
-- [CVE-2026-18149](https://nvd.nist.gov/vuln/detail/CVE-2026-18149) - undici vulnerable to Denial of Service via orphaned RetryHandler response body
-- [CVE-2026-18540](https://nvd.nist.gov/vuln/detail/CVE-2026-18540) - undici vulnerable to downstream response splitting via retry interceptor
-- [CVE-2026-19534](https://nvd.nist.gov/vuln/detail/CVE-2026-19534) - undici vulnerable to Denial of Service via unrequested WebSocket subprotocol
-- [CVE-2026-84890](https://nvd.nist.gov/vuln/detail/CVE-2026-84890) - undici vulnerable to Denial of Service via unbounded decompression of compressed responses
-- [CVE-2026-84933](https://nvd.nist.gov/vuln/detail/CVE-2026-84933) - undici vulnerable to cross-user cookie disclosure via Set-Cookie caching in shared caches
-- [CVE-2026-84947](https://nvd.nist.gov/vuln/detail/CVE-2026-84947) - undici vulnerable to response truncation via oversized chunked responses in the dump interceptor
-- [CVE-2026-84961](https://nvd.nist.gov/vuln/detail/CVE-2026-84961) - undici vulnerable to TLS certificate validation bypass via dropped connect options in BalancedPool
-- [CVE-2026-85008](https://nvd.nist.gov/vuln/detail/CVE-2026-85008) - undici vulnerable to caching and replay of unsafe HTTP method responses
-- [CVE-2026-85152](https://nvd.nist.gov/vuln/detail/CVE-2026-85152) - undici vulnerable to cross-origin cache poisoning via missing origin isolation in interceptors
-- [CVE-2026-85014](https://nvd.nist.gov/vuln/detail/CVE-2026-85014) - undici vulnerable to Denial of Service via WebSocketStream unclean close
-- [CVE-2026-102601](https://nvd.nist.gov/vuln/detail/CVE-2026-102601) - Flysystem: WhitespacePathNormalizer's control-character (CorruptedPathDetected) check is bypassed by malformed UTF-8 in the path, affecting every adapter
-- [GHSA-6h2x-m376-mqjq](https://github.com/advisories/GHSA-6h2x-m376-mqjq) - joi: Quadratic regular-expression backtracking in `Joi.string().isoDate()`
-- [CVE-2026-102672](https://nvd.nist.gov/vuln/detail/CVE-2026-102672) - Electron: Local race condition in Squirrel.Mac update installation on macOS
-- [CVE-2026-102673](https://nvd.nist.gov/vuln/detail/CVE-2026-102673) - Electron drops inherited HTML sandbox restrictions for popups opened through OpenURLFromTab
-- [CVE-2026-102674](https://nvd.nist.gov/vuln/detail/CVE-2026-102674) - Electron: Windows opened from a sandboxed top-level document do not inherit its sandbox restrictions
-- [CVE-2026-102675](https://nvd.nist.gov/vuln/detail/CVE-2026-102675) - Electron: File and HTTP protocol handlers allow cross-origin reads without corsEnabled
-- [CVE-2026-102676](https://nvd.nist.gov/vuln/detail/CVE-2026-102676) - Electron: <webview> can enable Node.js integration in Web Workers despite embedder restrictions
-- [CVE-2026-102677](https://nvd.nist.gov/vuln/detail/CVE-2026-102677) - Electron: Sandboxed preload code cache can be poisoned by a compromised renderer
-- [CVE-2026-81872](https://nvd.nist.gov/vuln/detail/CVE-2026-81872) - OpenTelemetry-Go: BatchProcessor can busy-spin when export buffer is full
-- [CVE-2026-81869](https://nvd.nist.gov/vuln/detail/CVE-2026-81869) - OpenTelemetry-Go: UTF-8 replacement rune bypasses attribute length truncation
-- [GHSA-253c-mchw-3w2r](https://github.com/advisories/GHSA-253c-mchw-3w2r) - markdown-it linkify: true has two quadratic paths, so a few hundred KB of markdown blocks the event loop for tens of seconds
-- [GHSA-r3ph-w7gj-g6xm](https://github.com/advisories/GHSA-r3ph-w7gj-g6xm) - js-yaml: maxTotalMergeKeys does not limit CPU use for empty merge sources
-- [CVE-2026-65954](https://nvd.nist.gov/vuln/detail/CVE-2026-65954) - PHPCSUtils: Remote code execution via eval() in AbstractArrayDeclarationSniff::getActualArrayKey()
-- [CVE-2026-49265](https://nvd.nist.gov/vuln/detail/CVE-2026-49265) - Oauthlib: Timing Attack Vulnerability in PKCE code_verifier Comparison (CWE-208)
-- [CVE-2026-49264](https://nvd.nist.gov/vuln/detail/CVE-2026-49264) - Oauthlib : Unsafe JSONP callback injection in RevocationEndpoint allows arbitrary JavaScript response generation
+- [CVE-2026-102906](https://nvd.nist.gov/vuln/detail/CVE-2026-102906) - A vulnerability was identified in 0xshariq github-mcp-server up to 52e764a7d66eac1726fce02ca7bb5a638571801a. This issue affects the function child_process.exec ...
+- [CVE-2026-102510](https://nvd.nist.gov/vuln/detail/CVE-2026-102510) - Integer Overflow, Improper Validation of Array Index, Uncontrolled Recursion and Memory Allocation with Excessive Size Value in the Go implementation of Apache ...
+- [CVE-2026-102511](https://nvd.nist.gov/vuln/detail/CVE-2026-102511) - Improper Verification of Source of a Communication Channel in the ADS discovery of the Go implementation of Apache PLC4X (PLC4Go) allows an attacker able to sen...
+- [CVE-2026-101918](https://nvd.nist.gov/vuln/detail/CVE-2026-101918) - PyJWT: Unauthenticated RecursionError DoS in pre-verification payload parse (PyJWKClient.get_signing_key_from_jwt / verify_signature=False)
+- [CVE-2026-101896](https://nvd.nist.gov/vuln/detail/CVE-2026-101896) - Angular Server-Side Rendering (SSR): Denial of Service via Numeric URL Matrix Parameters
+- [CVE-2026-97711](https://nvd.nist.gov/vuln/detail/CVE-2026-97711) - Serialize JavaScript: Cross-site scripting (XSS) via unescaped </script> in serialized function bodies
+- [GHSA-p98j-92pf-mc4p](https://github.com/advisories/GHSA-p98j-92pf-mc4p) - DOMPurify: IN_PLACE: node-removing afterSanitize hook leaves detached subtree event handlers armed, causing DOM XSS
+- [CVE-2026-91777](https://nvd.nist.gov/vuln/detail/CVE-2026-91777) - jackson-databind quadratic forward-reference completion
+- [CVE-2026-91776](https://nvd.nist.gov/vuln/detail/CVE-2026-91776) - jackson-databind retains every unknown raw type ID
+- [GHSA-97jj-33gv-5xf9](https://github.com/advisories/GHSA-97jj-33gv-5xf9) - league/commonmark: DisallowedRawHtml bypassed when a disallowed tag name ends the raw-HTML literal
+- [GHSA-3q6v-r5mr-hxv8](https://github.com/advisories/GHSA-3q6v-r5mr-hxv8) - league/commonmark: Quadratic-time denial of service in the GitHub Flavored Markdown Table extension block-start scan
+- [CVE-2026-101916](https://nvd.nist.gov/vuln/detail/CVE-2026-101916) - @grpc/grpc-js: In certain configurations, getAuthContext can return unauthorized certificates as though they were authorized
+- [CVE-2026-101915](https://nvd.nist.gov/vuln/detail/CVE-2026-101915) - @grpc/grpc-js: The server transmits some error messages thrown by method handlers to the client in status messages
+- [CVE-2026-101904](https://nvd.nist.gov/vuln/detail/CVE-2026-101904) - Axios: Header Injection via Inherited headers After Minimal Interceptor
+- [CVE-2026-101900](https://nvd.nist.gov/vuln/detail/CVE-2026-101900) - Axios: Fetch Adapter Header Injection via Inherited FormData getHeaders
+- [CVE-2026-101905](https://nvd.nist.gov/vuln/detail/CVE-2026-101905) - Axios: Node HTTP adapter prototype-pollution gadget allows request socket hijack via inherited createConnection
+- [CVE-2026-101899](https://nvd.nist.gov/vuln/detail/CVE-2026-101899) - Axios: CIDR-form NO_PROXY entries are ignored, causing proxy exclusion bypass for internal IP ranges
+- [CVE-2026-101907](https://nvd.nist.gov/vuln/detail/CVE-2026-101907) - Axios: maxRedirects: 0 is not enforced by the fetch adapter, allowing redirect-based SSRF
+- [CVE-2026-101908](https://nvd.nist.gov/vuln/detail/CVE-2026-101908) - Axios: Prototype pollution gadget in fetch adapter can alter outbound requests
+- [CVE-2026-101902](https://nvd.nist.gov/vuln/detail/CVE-2026-101902) - Axios: Prototype-Pollution Gadget in the Default Instance Allows Inherited Object.prototype.method to Override HTTP Method
+- [CVE-2026-101903](https://nvd.nist.gov/vuln/detail/CVE-2026-101903) - Axios: ReDoS in fromDataURI data: URL parser freezes the Node event loop (DoS)
+- [CVE-2026-101906](https://nvd.nist.gov/vuln/detail/CVE-2026-101906) - Axios: ReDoS (O(N²)) in shouldBypassProxy host normalization, reachable via untrusted redirect Location
+- [CVE-2026-101909](https://nvd.nist.gov/vuln/detail/CVE-2026-101909) - Axios: Prototype Pollution Gadget in axios toFormData Options
+- [CVE-2026-101898](https://nvd.nist.gov/vuln/detail/CVE-2026-101898) - Axios: HTTP/2 adapter bypasses configured DNS lookup and proxy controls
+- [CVE-2026-101901](https://nvd.nist.gov/vuln/detail/CVE-2026-101901) - Axios: Denial of Service via Unhandled 'error' Event in HTTP/2 ClientHttp2Session Initialization
+- [CVE-2026-97688](https://nvd.nist.gov/vuln/detail/CVE-2026-97688) - urllib3: Chunked Deflate streaming can enter an infinite loop
+- [GHSA-vcvr-r3jv-pc5j](https://github.com/advisories/GHSA-vcvr-r3jv-pc5j) - Next.js: Remote Code Execution in next/og ImageResponse
+- [CVE-2026-97689](https://nvd.nist.gov/vuln/detail/CVE-2026-97689) - urllib3: HTTPResponse.stream()/read_chunked() buffers an unbounded chunk-size line into memory
+- [CVE-2026-97687](https://nvd.nist.gov/vuln/detail/CVE-2026-97687) - urllib3: HTTPS proxy TLS configuration may be ignored or overridden
+- [GHSA-96h4-vgxj-gvm2](https://github.com/advisories/GHSA-96h4-vgxj-gvm2) - Nest: Unbounded memory growth in the NestJS TCP microservice transport
+- [GHSA-9c5c-9qcx-q35q](https://github.com/advisories/GHSA-9c5c-9qcx-q35q) - @nestjs/platform-fastify: Path-scoped middleware bypass via absolute-form request targets
+- [GHSA-prgh-xp8r-p3m5](https://github.com/advisories/GHSA-prgh-xp8r-p3m5) - Nodemailer addressparser: O(n^2) on comment-joined addresses enables a remote DoS (reachable via mailparser)
+- [CVE-2026-102270](https://nvd.nist.gov/vuln/detail/CVE-2026-102270) - PyJWT: ReDoS vulnerability when calling the `is_pem_format` function.
