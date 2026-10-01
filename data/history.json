@@ -10,10 +10,11 @@
       "- KV-Cache-Optimization | KV-Caching (Key-Value Caching) is a memory management technique used during auto... (Date: 2026-09-01)",
       "- GQA-Grouped-Query-Attention | Grouped-Query Attention (GQA) is an architectural optimization for Transformers ... (Date: 2026-09-08)",
       "- VectorDB-HNSW-Indexing | Hierarchical Navigable Small World (HNSW) is a graph-based indexing algorithm fo... (Date: 2026-09-15)",
-      "- Speculative-Decoding-Inference-Acceleration | Speculative Decoding is an inference optimization technique where a small, compu... (Date: 2026-09-22)"
+      "- Speculative-Decoding-Inference-Acceleration | Speculative Decoding is an inference optimization technique where a small, compu... (Date: 2026-09-22)",
+      "- LoRA-Low-Rank-Adaptation | LoRA is a parameter-efficient fine-tuning (PEFT) technique that freezes a model'... (Date: 2026-09-29)"
     ],
     "created_at": "2026-07-01T10:06:13.138434",
-    "updated_at": "2026-09-22T20:05:39.189012",
+    "updated_at": "2026-09-29T21:20:08.653270",
     "migrated_from": "ai_history.txt",
     "entry_count": 1
   },
@@ -240,10 +241,11 @@
       "- Robust-Cleanup-Trap | Resource Cleanup with the `trap` Command (Date: 2026-09-02)",
       "- Indexed-Array-Mastery | Bash Indexed Arrays (Date: 2026-09-09)",
       "- Process-Substitution-Magic | Process Substitution (`<()` and `>()`) (Date: 2026-09-16)",
-      "- Script-Locking-Flock | Managing Concurrent Execution with `flock` (Date: 2026-09-23)"
+      "- Script-Locking-Flock | Managing Concurrent Execution with `flock` (Date: 2026-09-23)",
+      "- Functional-Scoping-Local | Modular Scoping with Functions and the `local` keyword (Date: 2026-09-30)"
     ],
     "created_at": "2026-08-19T17:16:59.939897",
-    "updated_at": "2026-09-23T19:54:45.069156"
+    "updated_at": "2026-09-30T21:05:12.344919"
   },
   "python": {
     "entries": [
@@ -277,10 +279,11 @@
       "- Canada-Daily-2026-09-27 | Daily Canada news briefing (Date: 2026-09-27)",
       "- Canada-Daily-2026-09-27 | Daily Canada news briefing (Date: 2026-09-27)",
       "- Canada-Daily-2026-09-27 | Daily Canada news briefing (Date: 2026-09-27)",
-      "- Canada-Daily-2026-09-27 | Daily Canada news briefing (Date: 2026-09-27)"
+      "- Canada-Daily-2026-09-27 | Daily Canada news briefing (Date: 2026-09-27)",
+      "- Canada-Daily-2026-09-30 | Daily Canada news briefing (Date: 2026-09-30)"
     ],
     "created_at": "2026-09-05T22:50:38.527935",
-    "updated_at": "2026-09-27T20:13:05.177977"
+    "updated_at": "2026-09-30T17:09:30.206808"
   },
   "cve_alerts": {
     "entries": [
@@ -610,9 +613,73 @@
       "CVE-2026-77310 | GitHub | 2026-09-28",
       "CVE-2026-101914 | GitHub | 2026-09-28",
       "CVE-2026-61834 | GitHub | 2026-09-28",
-      "GHSA-456v-xq2p-r4cj | GitHub | 2026-09-28"
+      "GHSA-456v-xq2p-r4cj | GitHub | 2026-09-28",
+      "GHSA-rcw4-f5rp-g42v | GitHub | 2026-09-29",
+      "CVE-2026-102282 | GitHub | 2026-09-29",
+      "CVE-2026-102279 | GitHub | 2026-09-29",
+      "GHSA-8vvx-rff5-p5rq | GitHub | 2026-09-29",
+      "CVE-2026-102274 | GitHub | 2026-09-29",
+      "CVE-2026-18149 | GitHub | 2026-09-29",
+      "CVE-2026-18540 | GitHub | 2026-09-29",
+      "CVE-2026-19534 | GitHub | 2026-09-29",
+      "CVE-2026-84890 | GitHub | 2026-09-29",
+      "CVE-2026-84933 | GitHub | 2026-09-29",
+      "CVE-2026-84947 | GitHub | 2026-09-29",
+      "CVE-2026-84961 | GitHub | 2026-09-29",
+      "CVE-2026-85008 | GitHub | 2026-09-29",
+      "CVE-2026-85152 | GitHub | 2026-09-29",
+      "CVE-2026-85014 | GitHub | 2026-09-29",
+      "CVE-2026-102601 | GitHub | 2026-09-29",
+      "GHSA-6h2x-m376-mqjq | GitHub | 2026-09-29",
+      "CVE-2026-102672 | GitHub | 2026-09-29",
+      "CVE-2026-102673 | GitHub | 2026-09-29",
+      "CVE-2026-102674 | GitHub | 2026-09-29",
+      "CVE-2026-102675 | GitHub | 2026-09-29",
+      "CVE-2026-102676 | GitHub | 2026-09-29",
+      "CVE-2026-102677 | GitHub | 2026-09-29",
+      "CVE-2026-81872 | GitHub | 2026-09-29",
+      "CVE-2026-81869 | GitHub | 2026-09-29",
+      "GHSA-253c-mchw-3w2r | GitHub | 2026-09-29",
+      "GHSA-r3ph-w7gj-g6xm | GitHub | 2026-09-29",
+      "CVE-2026-65954 | GitHub | 2026-09-29",
+      "CVE-2026-49265 | GitHub | 2026-09-29",
+      "CVE-2026-49264 | GitHub | 2026-09-29",
+      "CVE-2026-93853 | Azure | 2026-09-30",
+      "CVE-2026-102906 | GitHub | 2026-09-30",
+      "CVE-2026-102510 | GitHub | 2026-09-30",
+      "CVE-2026-102511 | GitHub | 2026-09-30",
+      "CVE-2026-101918 | GitHub | 2026-09-30",
+      "CVE-2026-101896 | GitHub | 2026-09-30",
+      "CVE-2026-97711 | GitHub | 2026-09-30",
+      "GHSA-p98j-92pf-mc4p | GitHub | 2026-09-30",
+      "CVE-2026-91777 | GitHub | 2026-09-30",
+      "CVE-2026-91776 | GitHub | 2026-09-30",
+      "GHSA-97jj-33gv-5xf9 | GitHub | 2026-09-30",
+      "GHSA-3q6v-r5mr-hxv8 | GitHub | 2026-09-30",
+      "CVE-2026-101916 | GitHub | 2026-09-30",
+      "CVE-2026-101915 | GitHub | 2026-09-30",
+      "CVE-2026-101904 | GitHub | 2026-09-30",
+      "CVE-2026-101900 | GitHub | 2026-09-30",
+      "CVE-2026-101905 | GitHub | 2026-09-30",
+      "CVE-2026-101899 | GitHub | 2026-09-30",
+      "CVE-2026-101907 | GitHub | 2026-09-30",
+      "CVE-2026-101908 | GitHub | 2026-09-30",
+      "CVE-2026-101902 | GitHub | 2026-09-30",
+      "CVE-2026-101903 | GitHub | 2026-09-30",
+      "CVE-2026-101906 | GitHub | 2026-09-30",
+      "CVE-2026-101909 | GitHub | 2026-09-30",
+      "CVE-2026-101898 | GitHub | 2026-09-30",
+      "CVE-2026-101901 | GitHub | 2026-09-30",
+      "CVE-2026-97688 | GitHub | 2026-09-30",
+      "GHSA-vcvr-r3jv-pc5j | GitHub | 2026-09-30",
+      "CVE-2026-97689 | GitHub | 2026-09-30",
+      "CVE-2026-97687 | GitHub | 2026-09-30",
+      "GHSA-96h4-vgxj-gvm2 | GitHub | 2026-09-30",
+      "GHSA-9c5c-9qcx-q35q | GitHub | 2026-09-30",
+      "GHSA-prgh-xp8r-p3m5 | GitHub | 2026-09-30",
+      "CVE-2026-102270 | GitHub | 2026-09-30"
     ],
     "created_at": "2026-09-13T08:24:43.694311",
-    "updated_at": "2026-09-28T20:26:05.117855"
+    "updated_at": "2026-09-30T18:55:57.706949"
   }
 }
