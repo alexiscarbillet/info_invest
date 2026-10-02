@@ -1,44 +1,44 @@
-# Daily CVE Alerts - 2026-09-30
+# Daily CVE Alerts - 2026-10-02
 
-Found **34** new CVE(s) across Azure, GCP, and GitHub since the previous check.
+Found **33** new CVE(s) across Azure, GCP, and GitHub since the previous check.
 
 ## Azure
-- [CVE-2026-93853](https://nvd.nist.gov/vuln/detail/CVE-2026-93853) - Unverified ownership in Barman snapshot backup deletion allows a principal who can write the backup catalog to cause Barman to delete unrelated cloud snapshots....
+No new CVEs detected.
 
 ## GCP
 No new CVEs detected.
 
 ## GitHub
-- [CVE-2026-102906](https://nvd.nist.gov/vuln/detail/CVE-2026-102906) - A vulnerability was identified in 0xshariq github-mcp-server up to 52e764a7d66eac1726fce02ca7bb5a638571801a. This issue affects the function child_process.exec ...
-- [CVE-2026-102510](https://nvd.nist.gov/vuln/detail/CVE-2026-102510) - Integer Overflow, Improper Validation of Array Index, Uncontrolled Recursion and Memory Allocation with Excessive Size Value in the Go implementation of Apache ...
-- [CVE-2026-102511](https://nvd.nist.gov/vuln/detail/CVE-2026-102511) - Improper Verification of Source of a Communication Channel in the ADS discovery of the Go implementation of Apache PLC4X (PLC4Go) allows an attacker able to sen...
-- [CVE-2026-101918](https://nvd.nist.gov/vuln/detail/CVE-2026-101918) - PyJWT: Unauthenticated RecursionError DoS in pre-verification payload parse (PyJWKClient.get_signing_key_from_jwt / verify_signature=False)
-- [CVE-2026-101896](https://nvd.nist.gov/vuln/detail/CVE-2026-101896) - Angular Server-Side Rendering (SSR): Denial of Service via Numeric URL Matrix Parameters
-- [CVE-2026-97711](https://nvd.nist.gov/vuln/detail/CVE-2026-97711) - Serialize JavaScript: Cross-site scripting (XSS) via unescaped </script> in serialized function bodies
-- [GHSA-p98j-92pf-mc4p](https://github.com/advisories/GHSA-p98j-92pf-mc4p) - DOMPurify: IN_PLACE: node-removing afterSanitize hook leaves detached subtree event handlers armed, causing DOM XSS
-- [CVE-2026-91777](https://nvd.nist.gov/vuln/detail/CVE-2026-91777) - jackson-databind quadratic forward-reference completion
-- [CVE-2026-91776](https://nvd.nist.gov/vuln/detail/CVE-2026-91776) - jackson-databind retains every unknown raw type ID
-- [GHSA-97jj-33gv-5xf9](https://github.com/advisories/GHSA-97jj-33gv-5xf9) - league/commonmark: DisallowedRawHtml bypassed when a disallowed tag name ends the raw-HTML literal
-- [GHSA-3q6v-r5mr-hxv8](https://github.com/advisories/GHSA-3q6v-r5mr-hxv8) - league/commonmark: Quadratic-time denial of service in the GitHub Flavored Markdown Table extension block-start scan
-- [CVE-2026-101916](https://nvd.nist.gov/vuln/detail/CVE-2026-101916) - @grpc/grpc-js: In certain configurations, getAuthContext can return unauthorized certificates as though they were authorized
-- [CVE-2026-101915](https://nvd.nist.gov/vuln/detail/CVE-2026-101915) - @grpc/grpc-js: The server transmits some error messages thrown by method handlers to the client in status messages
-- [CVE-2026-101904](https://nvd.nist.gov/vuln/detail/CVE-2026-101904) - Axios: Header Injection via Inherited headers After Minimal Interceptor
-- [CVE-2026-101900](https://nvd.nist.gov/vuln/detail/CVE-2026-101900) - Axios: Fetch Adapter Header Injection via Inherited FormData getHeaders
-- [CVE-2026-101905](https://nvd.nist.gov/vuln/detail/CVE-2026-101905) - Axios: Node HTTP adapter prototype-pollution gadget allows request socket hijack via inherited createConnection
-- [CVE-2026-101899](https://nvd.nist.gov/vuln/detail/CVE-2026-101899) - Axios: CIDR-form NO_PROXY entries are ignored, causing proxy exclusion bypass for internal IP ranges
-- [CVE-2026-101907](https://nvd.nist.gov/vuln/detail/CVE-2026-101907) - Axios: maxRedirects: 0 is not enforced by the fetch adapter, allowing redirect-based SSRF
-- [CVE-2026-101908](https://nvd.nist.gov/vuln/detail/CVE-2026-101908) - Axios: Prototype pollution gadget in fetch adapter can alter outbound requests
-- [CVE-2026-101902](https://nvd.nist.gov/vuln/detail/CVE-2026-101902) - Axios: Prototype-Pollution Gadget in the Default Instance Allows Inherited Object.prototype.method to Override HTTP Method
-- [CVE-2026-101903](https://nvd.nist.gov/vuln/detail/CVE-2026-101903) - Axios: ReDoS in fromDataURI data: URL parser freezes the Node event loop (DoS)
-- [CVE-2026-101906](https://nvd.nist.gov/vuln/detail/CVE-2026-101906) - Axios: ReDoS (O(N²)) in shouldBypassProxy host normalization, reachable via untrusted redirect Location
-- [CVE-2026-101909](https://nvd.nist.gov/vuln/detail/CVE-2026-101909) - Axios: Prototype Pollution Gadget in axios toFormData Options
-- [CVE-2026-101898](https://nvd.nist.gov/vuln/detail/CVE-2026-101898) - Axios: HTTP/2 adapter bypasses configured DNS lookup and proxy controls
-- [CVE-2026-101901](https://nvd.nist.gov/vuln/detail/CVE-2026-101901) - Axios: Denial of Service via Unhandled 'error' Event in HTTP/2 ClientHttp2Session Initialization
-- [CVE-2026-97688](https://nvd.nist.gov/vuln/detail/CVE-2026-97688) - urllib3: Chunked Deflate streaming can enter an infinite loop
-- [GHSA-vcvr-r3jv-pc5j](https://github.com/advisories/GHSA-vcvr-r3jv-pc5j) - Next.js: Remote Code Execution in next/og ImageResponse
-- [CVE-2026-97689](https://nvd.nist.gov/vuln/detail/CVE-2026-97689) - urllib3: HTTPResponse.stream()/read_chunked() buffers an unbounded chunk-size line into memory
-- [CVE-2026-97687](https://nvd.nist.gov/vuln/detail/CVE-2026-97687) - urllib3: HTTPS proxy TLS configuration may be ignored or overridden
-- [GHSA-96h4-vgxj-gvm2](https://github.com/advisories/GHSA-96h4-vgxj-gvm2) - Nest: Unbounded memory growth in the NestJS TCP microservice transport
-- [GHSA-9c5c-9qcx-q35q](https://github.com/advisories/GHSA-9c5c-9qcx-q35q) - @nestjs/platform-fastify: Path-scoped middleware bypass via absolute-form request targets
-- [GHSA-prgh-xp8r-p3m5](https://github.com/advisories/GHSA-prgh-xp8r-p3m5) - Nodemailer addressparser: O(n^2) on comment-joined addresses enables a remote DoS (reachable via mailparser)
-- [CVE-2026-102270](https://nvd.nist.gov/vuln/detail/CVE-2026-102270) - PyJWT: ReDoS vulnerability when calling the `is_pem_format` function.
+- [CVE-2026-103532](https://nvd.nist.gov/vuln/detail/CVE-2026-103532) - A vulnerability has been found in immich-app Immich up to 2.7.5. This affects the function checkSharedLinkAccess of the file server/src/utils/access.ts of the c...
+- [CVE-2026-103497](https://nvd.nist.gov/vuln/detail/CVE-2026-103497) - In JetBrains YouTrack before 2026.2.19422 sSRF was possible via the GitHub VCS integration
+- [CVE-2026-94620](https://nvd.nist.gov/vuln/detail/CVE-2026-94620) - Classroom 50 is a free and open-source tool for managing and grading programming assignments via GitHub. Prior to version 1.11.0, `gh teacher download` clones e...
+- [GHSA-35mr-4567-66vg](https://github.com/advisories/GHSA-35mr-4567-66vg) - Dulwich: Infinite Loop Denial of Service (DoS) in Packfile Object Resolution
+- [GHSA-8w8g-wq8h-fq33](https://github.com/advisories/GHSA-8w8g-wq8h-fq33) - Dulwich: Symlink write-through in checkout(paths=[]) via raw os.open bypasses all symlink protections
+- [GHSA-5fqc-mrg8-w798](https://github.com/advisories/GHSA-5fqc-mrg8-w798) - Dulwich: Symlink directory traversal in filter-branch index_filter via cross-commit state persistence
+- [GHSA-cm62-gvxx-vmxx](https://github.com/advisories/GHSA-cm62-gvxx-vmxx) - Dulwich: Symlink directory traversal in stash pop allows arbitrary file write via intermediate directory symlinks
+- [GHSA-6g2r-675j-hx59](https://github.com/advisories/GHSA-6g2r-675j-hx59) - xxhash-rust: Safe xxh3 custom-secret API accepts too-short secret in release
+- [CVE-2026-61586](https://nvd.nist.gov/vuln/detail/CVE-2026-61586) - Copernik XML Factory (stock JDK provider) has Improper restriction of XInclude resource resolution
+- [CVE-2026-62314](https://nvd.nist.gov/vuln/detail/CVE-2026-62314) - Anubis: Policy bypass via client controlled X-Original-URI header
+- [GHSA-c9xm-49cp-xcr9](https://github.com/advisories/GHSA-c9xm-49cp-xcr9) - rmcp OAuth client fetches server-controlled resource_metadata URLs
+- [CVE-2026-73606](https://nvd.nist.gov/vuln/detail/CVE-2026-73606) - SiYuan: The reference filter for getRefIDs checks visibility but not the password tier, disclosing that password-protected documents reference a given block
+- [GHSA-9cqf-hhrq-7v45](https://github.com/advisories/GHSA-9cqf-hhrq-7v45) - SiYuan: getAttributeViewSearchTarget returns database row content to anonymous readers with no publish-access check, reopening the class closed one day earlier at the adjacent route
+- [CVE-2026-73609](https://nvd.nist.gov/vuln/detail/CVE-2026-73609) - SiYuan: getBookmarkLabels returns every bookmark label in the workspace to anonymous readers, with no publish-access filtering
+- [CVE-2026-73605](https://nvd.nist.gov/vuln/detail/CVE-2026-73605) - SiYuan: getUniqueFilename passes an unvalidated client-supplied path to the filesystem, giving anonymous readers an existence oracle over the entire host filesystem
+- [CVE-2026-73607](https://nvd.nist.gov/vuln/detail/CVE-2026-73607) - SiYuan: Outline state for any document, including documents forbidden to readers, is returned by /api/storage/getOutlineStorage with no access check
+- [CVE-2026-92952](https://nvd.nist.gov/vuln/detail/CVE-2026-92952) - vm2: Incomplete nodejs.* symbol filtering lets sandbox override host WebStream state checks
+- [CVE-2026-92948](https://nvd.nist.gov/vuln/detail/CVE-2026-92948) - vm2: NodeVM builtin allowlist bypass via node:test.run() execArgv allows sandbox escape
+- [CVE-2026-92950](https://nvd.nist.gov/vuln/detail/CVE-2026-92950) - vm2 CLI provides no sandbox isolation - host-realm require() is reachable from sandboxed scripts
+- [CVE-2026-92940](https://nvd.nist.gov/vuln/detail/CVE-2026-92940) - vm2 exposes host HTTPS credentials and TLS traffic through globalAgent
+- [CVE-2026-92951](https://nvd.nist.gov/vuln/detail/CVE-2026-92951) - vm2 Custom Module Resolver Can Bypass the External Package Allowlist by Loading a Colliding Host Package
+- [CVE-2026-92958](https://nvd.nist.gov/vuln/detail/CVE-2026-92958) - vm2: NodeVM builtin denylist bypass via fs/promises despite -fs, allowing host filesystem writes
+- [CVE-2026-92957](https://nvd.nist.gov/vuln/detail/CVE-2026-92957) - vm2: NodeVM node:-prefixed negative builtin deny bypass exposes child_process
+- [CVE-2026-92949](https://nvd.nist.gov/vuln/detail/CVE-2026-92949) - vm2: vm.freeze()/vm.readonly() bypass via accessor descriptor
+- [CVE-2026-92935](https://nvd.nist.gov/vuln/detail/CVE-2026-92935) - vm2: NodeVM nesting guard accepts array-shaped require and permits host RCE
+- [CVE-2026-92937](https://nvd.nist.gov/vuln/detail/CVE-2026-92937) - vm2: GHSA-m283-3h24-438v fix bypass leads to host RCE via call/apply indirection
+- [CVE-2026-92938](https://nvd.nist.gov/vuln/detail/CVE-2026-92938) - vm2 allows a sandboxed plugin to execute native code through `node:sqlite`
+- [CVE-2026-92939](https://nvd.nist.gov/vuln/detail/CVE-2026-92939) - vm2 crypto builtin loads attacker native code through setEngine
+- [CVE-2026-92944](https://nvd.nist.gov/vuln/detail/CVE-2026-92944) - vm2 sandbox escape on Node.js 26 through a stale PromiseThenLookupChain protector
+- [CVE-2026-92941](https://nvd.nist.gov/vuln/detail/CVE-2026-92941) - vm2 NodeVM can replace the host process TLS trust store
+- [CVE-2026-92945](https://nvd.nist.gov/vuln/detail/CVE-2026-92945) - vm2: External module allowlist uses a raw prefix test, so a prefix-sharing sibling package is treated as allowlisted
+- [CVE-2026-102830](https://nvd.nist.gov/vuln/detail/CVE-2026-102830) - JupyterLab: Cross-site scripting (XSS) in JupyterLab via crafted language package (jupyterlab.json)
+- [CVE-2026-102904](https://nvd.nist.gov/vuln/detail/CVE-2026-102904) - JupyterLab: Argument injection in JupyterLab extension uninstall exposes server-readable files and internal URLs
