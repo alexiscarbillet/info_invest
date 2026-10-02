@@ -12,8 +12,6 @@ from html.parser import HTMLParser
 from urllib.parse import urljoin
 
 import requests
-from pypdf import PdfReader
-from pypdf.errors import PdfReadError
 
 from .base import BaseGenerator
 
@@ -193,12 +191,16 @@ class CanadaLawNewsGenerator(BaseGenerator):
         return instruments
 
     def _fetch_quebec_instrument_text(self, url):
+        from pypdf import PdfReader
+
         response = self._request(url)
         reader = PdfReader(io.BytesIO(response.content))
         text = " ".join(page.extract_text() or "" for page in reader.pages[:3])
         return re.sub(r"\s+", " ", text)[: self.MAX_INSTRUMENT_TEXT]
 
     def _fetch_quebec_gazettes(self):
+        from pypdf.errors import PdfReadError
+
         response = self._request(self.QUEBEC_GAZETTE_URL)
         parser = _GazetteRows()
         parser.feed(response.text)
