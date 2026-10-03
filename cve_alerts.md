@@ -1,6 +1,6 @@
-# Daily CVE Alerts - 2026-10-02
+# Daily CVE Alerts - 2026-10-03
 
-Found **33** new CVE(s) across Azure, GCP, and GitHub since the previous check.
+Found **30** new CVE(s) across Azure, GCP, and GitHub since the previous check.
 
 ## Azure
 No new CVEs detected.
@@ -9,36 +9,33 @@ No new CVEs detected.
 No new CVEs detected.
 
 ## GitHub
-- [CVE-2026-103532](https://nvd.nist.gov/vuln/detail/CVE-2026-103532) - A vulnerability has been found in immich-app Immich up to 2.7.5. This affects the function checkSharedLinkAccess of the file server/src/utils/access.ts of the c...
-- [CVE-2026-103497](https://nvd.nist.gov/vuln/detail/CVE-2026-103497) - In JetBrains YouTrack before 2026.2.19422 sSRF was possible via the GitHub VCS integration
-- [CVE-2026-94620](https://nvd.nist.gov/vuln/detail/CVE-2026-94620) - Classroom 50 is a free and open-source tool for managing and grading programming assignments via GitHub. Prior to version 1.11.0, `gh teacher download` clones e...
-- [GHSA-35mr-4567-66vg](https://github.com/advisories/GHSA-35mr-4567-66vg) - Dulwich: Infinite Loop Denial of Service (DoS) in Packfile Object Resolution
-- [GHSA-8w8g-wq8h-fq33](https://github.com/advisories/GHSA-8w8g-wq8h-fq33) - Dulwich: Symlink write-through in checkout(paths=[]) via raw os.open bypasses all symlink protections
-- [GHSA-5fqc-mrg8-w798](https://github.com/advisories/GHSA-5fqc-mrg8-w798) - Dulwich: Symlink directory traversal in filter-branch index_filter via cross-commit state persistence
-- [GHSA-cm62-gvxx-vmxx](https://github.com/advisories/GHSA-cm62-gvxx-vmxx) - Dulwich: Symlink directory traversal in stash pop allows arbitrary file write via intermediate directory symlinks
-- [GHSA-6g2r-675j-hx59](https://github.com/advisories/GHSA-6g2r-675j-hx59) - xxhash-rust: Safe xxh3 custom-secret API accepts too-short secret in release
-- [CVE-2026-61586](https://nvd.nist.gov/vuln/detail/CVE-2026-61586) - Copernik XML Factory (stock JDK provider) has Improper restriction of XInclude resource resolution
-- [CVE-2026-62314](https://nvd.nist.gov/vuln/detail/CVE-2026-62314) - Anubis: Policy bypass via client controlled X-Original-URI header
-- [GHSA-c9xm-49cp-xcr9](https://github.com/advisories/GHSA-c9xm-49cp-xcr9) - rmcp OAuth client fetches server-controlled resource_metadata URLs
-- [CVE-2026-73606](https://nvd.nist.gov/vuln/detail/CVE-2026-73606) - SiYuan: The reference filter for getRefIDs checks visibility but not the password tier, disclosing that password-protected documents reference a given block
-- [GHSA-9cqf-hhrq-7v45](https://github.com/advisories/GHSA-9cqf-hhrq-7v45) - SiYuan: getAttributeViewSearchTarget returns database row content to anonymous readers with no publish-access check, reopening the class closed one day earlier at the adjacent route
-- [CVE-2026-73609](https://nvd.nist.gov/vuln/detail/CVE-2026-73609) - SiYuan: getBookmarkLabels returns every bookmark label in the workspace to anonymous readers, with no publish-access filtering
-- [CVE-2026-73605](https://nvd.nist.gov/vuln/detail/CVE-2026-73605) - SiYuan: getUniqueFilename passes an unvalidated client-supplied path to the filesystem, giving anonymous readers an existence oracle over the entire host filesystem
-- [CVE-2026-73607](https://nvd.nist.gov/vuln/detail/CVE-2026-73607) - SiYuan: Outline state for any document, including documents forbidden to readers, is returned by /api/storage/getOutlineStorage with no access check
-- [CVE-2026-92952](https://nvd.nist.gov/vuln/detail/CVE-2026-92952) - vm2: Incomplete nodejs.* symbol filtering lets sandbox override host WebStream state checks
-- [CVE-2026-92948](https://nvd.nist.gov/vuln/detail/CVE-2026-92948) - vm2: NodeVM builtin allowlist bypass via node:test.run() execArgv allows sandbox escape
-- [CVE-2026-92950](https://nvd.nist.gov/vuln/detail/CVE-2026-92950) - vm2 CLI provides no sandbox isolation - host-realm require() is reachable from sandboxed scripts
-- [CVE-2026-92940](https://nvd.nist.gov/vuln/detail/CVE-2026-92940) - vm2 exposes host HTTPS credentials and TLS traffic through globalAgent
-- [CVE-2026-92951](https://nvd.nist.gov/vuln/detail/CVE-2026-92951) - vm2 Custom Module Resolver Can Bypass the External Package Allowlist by Loading a Colliding Host Package
-- [CVE-2026-92958](https://nvd.nist.gov/vuln/detail/CVE-2026-92958) - vm2: NodeVM builtin denylist bypass via fs/promises despite -fs, allowing host filesystem writes
-- [CVE-2026-92957](https://nvd.nist.gov/vuln/detail/CVE-2026-92957) - vm2: NodeVM node:-prefixed negative builtin deny bypass exposes child_process
-- [CVE-2026-92949](https://nvd.nist.gov/vuln/detail/CVE-2026-92949) - vm2: vm.freeze()/vm.readonly() bypass via accessor descriptor
-- [CVE-2026-92935](https://nvd.nist.gov/vuln/detail/CVE-2026-92935) - vm2: NodeVM nesting guard accepts array-shaped require and permits host RCE
-- [CVE-2026-92937](https://nvd.nist.gov/vuln/detail/CVE-2026-92937) - vm2: GHSA-m283-3h24-438v fix bypass leads to host RCE via call/apply indirection
-- [CVE-2026-92938](https://nvd.nist.gov/vuln/detail/CVE-2026-92938) - vm2 allows a sandboxed plugin to execute native code through `node:sqlite`
-- [CVE-2026-92939](https://nvd.nist.gov/vuln/detail/CVE-2026-92939) - vm2 crypto builtin loads attacker native code through setEngine
-- [CVE-2026-92944](https://nvd.nist.gov/vuln/detail/CVE-2026-92944) - vm2 sandbox escape on Node.js 26 through a stale PromiseThenLookupChain protector
-- [CVE-2026-92941](https://nvd.nist.gov/vuln/detail/CVE-2026-92941) - vm2 NodeVM can replace the host process TLS trust store
-- [CVE-2026-92945](https://nvd.nist.gov/vuln/detail/CVE-2026-92945) - vm2: External module allowlist uses a raw prefix test, so a prefix-sharing sibling package is treated as allowlisted
-- [CVE-2026-102830](https://nvd.nist.gov/vuln/detail/CVE-2026-102830) - JupyterLab: Cross-site scripting (XSS) in JupyterLab via crafted language package (jupyterlab.json)
-- [CVE-2026-102904](https://nvd.nist.gov/vuln/detail/CVE-2026-102904) - JupyterLab: Argument injection in JupyterLab extension uninstall exposes server-readable files and internal URLs
+- [CVE-2026-73802](https://nvd.nist.gov/vuln/detail/CVE-2026-73802) - gitea-runner: workflow container.options passes host namespaces and capability flags to job container when privileged mode is disabled
+- [CVE-2026-104861](https://nvd.nist.gov/vuln/detail/CVE-2026-104861) - probe-image-size: Quadratic-time Denial of Service in the SVG Parser
+- [GHSA-x8gv-g2g3-65fj](https://github.com/advisories/GHSA-x8gv-g2g3-65fj) - SiYuan Agent Tools SSRF via DNS-Rebinding TOCTOU (Bypass of CheckHostSSRF)
+- [GHSA-p23f-cm6q-2qp8](https://github.com/advisories/GHSA-p23f-cm6q-2qp8) - SiYuan MCP asset.upload Reads Arbitrary Absolute File Paths (Workspace Boundary Bypass)
+- [CVE-2026-19481](https://nvd.nist.gov/vuln/detail/CVE-2026-19481) - @fastify/busboy vulnerable to Denial of Service via prototype-named multipart part header
+- [CVE-2026-19484](https://nvd.nist.gov/vuln/detail/CVE-2026-19484) - @fastify/busboy vulnerable to Denial of Service via oversized multipart boundary
+- [GHSA-mwm8-39rw-8826](https://github.com/advisories/GHSA-mwm8-39rw-8826) - sqlite3-ruby: Use-After-Free in SQLite Aggregate Arguments in Heap-Allocated Argument Array
+- [GHSA-cjcg-cxmh-9wcr](https://github.com/advisories/GHSA-cjcg-cxmh-9wcr) - Praxis affected by HTTP/2 Bomb
+- [CVE-2026-71416](https://nvd.nist.gov/vuln/detail/CVE-2026-71416) - Headroom vulnerable to Cross-Site WebSocket Hijacking (CSWSH)
+- [CVE-2026-74904](https://nvd.nist.gov/vuln/detail/CVE-2026-74904) - SiYuan: 17 block metadata/content endpoints in kernel/api/block.go have zero publish-access filtering, reachable by anonymous publish-mode readers
+- [CVE-2026-10032](https://nvd.nist.gov/vuln/detail/CVE-2026-10032) - @a2ui/web_core: `openUrl` permits `javascript:` URI execution via agent-supplied button actions
+- [CVE-2026-74802](https://nvd.nist.gov/vuln/detail/CVE-2026-74802) - SiYuan: Cross-Site WebSocket Hijacking on the admin-only network proxy endpoint (`/ws/network/proxy`) via explicit `CheckOrigin: true` bypass
+- [CVE-2026-104855](https://nvd.nist.gov/vuln/detail/CVE-2026-104855) - Wasmtime: Preemption and traps during bulk operations enable breaking internal VM state
+- [GHSA-fj2x-mqqp-3v2w](https://github.com/advisories/GHSA-fj2x-mqqp-3v2w) - Trigger.dev: Trigger CLI debug deployment logs expose resolved environment secret values
+- [CVE-2026-18140](https://nvd.nist.gov/vuln/detail/CVE-2026-18140) - aws-smithy-json: Uncontrolled recursion in the aws-smithy-json unknown-key skip path allows unauthenticated remote denial of service in smithy-rs generated servers
+- [GHSA-v2f8-6655-7grj](https://github.com/advisories/GHSA-v2f8-6655-7grj) - Vibe-Trading FastAPI endpoints permit unauthenticated access, file upload, and an RCE chain
+- [GHSA-5rmq-chc7-m22f](https://github.com/advisories/GHSA-5rmq-chc7-m22f) - Vibe-Trading file-read tools expose arbitrary server-readable files
+- [GHSA-jqmf-mx4f-hfr6](https://github.com/advisories/GHSA-jqmf-mx4f-hfr6) - Vibe-Trading LLM-callable tools permit command execution, code injection, and SSRF
+- [GHSA-4672-hwv6-gq62](https://github.com/advisories/GHSA-4672-hwv6-gq62) - Trigger.dev: Cross-environment deployment cancel
+- [GHSA-9q4r-4842-93vw](https://github.com/advisories/GHSA-9q4r-4842-93vw) - Trigger.dev: Cross-tenant SQL injection in the TSQL query compiler (POST /api/v1/query) via unsanitized window-function name
+- [GHSA-59h8-w5q6-mfmp](https://github.com/advisories/GHSA-59h8-w5q6-mfmp) - Trigger.dev: Unauthenticated Realtime Stream Data Injection via Run FriendlyId
+- [GHSA-pqxw-g93w-hj9x](https://github.com/advisories/GHSA-pqxw-g93w-hj9x) - Trigger.dev Self-Hosted Deployment: Default Secrets allow Unauthenticated Infrastructure Compromise
+- [CVE-2026-96780](https://nvd.nist.gov/vuln/detail/CVE-2026-96780) - figlet is vulnerable to denial of service via unbounded loop when whitespaceBreak is used with a small width
+- [GHSA-gg6r-gp4c-89hp](https://github.com/advisories/GHSA-gg6r-gp4c-89hp) - Trigger.dev: V1 coordinator default-secret unauth Socket.IO
+- [CVE-2026-77387](https://nvd.nist.gov/vuln/detail/CVE-2026-77387) - geopy: Regular Expression Denial of Service (ReDoS) in geopy.Point
+- [GHSA-5wf9-h793-w73c](https://github.com/advisories/GHSA-5wf9-h793-w73c) - Xray-core: Pinning a CA certificate via pinnedPeerCertSha256 can lead to the success of MITM attacks
+- [GHSA-q567-cr4x-96w4](https://github.com/advisories/GHSA-q567-cr4x-96w4) - Trigger.dev: Blind SSRF via alert-channel webhook
+- [GHSA-pp95-gc86-jq6q](https://github.com/advisories/GHSA-pp95-gc86-jq6q) - Trigger.dev: Missing Authentication in Run Replay Action Allows Cross-Organization Task Execution (IDOR)
+- [GHSA-xxv7-2vv3-h682](https://github.com/advisories/GHSA-xxv7-2vv3-h682) - Trigger.dev: Server-side request forgery via unvalidated webhook alert-channel URL
+- [GHSA-qxpp-qjg8-x4jv](https://github.com/advisories/GHSA-qxpp-qjg8-x4jv) - Trigger.dev: Run replay injects a task run into an attacker-chosen environment (cross-tenant write)
