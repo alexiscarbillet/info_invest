@@ -11,10 +11,11 @@
       "- GQA-Grouped-Query-Attention | Grouped-Query Attention (GQA) is an architectural optimization for Transformers ... (Date: 2026-09-08)",
       "- VectorDB-HNSW-Indexing | Hierarchical Navigable Small World (HNSW) is a graph-based indexing algorithm fo... (Date: 2026-09-15)",
       "- Speculative-Decoding-Inference-Acceleration | Speculative Decoding is an inference optimization technique where a small, compu... (Date: 2026-09-22)",
-      "- LoRA-Low-Rank-Adaptation | LoRA is a parameter-efficient fine-tuning (PEFT) technique that freezes a model'... (Date: 2026-09-29)"
+      "- LoRA-Low-Rank-Adaptation | LoRA is a parameter-efficient fine-tuning (PEFT) technique that freezes a model'... (Date: 2026-09-29)",
+      "- PagedAttention-vLLM-Memory-Management | PagedAttention is a memory management algorithm that partitions the Key-Value (K... (Date: 2026-10-06)"
     ],
     "created_at": "2026-07-01T10:06:13.138434",
-    "updated_at": "2026-09-29T21:20:08.653270",
+    "updated_at": "2026-10-06T21:33:44.347947",
     "migrated_from": "ai_history.txt",
     "entry_count": 1
   },
