@@ -1,4 +1,4 @@
-"""Daily CVE Alert Generator for Azure, GCP, and GitHub."""
+"""Daily CVE Alert Generator for Azure, GCP, and AWS."""
 
 import datetime as dt
 import json
@@ -11,7 +11,7 @@ from .base import DataManager
 
 
 class CVEAlertsGenerator:
-    """Monitor and report new CVEs for Azure, GCP, and GitHub."""
+    """Monitor and report new CVEs for Azure, GCP, and AWS."""
 
     def __init__(self):
         self.topic = "cve_alerts"
@@ -82,60 +82,6 @@ class CVEAlertsGenerator:
 
         return results
 
-    def fetch_github_advisories(self, days_back: int = 7) -> List[Dict[str, str]]:
-        """Fetch recent GitHub security advisories."""
-        url = "https://api.github.com/advisories?per_page=30"
-        results = []
-        cutoff = self.now - dt.timedelta(days=days_back)
-        try:
-            response = requests.get(
-                url,
-                headers={
-                    "User-Agent": "info-invest-cve-monitor/1.0",
-                    "Accept": "application/vnd.github+json",
-                },
-                timeout=15,
-            )
-            if response.status_code == 200:
-                for adv in response.json():
-                    ghsa_id = adv.get("ghsa_id")
-                    cve_id = adv.get("cve_id")
-                    published_str = adv.get("published_at")
-                    identifier = cve_id if cve_id else ghsa_id
-                    if not identifier:
-                        continue
-
-                    if published_str:
-                        try:
-                            pub_dt = dt.datetime.fromisoformat(
-                                published_str.replace("Z", "+00:00")
-                            )
-                            if pub_dt < cutoff:
-                                continue
-                        except Exception:
-                            pass
-
-                    summary = adv.get("summary", "")
-                    link = (
-                        f"https://nvd.nist.gov/vuln/detail/{cve_id}"
-                        if cve_id
-                        else adv.get("html_url", f"https://github.com/advisories/{ghsa_id}")
-                    )
-                    results.append(
-                        {
-                            "id": identifier,
-                            "link": link,
-                            "description": summary,
-                            "published": published_str or "",
-                        }
-                    )
-            else:
-                print(f"[WARNING] GitHub Advisories API returned HTTP {response.status_code}")
-        except Exception as error:
-            print(f"[WARNING] Error querying GitHub advisories: {error}")
-
-        return results
-
     def collect_new_cves(self) -> Dict[str, List[Dict[str, str]]]:
         """Collect all new CVEs grouped by platform."""
         seen = self.get_seen_cves()
@@ -152,13 +98,11 @@ class CVEAlertsGenerator:
             if c["id"] not in seen and c["id"] not in {x["id"] for x in new_azure}
         ]
 
-        # 3. GitHub CVEs (combining NVD GitHub search and GitHub Advisories)
-        gh_nvd = self.fetch_nvd_cves("GitHub")
-        gh_adv = self.fetch_github_advisories()
-        all_gh = {c["id"]: c for c in (gh_nvd + gh_adv)}.values()
-        new_github = [
+        # 3. AWS CVEs
+        aws_cves = self.fetch_nvd_cves("Amazon Web Services")
+        new_aws = [
             c
-            for c in all_gh
+            for c in aws_cves
             if c["id"] not in seen
             and c["id"] not in {x["id"] for x in new_azure}
             and c["id"] not in {x["id"] for x in new_gcp}
@@ -167,12 +111,12 @@ class CVEAlertsGenerator:
         return {
             "Azure": new_azure,
             "GCP": new_gcp,
-            "GitHub": new_github,
+            "AWS": new_aws,
         }
 
     def generate(self) -> bool:
         """Find new CVEs, update history, and generate markdown report."""
-        print("[*] Checking for new CVEs in Azure, GCP, and GitHub...")
+        print("[*] Checking for new CVEs in Azure, GCP, and AWS...")
         new_cves = self.collect_new_cves()
 
         total_new = sum(len(items) for items in new_cves.values())
@@ -188,7 +132,7 @@ class CVEAlertsGenerator:
         lines = [
             f"# Daily CVE Alerts - {date_str}",
             "",
-            f"Found **{total_new}** new CVE(s) across Azure, GCP, and GitHub since the previous check.",
+            f"Found **{total_new}** new CVE(s) across Azure, GCP, and AWS since the previous check.",
             "",
         ]
 
