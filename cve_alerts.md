@@ -1,44 +1,46 @@
-# Daily CVE Alerts - 2026-10-02
+# Daily CVE Alerts - 2026-10-07
 
-Found **33** new CVE(s) across Azure, GCP, and GitHub since the previous check.
+Found **36** new CVE(s) across Azure, GCP, and GitHub since the previous check.
 
 ## Azure
-No new CVEs detected.
+- [CVE-2026-9226](https://nvd.nist.gov/vuln/detail/CVE-2026-9226) - Authentication bypass in the Azure AD external login flow in Devolutions Server 2026.3.7.0 and earlier allows a remote attacker to take over a user's account vi...
+- [CVE-2026-106490](https://nvd.nist.gov/vuln/detail/CVE-2026-106490) - Backstage is an open framework for building developer portals. Prior to 2.2.4, the @backstage/plugin-techdocs-backend package is affected by improper input vali...
+- [CVE-2026-106493](https://nvd.nist.gov/vuln/detail/CVE-2026-106493) - Backstage is an open framework for building developer portals. Prior to 1.54.6, cloud storage catalog providers did not sufficiently validate object paths. A pr...
+- [CVE-2026-106508](https://nvd.nist.gov/vuln/detail/CVE-2026-106508) - Backstage is an open framework for building developer portals. Prior to 1.15.4, the @backstage/plugin-techdocs-node package is affected by potential file exposu...
 
 ## GCP
 No new CVEs detected.
 
 ## GitHub
-- [CVE-2026-103532](https://nvd.nist.gov/vuln/detail/CVE-2026-103532) - A vulnerability has been found in immich-app Immich up to 2.7.5. This affects the function checkSharedLinkAccess of the file server/src/utils/access.ts of the c...
-- [CVE-2026-103497](https://nvd.nist.gov/vuln/detail/CVE-2026-103497) - In JetBrains YouTrack before 2026.2.19422 sSRF was possible via the GitHub VCS integration
-- [CVE-2026-94620](https://nvd.nist.gov/vuln/detail/CVE-2026-94620) - Classroom 50 is a free and open-source tool for managing and grading programming assignments via GitHub. Prior to version 1.11.0, `gh teacher download` clones e...
-- [GHSA-35mr-4567-66vg](https://github.com/advisories/GHSA-35mr-4567-66vg) - Dulwich: Infinite Loop Denial of Service (DoS) in Packfile Object Resolution
-- [GHSA-8w8g-wq8h-fq33](https://github.com/advisories/GHSA-8w8g-wq8h-fq33) - Dulwich: Symlink write-through in checkout(paths=[]) via raw os.open bypasses all symlink protections
-- [GHSA-5fqc-mrg8-w798](https://github.com/advisories/GHSA-5fqc-mrg8-w798) - Dulwich: Symlink directory traversal in filter-branch index_filter via cross-commit state persistence
-- [GHSA-cm62-gvxx-vmxx](https://github.com/advisories/GHSA-cm62-gvxx-vmxx) - Dulwich: Symlink directory traversal in stash pop allows arbitrary file write via intermediate directory symlinks
-- [GHSA-6g2r-675j-hx59](https://github.com/advisories/GHSA-6g2r-675j-hx59) - xxhash-rust: Safe xxh3 custom-secret API accepts too-short secret in release
-- [CVE-2026-61586](https://nvd.nist.gov/vuln/detail/CVE-2026-61586) - Copernik XML Factory (stock JDK provider) has Improper restriction of XInclude resource resolution
-- [CVE-2026-62314](https://nvd.nist.gov/vuln/detail/CVE-2026-62314) - Anubis: Policy bypass via client controlled X-Original-URI header
-- [GHSA-c9xm-49cp-xcr9](https://github.com/advisories/GHSA-c9xm-49cp-xcr9) - rmcp OAuth client fetches server-controlled resource_metadata URLs
-- [CVE-2026-73606](https://nvd.nist.gov/vuln/detail/CVE-2026-73606) - SiYuan: The reference filter for getRefIDs checks visibility but not the password tier, disclosing that password-protected documents reference a given block
-- [GHSA-9cqf-hhrq-7v45](https://github.com/advisories/GHSA-9cqf-hhrq-7v45) - SiYuan: getAttributeViewSearchTarget returns database row content to anonymous readers with no publish-access check, reopening the class closed one day earlier at the adjacent route
-- [CVE-2026-73609](https://nvd.nist.gov/vuln/detail/CVE-2026-73609) - SiYuan: getBookmarkLabels returns every bookmark label in the workspace to anonymous readers, with no publish-access filtering
-- [CVE-2026-73605](https://nvd.nist.gov/vuln/detail/CVE-2026-73605) - SiYuan: getUniqueFilename passes an unvalidated client-supplied path to the filesystem, giving anonymous readers an existence oracle over the entire host filesystem
-- [CVE-2026-73607](https://nvd.nist.gov/vuln/detail/CVE-2026-73607) - SiYuan: Outline state for any document, including documents forbidden to readers, is returned by /api/storage/getOutlineStorage with no access check
-- [CVE-2026-92952](https://nvd.nist.gov/vuln/detail/CVE-2026-92952) - vm2: Incomplete nodejs.* symbol filtering lets sandbox override host WebStream state checks
-- [CVE-2026-92948](https://nvd.nist.gov/vuln/detail/CVE-2026-92948) - vm2: NodeVM builtin allowlist bypass via node:test.run() execArgv allows sandbox escape
-- [CVE-2026-92950](https://nvd.nist.gov/vuln/detail/CVE-2026-92950) - vm2 CLI provides no sandbox isolation - host-realm require() is reachable from sandboxed scripts
-- [CVE-2026-92940](https://nvd.nist.gov/vuln/detail/CVE-2026-92940) - vm2 exposes host HTTPS credentials and TLS traffic through globalAgent
-- [CVE-2026-92951](https://nvd.nist.gov/vuln/detail/CVE-2026-92951) - vm2 Custom Module Resolver Can Bypass the External Package Allowlist by Loading a Colliding Host Package
-- [CVE-2026-92958](https://nvd.nist.gov/vuln/detail/CVE-2026-92958) - vm2: NodeVM builtin denylist bypass via fs/promises despite -fs, allowing host filesystem writes
-- [CVE-2026-92957](https://nvd.nist.gov/vuln/detail/CVE-2026-92957) - vm2: NodeVM node:-prefixed negative builtin deny bypass exposes child_process
-- [CVE-2026-92949](https://nvd.nist.gov/vuln/detail/CVE-2026-92949) - vm2: vm.freeze()/vm.readonly() bypass via accessor descriptor
-- [CVE-2026-92935](https://nvd.nist.gov/vuln/detail/CVE-2026-92935) - vm2: NodeVM nesting guard accepts array-shaped require and permits host RCE
-- [CVE-2026-92937](https://nvd.nist.gov/vuln/detail/CVE-2026-92937) - vm2: GHSA-m283-3h24-438v fix bypass leads to host RCE via call/apply indirection
-- [CVE-2026-92938](https://nvd.nist.gov/vuln/detail/CVE-2026-92938) - vm2 allows a sandboxed plugin to execute native code through `node:sqlite`
-- [CVE-2026-92939](https://nvd.nist.gov/vuln/detail/CVE-2026-92939) - vm2 crypto builtin loads attacker native code through setEngine
-- [CVE-2026-92944](https://nvd.nist.gov/vuln/detail/CVE-2026-92944) - vm2 sandbox escape on Node.js 26 through a stale PromiseThenLookupChain protector
-- [CVE-2026-92941](https://nvd.nist.gov/vuln/detail/CVE-2026-92941) - vm2 NodeVM can replace the host process TLS trust store
-- [CVE-2026-92945](https://nvd.nist.gov/vuln/detail/CVE-2026-92945) - vm2: External module allowlist uses a raw prefix test, so a prefix-sharing sibling package is treated as allowlisted
-- [CVE-2026-102830](https://nvd.nist.gov/vuln/detail/CVE-2026-102830) - JupyterLab: Cross-site scripting (XSS) in JupyterLab via crafted language package (jupyterlab.json)
-- [CVE-2026-102904](https://nvd.nist.gov/vuln/detail/CVE-2026-102904) - JupyterLab: Argument injection in JupyterLab extension uninstall exposes server-readable files and internal URLs
+- [CVE-2026-103620](https://nvd.nist.gov/vuln/detail/CVE-2026-103620) - A missing authorization vulnerability was identified in GitHub Enterprise Server that allowed a repository collaborator with write access to delete the current ...
+- [CVE-2026-106120](https://nvd.nist.gov/vuln/detail/CVE-2026-106120) - LiquidJS is a Shopify / GitHub Pages compatible template engine in pure JavaScript. Prior to 10.27.2, enabling ownPropertyOnly does not consistently restrict in...
+- [CVE-2026-96890](https://nvd.nist.gov/vuln/detail/CVE-2026-96890) - A Server-Side Request Forgery (SSRF) vulnerability was identified in GitHub Enterprise Server that allowed a repository contributor to cause the appliance to is...
+- [CVE-2026-107217](https://nvd.nist.gov/vuln/detail/CVE-2026-107217) - Excelize is a Go language library for reading and writing Microsoft Excel spreadsheets. From 2.0.0 to 2.11.0 in github.com/xuri/excelize/v2 and from 1.1.0 to 1....
+- [CVE-2026-106443](https://nvd.nist.gov/vuln/detail/CVE-2026-106443) - WeasyPrint: EPS images reach the Ghostscript interpreter resulting in RCE
+- [CVE-2026-104890](https://nvd.nist.gov/vuln/detail/CVE-2026-104890) - Kunstmaan CMS: MediaBundle extension blacklist bypass allows authenticated administrators to upload executable PHP files leading to remote code execution
+- [CVE-2026-105680](https://nvd.nist.gov/vuln/detail/CVE-2026-105680) - Ghost: Authorization Issue Allowed Author Role to Delete any Post
+- [CVE-2026-93605](https://nvd.nist.gov/vuln/detail/CVE-2026-93605) - vm2 contains a sandbox escape vulnerability
+- [CVE-2026-106441](https://nvd.nist.gov/vuln/detail/CVE-2026-106441) - Hydra logging configuration permits unsafe callable resolution
+- [CVE-2026-106442](https://nvd.nist.gov/vuln/detail/CVE-2026-106442) - Hydra instantiate target blacklist bypasses permit code execution
+- [CVE-2026-104891](https://nvd.nist.gov/vuln/detail/CVE-2026-104891) - mppx-condition-gate: Free-access path grants on a self-declared wallet without proving control
+- [CVE-2026-106510](https://nvd.nist.gov/vuln/detail/CVE-2026-106510) - Backstage: Remote code execution via crafted markdown_extensions in TechDocs mkdocs.yml
+- [CVE-2026-106558](https://nvd.nist.gov/vuln/detail/CVE-2026-106558) - Backstage: Improper validation of TechDocs MkDocs configuration
+- [CVE-2026-106559](https://nvd.nist.gov/vuln/detail/CVE-2026-106559) - Backstage: Improper input validation in Confluence to Markdown scaffolder module
+- [CVE-2026-106560](https://nvd.nist.gov/vuln/detail/CVE-2026-106560) - Backstage: Improper repository path validation in a Scaffolder backend module
+- [CVE-2026-106562](https://nvd.nist.gov/vuln/detail/CVE-2026-106562) - Backstage has incorrect authorization in search engine permission filtering
+- [CVE-2026-106563](https://nvd.nist.gov/vuln/detail/CVE-2026-106563) - Backstage: Improper entity validation in deprecated Kubernetes services endpoint
+- [CVE-2026-106561](https://nvd.nist.gov/vuln/detail/CVE-2026-106561) - Backstage has a sensitive information disclosure in Kubernetes resource queries
+- [CVE-2026-106462](https://nvd.nist.gov/vuln/detail/CVE-2026-106462) - Backstage's scaffolder credential handling may allow unintended GitHub authentication fallback
+- [CVE-2026-106463](https://nvd.nist.gov/vuln/detail/CVE-2026-106463) - Backstage has improper authorization in GitLab organizational user ingestion
+- [CVE-2026-106486](https://nvd.nist.gov/vuln/detail/CVE-2026-106486) - Backstage has iImproper filesystem validation in Bitbucket pull-request scaffolder actions
+- [CVE-2026-106487](https://nvd.nist.gov/vuln/detail/CVE-2026-106487) - Backstage: Unsupported catalog cluster authentication mode in kubernetes backend
+- [CVE-2026-106488](https://nvd.nist.gov/vuln/detail/CVE-2026-106488) - Backstage: Improper authentication in the OIDC provider
+- [CVE-2026-106489](https://nvd.nist.gov/vuln/detail/CVE-2026-106489) - Backstage: Improper authorization enforcement for TechDocs static content
+- [CVE-2026-106491](https://nvd.nist.gov/vuln/detail/CVE-2026-106491) - Backstage: Improper input validation in proxy-backend
+- [CVE-2026-106492](https://nvd.nist.gov/vuln/detail/CVE-2026-106492) - Backstage: Improper preservation of access restrictions during service credential delegation
+- [CVE-2026-106494](https://nvd.nist.gov/vuln/detail/CVE-2026-106494) - Backstage: Improper input validation in cloud storage URL readers
+- [CVE-2026-106496](https://nvd.nist.gov/vuln/detail/CVE-2026-106496) - Backstage: Inconsistent enforcement of allowed location types during catalog processing
+- [CVE-2026-106498](https://nvd.nist.gov/vuln/detail/CVE-2026-106498) - Backstage: Improper URL validation in catalog entity placeholder resolution
+- [CVE-2026-106501](https://nvd.nist.gov/vuln/detail/CVE-2026-106501) - Backstage: Sensitive information exposure in Scaffolder
+- [CVE-2026-106499](https://nvd.nist.gov/vuln/detail/CVE-2026-106499) - Backstage: Secret-derived values may be exposed in scaffolder task logs
+- [CVE-2026-106503](https://nvd.nist.gov/vuln/detail/CVE-2026-106503) - Backstage: Scaffolder action input authorization bypass
