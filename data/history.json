@@ -208,10 +208,11 @@
       "- Protocol-Duel-TCP-UDP | You are watching a high-stakes live championship football ma... (Date: 2026-09-11)",
       "- Protocol-Reliability-TCP-UDP | You are building \"GlobalStream,\" an app that combines a high... (Date: 2026-09-18)",
       "- Speed-vs-Accuracy-TCP-UDP | You are watching a live championship football game on your p... (Date: 2026-09-25)",
-      "- CDN-Global-Distribution-Network | A London-based fashion photographer uploads massive, 8K reso... (Date: 2026-10-02)"
+      "- CDN-Global-Distribution-Network | A London-based fashion photographer uploads massive, 8K reso... (Date: 2026-10-02)",
+      "- Security-TLS-The-Secret-Handshake | You are sitting in a crowded airport using the free public W... (Date: 2026-10-09)"
     ],
     "created_at": "2026-07-01T10:06:13.153355",
-    "updated_at": "2026-10-02T21:14:15.910480",
+    "updated_at": "2026-10-09T21:32:42.053003",
     "migrated_from": "network_history.txt",
     "entry_count": 1
   },
