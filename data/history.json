@@ -239,10 +239,11 @@
       "- Journal-Journey | Efficient Logging with `journalctl` (Date: 2026-09-12)",
       "- Signal-Sentinels | Process Management and Linux Signals (Date: 2026-09-19)",
       "- SSH-Superpowers | SSH Multiplexing and Configuration Optimization (Date: 2026-09-26)",
-      "- Priority-Pilot | CPU Scheduling and Process Niceness (Date: 2026-10-03) (Date: 2026-10-03)"
+      "- Priority-Pilot | CPU Scheduling and Process Niceness (Date: 2026-10-03) (Date: 2026-10-03)",
+      "- OOM-Orchestrator | Out-of-Memory (OOM) Scoring and Process Protection (Date: 2026-10-10)"
     ],
     "created_at": "2026-08-15T17:25:25.587640",
-    "updated_at": "2026-10-03T19:43:49.637428"
+    "updated_at": "2026-10-10T20:31:41.281711"
   },
   "sql": {
     "entries": [
