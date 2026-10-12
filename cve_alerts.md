@@ -1,12 +1,11 @@
-# Daily CVE Alerts - 2026-10-09
+# Daily CVE Alerts - 2026-10-12
 
-Found **4** new CVE(s) across Azure, GCP, and AWS since the previous check.
+Found **3** new CVE(s) across Azure, GCP, and AWS since the previous check.
 
 ## Azure
-- [CVE-2026-69435](https://nvd.nist.gov/vuln/detail/CVE-2026-69435) - Missing authorization in Azure SRE Agent allows an authorized attacker to elevate privileges over a network.
-- [CVE-2026-77900](https://nvd.nist.gov/vuln/detail/CVE-2026-77900) - Missing authentication for critical function in Azure App Service allows an unauthorized attacker to execute code over a network.
-- [CVE-2026-83943](https://nvd.nist.gov/vuln/detail/CVE-2026-83943) - Exposure of sensitive information to an unauthorized actor in Azure API Center allows an unauthorized attacker to disclose information over a network.
-- [CVE-2026-83947](https://nvd.nist.gov/vuln/detail/CVE-2026-83947) - Missing authorization in Azure Event Grid allows an authorized attacker to perform spoofing over a network.
+- [CVE-2026-85951](https://nvd.nist.gov/vuln/detail/CVE-2026-85951) - Progress MarkLogic Server 12.x releases before 12.1.0 and 11.x releases before 11.3.7 on Azure contain a server-side request forgery vulnerability that could al...
+- [CVE-2026-109245](https://nvd.nist.gov/vuln/detail/CVE-2026-109245) - FreeRDP 3.0.0 before 3.32.0 contains an improper certificate validation vulnerability in freerdp_http_request() in libfreerdp/utils/http.c that completes TLS ha...
+- [CVE-2026-85961](https://nvd.nist.gov/vuln/detail/CVE-2026-85961) - On Azure deployments, Progress MarkLogic Server 12.x releases before 12.1.0 and 11.x releases before 11.3.7 may record security-sensitive authentication informa...
 
 ## GCP
 No new CVEs detected.
