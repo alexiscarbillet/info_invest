@@ -286,10 +286,11 @@
       "- Protocol-Power-Interfaces | Structural Typing with `typing.Protocol` (Date: 2026-09-10)",
       "- Decorator-Design-Patterns | Mastering Decorators for Cross-Cutting Concerns (Date: 2026-09-17)",
       "- Modern-Async-Structured-Concurrency | Structured Concurrency with `asyncio.TaskGroup` (Date: 2026-09-24)",
-      "- Structural-Pattern-Matching-Mastery | Structural Pattern Matching (`match-case`) (Date: 2026-10-08)"
+      "- Structural-Pattern-Matching-Mastery | Structural Pattern Matching (`match-case`) (Date: 2026-10-08)",
+      "- Exception-Groups-and-Fine-Grained-Handling | Managing Concurrent Errors with `ExceptionGroup` and `except` (Date: 2026-10-15)"
     ],
     "created_at": "2026-08-20T07:40:24.885224",
-    "updated_at": "2026-10-08T14:23:55.452890"
+    "updated_at": "2026-10-15T12:28:53.823265"
   },
   "canada_news": {
     "entries": [
