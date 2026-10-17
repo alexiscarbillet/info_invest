@@ -164,10 +164,11 @@
       "- The H-Bridge \u2013 The Steering Wheel of DC Motors (2026-09-19)",
       "- **The Thermistor \u2013 The Temperature-Sensitive Resistor** (2026-09-26)",
       "- **The Photoresistor (LDR) \u2013 The Light-Sensitive Eye** (2026-10-03) (2026-10-03)",
-      "- The Schottky Diode \u2013 The High-Speed Efficiency Expert (2026-10-10) (2026-10-10)"
+      "- The Schottky Diode \u2013 The High-Speed Efficiency Expert (2026-10-10) (2026-10-10)",
+      "- **The Solenoid \u2013 The Muscle of Electronics** (2026-10-17) (2026-10-17)"
     ],
     "created_at": "2026-07-01T10:06:13.149677",
-    "updated_at": "2026-10-10T13:16:33.758775",
+    "updated_at": "2026-10-17T11:21:11.491777",
     "migrated_from": "electricity_history.txt",
     "entry_count": 16
   },
