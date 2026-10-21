@@ -269,10 +269,11 @@
       "- Script-Locking-Flock | Managing Concurrent Execution with `flock` (Date: 2026-09-23)",
       "- Functional-Scoping-Local | Modular Scoping with Functions and the `local` keyword (Date: 2026-09-30)",
       "- Associative-Array-Maps | Bash Associative Arrays (Key-Value Pairs) (Date: 2026-10-07)",
-      "- Find-Xargs-Safety | Safe Batch Processing with `find` and `xargs` (Date: 2026-10-14)"
+      "- Find-Xargs-Safety | Safe Batch Processing with `find` and `xargs` (Date: 2026-10-14)",
+      "- CLI-Argument-Parsing-Getopts | Professional Command-Line Argument Parsing with `getopts` (Date: 2026-10-21)"
     ],
     "created_at": "2026-08-19T17:16:59.939897",
-    "updated_at": "2026-10-14T20:22:51.386695"
+    "updated_at": "2026-10-21T20:24:28.321038"
   },
   "python": {
     "entries": [
