@@ -1,12 +1,13 @@
-# Daily CVE Alerts - 2026-10-21
+# Daily CVE Alerts - 2026-10-22
 
 Found **2** new CVE(s) across Azure, GCP, and AWS since the previous check.
 
 ## Azure
-- [CVE-2026-114123](https://nvd.nist.gov/vuln/detail/CVE-2026-114123) - D365 F&O MCP Server is a Model Context Protocol server for querying Dynamics 365 Finance & Operations X++ code and metadata. Prior to version 1.11.0, the offici...
+- [CVE-2026-21811](https://nvd.nist.gov/vuln/detail/CVE-2026-21811) - HCL AppScan Azure Boards Plugin is potentially affected by an Information Disclosure vulnerability involving secrets accessible in plaintext during pipeline exe...
+- [CVE-2026-21812](https://nvd.nist.gov/vuln/detail/CVE-2026-21812) - HCL AppScan Azure Boards Plugin is affected by a Cleartext Transmission of Sensitive Information vulnerability when configured to communicate with the AppScan s...
 
 ## GCP
-- [CVE-2026-85267](https://nvd.nist.gov/vuln/detail/CVE-2026-85267) - A Cross-Site WebSocket Hijacking vulnerability in Cloud Shell prior to 2026-07-22 on Google Cloud Platform allows an unauthenticated attacker to hijack an activ...
+No new CVEs detected.
 
 ## AWS
 No new CVEs detected.
