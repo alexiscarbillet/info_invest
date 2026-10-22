@@ -35,10 +35,11 @@
       "- AWS-UAM-Aether-Control | Scenario: A global aviation pioneer requires a centralized, yet edge-d... (Date: 2026-09-17)",
       "- Azure-Industrial-Omniverse-Mesh | Scenario: A global automotive powerhouse requires a unified spatial-in... (Date: 2026-09-24)",
       "- GCP-Synthetic-Textile-Nexus | Scenario: A global fashion conglomerate requires a hyper-automated clo... (Date: 2026-10-08)",
-      "- AWS-Semiconductor-ExaTwin | Scenario: A global semiconductor leader requires a hyper-scale Digital... (Date: 2026-10-15)"
+      "- AWS-Semiconductor-ExaTwin | Scenario: A global semiconductor leader requires a hyper-scale Digital... (Date: 2026-10-15)",
+      "- Azure-PQC-Confidential-Settlement | Scenario: A global central banking consortium requires a post-quantum ... (Date: 2026-10-22)"
     ],
     "created_at": "2026-07-01T10:06:13.140454",
-    "updated_at": "2026-10-15T20:09:38.140223",
+    "updated_at": "2026-10-22T20:22:06.633011",
     "migrated_from": "architecture_history.txt",
     "entry_count": 3
   },
