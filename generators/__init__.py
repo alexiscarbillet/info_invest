@@ -4,7 +4,6 @@ Each generator module handles a specific topic.
 """
 
 from .ai import generate_ai
-from .architecture import generate_architecture
 from .cloud import generate_cloud
 from .cncf import generate_cncf
 from .electricity import generate_electricity
@@ -21,7 +20,6 @@ from .cve_alerts import generate_cve_alerts
 
 __all__ = [
     "generate_ai",
-    "generate_architecture",
     "generate_cloud",
     "generate_cncf",
     "generate_electricity",

@@ -4,7 +4,8 @@ import datetime as dt
 import json
 import os
 import re
-from typing import Dict, List, Set
+import time
+from typing import Any, Dict, List, Set
 import requests
 
 from .base import DataManager
@@ -12,6 +13,10 @@ from .base import DataManager
 
 class CVEAlertsGenerator:
     """Monitor and report new CVEs for Azure, GCP, and AWS."""
+
+    AMAZON_CNA_IDENTIFIERS = {
+        "ff89ba41-3aa1-4d27-914a-91399e9639e5",  # Amazon.com, Inc. CNA UUID
+    }
 
     def __init__(self):
         self.topic = "cve_alerts"
@@ -39,8 +44,70 @@ class CVEAlertsGenerator:
             seen.update(matches)
         return seen
 
-    def fetch_nvd_cves(self, query: str, days_back: int = 7) -> List[Dict[str, str]]:
-        """Fetch CVEs from the NVD 2.0 API matching a keyword."""
+    @classmethod
+    def is_aws_cve(cls, cve_item: Dict[str, Any]) -> bool:
+        """Verify whether a CVE is genuinely associated with AWS / Amazon services."""
+        # 1. Assigned by Amazon's official CNA
+        source_id = cve_item.get("source_identifier", "")
+        if source_id in cls.AMAZON_CNA_IDENTIFIERS or source_id.endswith("@amazon.com"):
+            return True
+
+        # 2. Contains official AWS/Amazon reference links
+        refs = cve_item.get("references", [])
+        if any(
+            re.search(
+                r"(aws\.amazon\.com|amazon\.com/security|github\.com/aws/|github\.com/awslabs/)",
+                ref,
+                re.I,
+            )
+            for ref in refs
+        ):
+            return True
+
+        # 3. Description text matching
+        desc = cve_item.get("full_description", cve_item.get("description", ""))
+        # Exclude common false positives matching 'aws' substring or unrelated tools
+        if re.search(r"\b(awstats|awservices|woo\s*labels)\b", desc, re.I):
+            return False
+
+        # Explicit mentions of Amazon cloud services or branded software
+        if re.search(
+            r"\b(Amazon Web Services|Amazon Linux|Amazon EKS|Amazon ECS|Amazon S3|Amazon EC2|Amazon Athena|Amazon Aurora|Amazon DynamoDB|Amazon RDS|Amazon CloudFront|Amazon Lambda)\b",
+            desc,
+            re.I,
+        ):
+            return True
+
+        # Matches AWS when combined with cloud/infrastructure/service terminology
+        if re.search(r"\bAWS\b", desc, re.I):
+            cloud_indicators = [
+                "amazon",
+                "cloud",
+                "s3",
+                "lambda",
+                "ec2",
+                "iam",
+                "cdk",
+                "amplify",
+                "serverless",
+                "sigv4",
+                "sdk",
+                "cli",
+                "efs",
+                "sam",
+                "csi",
+                "toolkit",
+                "powertools",
+            ]
+            if any(term in desc.lower() for term in cloud_indicators):
+                return True
+
+        return False
+
+    def fetch_nvd_cves(
+        self, query: str, days_back: int = 7, max_retries: int = 3
+    ) -> List[Dict[str, Any]]:
+        """Fetch CVEs from the NVD 2.0 API matching a keyword with retry backoff."""
         start = (self.now - dt.timedelta(days=days_back)).strftime(
             "%Y-%m-%dT%H:%M:%S.000"
         )
@@ -52,37 +119,55 @@ class CVEAlertsGenerator:
         )
 
         results = []
-        try:
-            response = requests.get(url, headers=self.headers, timeout=15)
-            if response.status_code == 200:
-                data = response.json()
-                for item in data.get("vulnerabilities", []):
-                    cve = item.get("cve", {})
-                    cve_id = cve.get("id")
-                    if not cve_id:
-                        continue
-                    descriptions = cve.get("descriptions", [])
-                    desc = descriptions[0].get("value", "") if descriptions else ""
-                    first_line = desc.split("\n")[0]
-                    short_desc = (
-                        first_line[:160] + "..." if len(first_line) > 160 else first_line
+        for attempt in range(max_retries):
+            try:
+                response = requests.get(url, headers=self.headers, timeout=15)
+                if response.status_code == 200:
+                    data = response.json()
+                    for item in data.get("vulnerabilities", []):
+                        cve = item.get("cve", {})
+                        cve_id = cve.get("id")
+                        if not cve_id:
+                            continue
+                        descriptions = cve.get("descriptions", [])
+                        desc = descriptions[0].get("value", "") if descriptions else ""
+                        first_line = desc.split("\n")[0]
+                        short_desc = (
+                            first_line[:160] + "..." if len(first_line) > 160 else first_line
+                        )
+                        results.append(
+                            {
+                                "id": cve_id,
+                                "link": f"https://nvd.nist.gov/vuln/detail/{cve_id}",
+                                "description": short_desc,
+                                "full_description": desc,
+                                "published": cve.get("published", ""),
+                                "source_identifier": cve.get("sourceIdentifier", ""),
+                                "references": [
+                                    ref.get("url", "") for ref in cve.get("references", [])
+                                ],
+                            }
+                        )
+                    break
+                elif response.status_code in (429, 503):
+                    wait_time = 6 * (attempt + 1)
+                    print(
+                        f"[INFO] NVD rate limit ({response.status_code}) for '{query}'. Waiting {wait_time}s..."
                     )
-                    results.append(
-                        {
-                            "id": cve_id,
-                            "link": f"https://nvd.nist.gov/vuln/detail/{cve_id}",
-                            "description": short_desc,
-                            "published": cve.get("published", ""),
-                        }
+                    time.sleep(wait_time)
+                else:
+                    print(
+                        f"[WARNING] NVD API returned HTTP {response.status_code} for query '{query}'"
                     )
-            else:
-                print(f"[WARNING] NVD API returned HTTP {response.status_code} for query '{query}'")
-        except Exception as error:
-            print(f"[WARNING] Error querying NVD for '{query}': {error}")
+                    break
+            except Exception as error:
+                print(f"[WARNING] Error querying NVD for '{query}' (attempt {attempt+1}): {error}")
+                if attempt < max_retries - 1:
+                    time.sleep(3)
 
         return results
 
-    def collect_new_cves(self) -> Dict[str, List[Dict[str, str]]]:
+    def collect_new_cves(self) -> Dict[str, List[Dict[str, Any]]]:
         """Collect all new CVEs grouped by platform."""
         seen = self.get_seen_cves()
 
@@ -90,19 +175,38 @@ class CVEAlertsGenerator:
         azure_cves = self.fetch_nvd_cves("Azure")
         new_azure = [c for c in azure_cves if c["id"] not in seen]
 
-        # 2. GCP CVEs
+        time.sleep(2)
+
+        # 2. GCP CVEs (query "Google Cloud" and "GCP")
         gcp_cves = self.fetch_nvd_cves("Google Cloud")
+        gcp_seen_ids = {c["id"] for c in gcp_cves}
+        time.sleep(2)
+        for c in self.fetch_nvd_cves("GCP"):
+            if c["id"] not in gcp_seen_ids:
+                gcp_cves.append(c)
+                gcp_seen_ids.add(c["id"])
+
         new_gcp = [
             c
             for c in gcp_cves
             if c["id"] not in seen and c["id"] not in {x["id"] for x in new_azure}
         ]
 
-        # 3. AWS CVEs
-        aws_cves = self.fetch_nvd_cves("Amazon Web Services")
+        time.sleep(2)
+
+        # 3. AWS CVEs (query both "AWS" and "Amazon Web Services", with verification)
+        raw_aws = self.fetch_nvd_cves("AWS")
+        aws_seen_ids = {c["id"] for c in raw_aws}
+        time.sleep(2)
+        for c in self.fetch_nvd_cves("Amazon Web Services"):
+            if c["id"] not in aws_seen_ids:
+                raw_aws.append(c)
+                aws_seen_ids.add(c["id"])
+
+        filtered_aws = [c for c in raw_aws if self.is_aws_cve(c)]
         new_aws = [
             c
-            for c in aws_cves
+            for c in filtered_aws
             if c["id"] not in seen
             and c["id"] not in {x["id"] for x in new_azure}
             and c["id"] not in {x["id"] for x in new_gcp}
