@@ -1,7 +1,7 @@
 name: Weekly Linux Tips
 on:
   schedule:
-    - cron: '0 17 * * 6'  # Every Saturday at 17:00 UTC
+    - cron: '0 17 * * 0'  # Every Sunday at 17:00 UTC
   workflow_dispatch:
 
 jobs:

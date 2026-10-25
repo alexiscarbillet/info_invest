@@ -9,38 +9,84 @@ class CVEAlertsGeneratorTest(unittest.TestCase):
     def setUp(self):
         self.generator = CVEAlertsGenerator()
 
+    def tearDown(self):
+        if os.path.exists("test_cve_report.md"):
+            os.remove("test_cve_report.md")
+
     @patch("generators.cve_alerts.DataManager.load_history")
     def test_get_seen_cves(self, mock_load):
-        mock_load.return_value = "CVE-2026-1111 | Azure\nGHSA-1234-5678-9999 | GitHub\n"
+        mock_load.return_value = "CVE-2026-1111 | Azure\nCVE-2026-2222 | AWS\n"
         with patch("generators.cve_alerts.open", create=True) as mock_open:
             import io
             mock_open.return_value.__enter__.return_value = io.StringIO(
-                '{"cve_alerts": {"entries": ["CVE-2026-1111 | Azure", "GHSA-1234-5678-9999 | GitHub"]}}'
+                '{"cve_alerts": {"entries": ["CVE-2026-1111 | Azure", "CVE-2026-2222 | AWS"]}}'
             )
             seen = self.generator.get_seen_cves()
             self.assertIn("CVE-2026-1111", seen)
-            self.assertIn("GHSA-1234-5678-9999", seen)
+            self.assertIn("CVE-2026-2222", seen)
 
+    def test_is_aws_cve(self):
+        # 1. Matches Amazon CNA
+        cve_cna = {
+            "source_identifier": "ff89ba41-3aa1-4d27-914a-91399e9639e5",
+            "description": "Some vulnerability",
+            "references": [],
+        }
+        self.assertTrue(self.generator.is_aws_cve(cve_cna))
+
+        # 2. Matches Amazon reference URL
+        cve_ref = {
+            "source_identifier": "other",
+            "description": "Some vulnerability",
+            "references": ["https://aws.amazon.com/security/security-bulletins/AWS-2026-001/"],
+        }
+        self.assertTrue(self.generator.is_aws_cve(cve_ref))
+
+        # 3. Matches Amazon product in description
+        cve_desc = {
+            "source_identifier": "other",
+            "description": "Missing authorization in Amazon Athena engine version 3",
+            "references": [],
+        }
+        self.assertTrue(self.generator.is_aws_cve(cve_desc))
+
+        # 4. Rejects false positives like AWStats or unrelated plugins
+        cve_false_positive = {
+            "source_identifier": "other",
+            "description": "awstats.pl in AWStats 6.2 allows remote command execution",
+            "references": [],
+        }
+        self.assertFalse(self.generator.is_aws_cve(cve_false_positive))
+
+    @patch("time.sleep", return_value=None)
     @patch.object(CVEAlertsGenerator, "get_seen_cves")
     @patch.object(CVEAlertsGenerator, "fetch_nvd_cves")
-    @patch.object(CVEAlertsGenerator, "fetch_github_advisories")
-    def test_collect_new_cves_filters_seen(self, mock_gh_adv, mock_nvd, mock_seen):
+    def test_collect_new_cves_filters_seen(self, mock_nvd, mock_seen, mock_sleep):
         mock_seen.return_value = {"CVE-2026-1000"}
-        mock_nvd.side_effect = lambda query: (
-            [
-                {"id": "CVE-2026-1000", "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-1000", "description": "old"},
-                {"id": "CVE-2026-2000", "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-2000", "description": "new azure"},
-            ]
-            if query == "Azure"
-            else [
-                {"id": "CVE-2026-3000", "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-3000", "description": "new gcp"}
-            ]
-            if query == "Google Cloud"
-            else []
-        )
-        mock_gh_adv.return_value = [
-            {"id": "GHSA-abcd-efgh-ijkl", "link": "https://github.com/advisories/GHSA-abcd-efgh-ijkl", "description": "new gh"}
-        ]
+
+        def fake_fetch(query):
+            if query == "Azure":
+                return [
+                    {"id": "CVE-2026-1000", "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-1000", "description": "old azure"},
+                    {"id": "CVE-2026-2000", "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-2000", "description": "new azure"},
+                ]
+            elif query in ("Google Cloud", "GCP"):
+                return [
+                    {"id": "CVE-2026-3000", "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-3000", "description": "new gcp"}
+                ]
+            elif query in ("AWS", "Amazon Web Services"):
+                return [
+                    {
+                        "id": "CVE-2026-4000",
+                        "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-4000",
+                        "description": "Vulnerability in AWS Lambda runtime",
+                        "source_identifier": "ff89ba41-3aa1-4d27-914a-91399e9639e5",
+                        "references": [],
+                    }
+                ]
+            return []
+
+        mock_nvd.side_effect = fake_fetch
 
         result = self.generator.collect_new_cves()
 
@@ -48,8 +94,8 @@ class CVEAlertsGeneratorTest(unittest.TestCase):
         self.assertEqual(result["Azure"][0]["id"], "CVE-2026-2000")
         self.assertEqual(len(result["GCP"]), 1)
         self.assertEqual(result["GCP"][0]["id"], "CVE-2026-3000")
-        self.assertEqual(len(result["GitHub"]), 1)
-        self.assertEqual(result["GitHub"][0]["id"], "GHSA-abcd-efgh-ijkl")
+        self.assertEqual(len(result["AWS"]), 1)
+        self.assertEqual(result["AWS"][0]["id"], "CVE-2026-4000")
 
     @patch.object(CVEAlertsGenerator, "collect_new_cves")
     def test_generate_creates_markdown_with_working_links(self, mock_collect):
@@ -57,7 +103,7 @@ class CVEAlertsGeneratorTest(unittest.TestCase):
         mock_collect.return_value = {
             "Azure": [{"id": "CVE-2026-2000", "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-2000", "description": "Azure vuln"}],
             "GCP": [{"id": "CVE-2026-3000", "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-3000", "description": "GCP vuln"}],
-            "GitHub": [{"id": "CVE-2026-4000", "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-4000", "description": "GitHub vuln"}],
+            "AWS": [{"id": "CVE-2026-4000", "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-4000", "description": "AWS vuln"}],
         }
 
         with patch("builtins.open", create=True) as mock_file:
@@ -72,6 +118,10 @@ class CVEAlertsGeneratorTest(unittest.TestCase):
                 self.assertIn("https://nvd.nist.gov/vuln/detail/CVE-2026-4000", output)
                 self.assertEqual(mock_append.call_count, 3)
 
+        if os.path.exists("test_cve_report.md"):
+            os.remove("test_cve_report.md")
+
 
 if __name__ == "__main__":
     unittest.main()
+

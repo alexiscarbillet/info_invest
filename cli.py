@@ -23,7 +23,6 @@ import sys
 import argparse
 from generators import (
     generate_ai,
-    generate_architecture,
     generate_cloud,
     generate_cncf,
     generate_electricity,
@@ -41,7 +40,6 @@ from generators import (
 
 GENERATORS = {
     "ai": generate_ai,
-    "architecture": generate_architecture,
     "cloud": generate_cloud,
     "cncf": generate_cncf,
     "electricity": generate_electricity,
