@@ -1,15 +1,12 @@
-# Daily CVE Alerts - 2026-10-30
+# Daily CVE Alerts - 2026-10-31
 
-Found **6** new CVE(s) across Azure, GCP, and AWS since the previous check.
+Found **1** new CVE(s) across Azure, GCP, and AWS since the previous check.
 
 ## Azure
-- [CVE-2026-119566](https://nvd.nist.gov/vuln/detail/CVE-2026-119566) - Prometheus through 3.15.1 contains a credential leak vulnerability that allows attackers to capture Azure AD or Google IAM bearer tokens by redirecting remote_w...
-- [CVE-2026-61730](https://nvd.nist.gov/vuln/detail/CVE-2026-61730) - SOCFortress CoPilot focuses on providing a single pane of glass for all your security operations needs. In affected deployments, the unauthenticated `/scoutsuit...
+No new CVEs detected.
 
 ## GCP
-- [CVE-2026-85268](https://nvd.nist.gov/vuln/detail/CVE-2026-85268) - A Cross-Site Scripting (XSS) (CWE-79) vulnerability in the auth/handler in Google Cloud Identity Platform and Firebase Authentication versions prior to 2026-08-...
-- [CVE-2026-93327](https://nvd.nist.gov/vuln/detail/CVE-2026-93327) - A Deserialization of Untrusted Data vulnerability in the SubWorkflow task in Google Cloud Application Integration versions prior to 2026-09-11 on Google Cloud P...
+No new CVEs detected.
 
 ## AWS
-- [CVE-2026-119116](https://nvd.nist.gov/vuln/detail/CVE-2026-119116) - A use-after-free and double-free issue in the SetClient command handler of the kmstool-enclave sample application of AWS aws-nitro-enclaves-sdk-c before 0.4.6 m...
-- [CVE-2026-119148](https://nvd.nist.gov/vuln/detail/CVE-2026-119148) - Incomplete string validation in AWS aws-nitro-enclaves-sdk-c before 0.4.6 may allow a third party to impersonate the AWS KMS endpoint.
+- [CVE-2026-119117](https://nvd.nist.gov/vuln/detail/CVE-2026-119117) - Insertion of sensitive information into a log file in Amazon Kinesis Producer Library for Java before 1.0.8, when the library's logger is configured at DEBUG lo...
