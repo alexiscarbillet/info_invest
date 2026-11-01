@@ -243,10 +243,11 @@
       "Monthly Report Generated (May 15, 2026)",
       "Monthly Report Generated (June 01, 2026)",
       "- Pokemon-Report-2026-08-01",
-      "- Pokemon-Report-2026-09-01"
+      "- Pokemon-Report-2026-09-01",
+      "- Pokemon-Report-2026-11-01"
     ],
     "created_at": "2026-07-01T10:06:13.154708",
-    "updated_at": "2026-09-01T13:58:22.919276",
+    "updated_at": "2026-11-01T15:50:13.166750",
     "migrated_from": "pokemon_history.txt",
     "entry_count": 3
   },
