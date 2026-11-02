@@ -1,12 +1,15 @@
-# Daily CVE Alerts - 2026-10-31
+# Daily CVE Alerts - 2026-11-02
 
-Found **1** new CVE(s) across Azure, GCP, and AWS since the previous check.
+Found **5** new CVE(s) across Azure, GCP, and AWS since the previous check.
 
 ## Azure
-No new CVEs detected.
+- [CVE-2026-105769](https://nvd.nist.gov/vuln/detail/CVE-2026-105769) - kaniko before 1.25.20 can send a Microsoft Entra ID (Azure AD) access token for Azure Resource Manager to an attacker-controlled registry host. kaniko uses the ...
 
 ## GCP
 No new CVEs detected.
 
 ## AWS
-- [CVE-2026-119117](https://nvd.nist.gov/vuln/detail/CVE-2026-119117) - Insertion of sensitive information into a log file in Amazon Kinesis Producer Library for Java before 1.0.8, when the library's logger is configured at DEBUG lo...
+- [CVE-2026-119301](https://nvd.nist.gov/vuln/detail/CVE-2026-119301) - Improper neutralization of quoting syntax in SQL identifier construction in the Apache Iceberg write component in AWS SDK for pandas (also published as awswrang...
+- [CVE-2026-119085](https://nvd.nist.gov/vuln/detail/CVE-2026-119085) - Improper neutralization of special elements used in a template engine in the publishing component of Amazon Virtual Engineering Workbench (VEW) could allow a re...
+- [CVE-2026-120497](https://nvd.nist.gov/vuln/detail/CVE-2026-120497) - Stored cross-site scripting (XSS) in the HTML report generator in the aidlc-traceability CLI in AWS AI-DLC Workflows before 2026-07-03 might allow an actor who ...
+- [CVE-2026-116635](https://nvd.nist.gov/vuln/detail/CVE-2026-116635) - Improper limitation of a pathname to a restricted directory in the deployment status component of the AWS Serverless MCP Server (aws-serverless-mcp-server) befo...
