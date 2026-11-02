@@ -1,79 +1,80 @@
-# Canada & Quebec: New Laws, Plainly Explained - September 2026
+# Canada & Quebec: New Laws, Plainly Explained - October 2026
 
 ## The Short Version
-September saw significant activity in trade and public safety. At the federal level, Canada has responded to international trade tensions by introducing new taxes on certain goods from the United States. In Quebec, the government is taking urgent steps to stop the spread of raccoon rabies in specific regions and is expanding a specialized court system designed to handle cases of sexual and domestic violence.
+October 2026 was a busy month for new rules in Canada. At the federal level, the government finalized a major bill regarding fuel costs and recognized the self-government of the Tlegohli Got’ine. New rules were also introduced to handle eligibility errors in the Canadian Dental Care Plan. In Quebec, officials are proposing changes to how psychotherapists from other provinces can get licensed to work here, and employers have new insurance rates for the upcoming year.
+
+---
 
 ## Federal Laws (Canada)
-No new Federal Acts (laws passed by Parliament) received Royal Assent during this reporting period. 
+*These bills have received **Royal Assent**, which is the final step for a proposal (a bill) to become an official law.*
 
-*Legal Term: **Royal Assent** is the final stage of a bill's journey, where it officially becomes law after being signed by the Governor General.*
+**Lowering Fuel Costs: The Canadian Fuel Affordability Act (Bill C-38)**
+This Act became law on October 29, 2026. It is designed to address the cost of fuel across the country. 
+*   **Who is affected:** All Canadian consumers and businesses that purchase fuel.
+*   **What changed:** While the specific pricing mechanisms are detailed in the full text, the law aims to improve affordability.
+*   **Next Step:** Monitor local fuel prices for changes as the specific measures in this Act are rolled out. 
+*   **Source:** [Bill C-38](https://www.parl.ca/legisinfo/en/bill/45-1/c-38)
+
+**Indigenous Self-Government: Tlegohli Got’ine Act (Bill C-27)**
+This Act, which became law on October 8, 2026, confirms a self-government agreement for the Tlegohli Got’ine. 
+*   **What this means:** "Self-government" means the First Nation has the legal authority to make its own decisions regarding its community, land, and resources, rather than being governed solely by federal rules like the *Indian Act*.
+*   **Source:** [Bill C-27](https://www.parl.ca/legisinfo/en/bill/45-1/c-27)
+
+**Ukrainian Heritage Month Act (Bill S-210)**
+As of October 29, 2026, the federal government officially recognizes a specific month to celebrate Ukrainian-Canadian heritage.
+*   **Source:** [Bill S-210](https://www.parl.ca/legisinfo/en/bill/45-1/s-210)
+
+---
 
 ## Federal Regulations
-Regulations are rules created by departments or agencies to carry out the goals of a law. They are published in the *Canada Gazette*.
+*Regulations are specific rules created by departments or agencies to carry out laws passed by Parliament.*
 
-### 1. Trade: New Taxes on U.S. Goods
-The government issued the **United States Surtax Order (2026)**. This is a direct response to trade disputes.
-*   **What changed:** Specific goods coming from the U.S. are now subject to a **surtax** (an extra tax). Many items now face an additional 15% charge based on their value.
-*   **Who is affected:** Businesses that import goods from the U.S. and consumers who may see price increases for those products.
-*   **Next Step:** If you import goods for business, check [Schedule 1, 2, or 3 of the Order](https://gazette.gc.ca/rp-pr/p2/2026/2026-09-23/html/sor-dors186-eng.html) to see if your products are on the list.
+**Canadian Dental Care Plan: Remission Order**
+The government issued a "Remission Order" regarding eligibility for the dental plan. In legal terms, a **remission** means the government is waiving or "forgiving" a debt or a requirement to pay money back.
+*   **The Issue:** Some people were told they were eligible for the Dental Care Plan between May 2024 and June 2026 when they might not have been.
+*   **Your Right:** If the government later determines you received benefits you weren't technically eligible for due to these specific administrative issues, this order allows them to "forgive" those amounts if collecting them would be unreasonable.
+*   **Source:** [SOR/2026-204](https://gazette.gc.ca/rp-pr/p2/2026/2026-10-21/html/sor-dors204-eng.html)
 
-### 2. Environmental Safety: Chemical and Organism Updates
-Several orders were made to update the **Domestic Substances List** under the *Canadian Environmental Protection Act*.
-*   **What changed:** The government added or removed various chemicals, polymers, and living organisms from the list of substances allowed in Canada. 
-*   **Why it matters:** This list is Canada’s way of keeping track of what is safe to use in manufacturing and industry.
-*   **Source:** [SOR/2026-190](https://gazette.gc.ca/rp-pr/p2/2026/2026-09-23/html/sor-dors190-eng.html), [SOR/2026-191](https://gazette.gc.ca/rp-pr/p2/2026/2026-09-23/html/sor-dors191-eng.html), [SOR/2026-192](https://gazette.gc.ca/rp-pr/p2/2026/2026-09-23/html/sor-dors192-eng.html).
+**Safety and Explosives: Protecting "Vulnerable Places"**
+New updates to the Explosives Regulations change the definition of a "vulnerable place" to include more types of infrastructure.
+*   **What changed:** "Vulnerable places" now clearly include energy infrastructure (like pipelines), communication towers, and public pathways.
+*   **Practical Impact:** If you work with explosives or high-power rocket motors, there are stricter limits on how close you can be to these newly defined areas.
+*   **Source:** [SOR/2026-206](https://gazette.gc.ca/rp-pr/p2/2026/2026-10-21/html/sor-dors206-eng.html)
 
-### 3. Food Labeling: Chicken Shipping
-The **Canadian Chicken Licensing Regulations** have been amended.
-*   **What changed:** Shipping boxes for chicken sold under "market development" programs must now clearly display the word **"broiler."**
-*   **Source:** [SOR/2026-184](https://gazette.gc.ca/rp-pr/p2/2026/2026-09-23/html/sor-dors184-eng.html).
-
-### 4. International Sanctions: Russia
-Canada added more individuals to its sanctions list under the **Special Economic Measures (Russia) Regulations**.
-*   **What changed:** Individuals like Denis Sergeyevich Chernobay and Grigory Alexandrovich Gurov have been added to the list.
-*   **What this means:** Canadians are generally prohibited from doing business with or providing financial services to anyone on this list.
-*   **Source:** [SOR/2026-188](https://gazette.gc.ca/rp-pr/p2/2026/2026-09-23/html/sor-dors188-eng.html).
-
-### 5. Fire Prevention Week
-A formal **Proclamation** designated the week of September 23 as **Fire Prevention Week**. The 2026 theme is "Charge Into Fire Safety: Safe Charging is a Superpower," focusing on the risks of lithium-ion batteries.
-*   **Source:** [SI/2026-49](https://gazette.gc.ca/rp-pr/p2/2026/2026-09-23/html/si-tr49-eng.html).
+**Sex Offender Registration Update**
+The government set a start date for new changes to the *Sex Offender Information Registration Act*.
+*   **Timeline:** These specific changes (Section 35) will come into effect 90 days after October 9, 2026 (roughly early January 2027).
+*   **Source:** [SI/2026-58](https://gazette.gc.ca/rp-pr/p2/2026/2026-10-21/html/si-tr58-eng.html)
 
 ---
 
 ## Quebec Laws and Regulations
 
-### 1. Wildlife Health: Rabies Prevention
-The Minister of the Environment issued **Order 2026-1004** to stop the spread of raccoon rabies.
-*   **The Problem:** There has been a "significant increase" in rabies cases in **Centre-du-Québec, Estrie, and Montérégie**. 
-*   **The Rule:** The order prohibits the transportation and possession of certain animals for rehabilitation in these areas. Because rabies is deadly and can spread to humans, the government is limiting how these animals are moved.
-*   **Source:** [M.O. 2026-1004](https://www.publicationsduquebec.gouv.qc.ca/fileadmin/gazette/pdf_encrypte/lois_reglements/2026A/108414.pdf).
+**Draft Rule: Licensing for Psychotherapists**
+The *Office des professions du Québec* has published a **Draft Regulation**. A draft is a proposal—it is not law yet. It is published so the public can comment on it.
+*   **The Goal:** To make it easier for psychotherapists who are already licensed in other Canadian provinces or territories to get a permit to practice in Quebec.
+*   **Your Right to Comment:** You have 45 days from October 28, 2026, to submit written comments on this proposal to the Secretary of the *Office des professions*.
+*   **Source:** [Gazette officielle, 28 Oct 2026](https://www.publicationsduquebec.gouv.qc.ca/fileadmin/gazette/pdf_encrypte/lois_reglements/2026A/108422.pdf)
 
-### 2. Justice: Specialized Courts for Violence
-The Minister of Justice has identified specific judicial districts where a **Specialized Court in Sexual Violence and Domestic Violence** will be established.
-*   **What this means:** These districts will have specialized divisions designed to provide better support and procedures for victims of sexual and domestic abuse.
-*   **Source:** [M.O. 2026-5580](https://www.publicationsduquebec.gouv.qc.ca/fileadmin/gazette/pdf_encrypte/lois_reglements/2026A/108409.pdf).
+**Workplace Insurance: CNESST Rates for 2027**
+The CNESST (the board that handles workplace safety and insurance) has set the assessment percentages for 2027.
+*   **Who is affected:** Employers in Quebec.
+*   **What this means:** This determines how much money employers must pay into the provincial fund to cover the costs of workplace accidents and illnesses.
+*   **Source:** [Gazette officielle, 7 Oct 2026](https://www.publicationsduquebec.gouv.qc.ca/fileadmin/gazette/pdf_encrypte/lois_reglements/2026A/108416.pdf)
 
-### 3. Public Safety: Symbols of Criminal Groups
-The Minister of Domestic Security updated the **List of entities with a criminal purpose**.
-*   **The Rule:** Under Quebec law, it is illegal to "expose to public view" (such as by wearing or displaying) any symbol, insignia, or name associated with groups on this specific list. 
-*   **Source:** [M.O. 2026-0058](https://www.publicationsduquebec.gouv.qc.ca/fileadmin/gazette/pdf_encrypte/lois_reglements/2026A/108418.pdf).
-
-### 4. Road Safety: New Detection Systems
-New mobile photo radar and camera systems (**MESTA Compact Focus Edition**) have been approved for use in monitoring traffic violations.
-*   **Source:** [M.O. 2026-11](https://www.publicationsduquebec.gouv.qc.ca/fileadmin/gazette/pdf_encrypte/lois_reglements/2026A/108408.pdf).
-
-### 5. Proposed Changes: International Adoption
-A **Draft Regulation** was published regarding the adoption of children living outside Quebec.
-*   **The Proposal:** It suggests new procedures for people adopting a child without using a private agency (a "certified body"). It includes new rules for "psychosocial assessments."
-*   **Your Right to Comment:** This is a *draft*, not yet law. The public has **45 days** from September 16, 2026, to submit written comments to the Minister Responsible for Social Services.
-*   **Source:** [Draft Regulation, Gazette No. 37](https://www.publicationsduquebec.gouv.qc.ca/fileadmin/gazette/pdf_encrypte/lois_reglements/2026A/108411.pdf).
+**Voter List Corrections (Groulx and D’Arcy-McGee)**
+The Chief Electoral Officer issued a special decision to fix an error where seven specific voters were accidentally left off the official lists for the October 5, 2026, election. 
+*   **Source:** [Gazette officielle, 21 Oct 2026](https://www.publicationsduquebec.gouv.qc.ca/fileadmin/gazette/pdf_encrypte/lois_reglements/2026A/108421.pdf)
 
 ---
 
 ## What This Means for Your Rights
-*   **In Trade:** If you are a small business owner, the new federal surtaxes on U.S. goods might increase your costs. You have the right to review the specific "tariff items" to see if your inventory is affected.
-*   **In Public Health:** If you live in Southern Quebec, be aware that moving or attempting to "rescue" wildlife like raccoons could now be a violation of emergency health orders.
-*   **In Civic Participation:** The draft regulation on adoption is an opportunity to have your voice heard. You have the right to submit feedback on how the government handles international adoptions before the rules are finalized.
+
+1.  **For Drivers:** The *Canadian Fuel Affordability Act* is now law. If you feel fuel prices are not reflecting federal promises, you can now reference this specific Act when contacting your representative.
+2.  **For Dental Care Recipients:** If you were worried about having to pay back dental benefits because of an eligibility mix-up, the new Remission Order provides a legal path for the government to waive those debts.
+3.  **For Professionals:** If you are a psychotherapist elsewhere in Canada looking to move to Quebec, keep a close eye on the new licensing draft. It may soon be much simpler to transfer your credentials.
+
+---
 
 ## Important Note
-This newsletter provides general legal information and is not legal advice. Laws and regulations are complex and often contain specific exceptions. The official government records linked above are the only controlling texts. If you are facing a legal issue, please consult a qualified legal professional.
+This newsletter provides general information about new laws and regulations. It is **not legal advice**. Laws often have exceptions and complexities that depend on your specific situation. For the final word on how these rules apply to you, please consult a legal professional or read the official texts linked in the sources above.
