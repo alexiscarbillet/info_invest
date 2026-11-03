@@ -1,15 +1,12 @@
-# Daily CVE Alerts - 2026-11-02
+# Daily CVE Alerts - 2026-11-03
 
-Found **5** new CVE(s) across Azure, GCP, and AWS since the previous check.
+Found **1** new CVE(s) across Azure, GCP, and AWS since the previous check.
 
 ## Azure
-- [CVE-2026-105769](https://nvd.nist.gov/vuln/detail/CVE-2026-105769) - kaniko before 1.25.20 can send a Microsoft Entra ID (Azure AD) access token for Azure Resource Manager to an attacker-controlled registry host. kaniko uses the ...
+No new CVEs detected.
 
 ## GCP
 No new CVEs detected.
 
 ## AWS
-- [CVE-2026-119301](https://nvd.nist.gov/vuln/detail/CVE-2026-119301) - Improper neutralization of quoting syntax in SQL identifier construction in the Apache Iceberg write component in AWS SDK for pandas (also published as awswrang...
-- [CVE-2026-119085](https://nvd.nist.gov/vuln/detail/CVE-2026-119085) - Improper neutralization of special elements used in a template engine in the publishing component of Amazon Virtual Engineering Workbench (VEW) could allow a re...
-- [CVE-2026-120497](https://nvd.nist.gov/vuln/detail/CVE-2026-120497) - Stored cross-site scripting (XSS) in the HTML report generator in the aidlc-traceability CLI in AWS AI-DLC Workflows before 2026-07-03 might allow an actor who ...
-- [CVE-2026-116635](https://nvd.nist.gov/vuln/detail/CVE-2026-116635) - Improper limitation of a pathname to a restricted directory in the deployment status component of the AWS Serverless MCP Server (aws-serverless-mcp-server) befo...
+- [CVE-2026-121652](https://nvd.nist.gov/vuln/detail/CVE-2026-121652) - Cross-site scripting (XSS) issue in AWS Amplify maplibre-gl-js-amplify before 4.0.3 might allow remote authenticated users to inject arbitrary web script or HTM...
