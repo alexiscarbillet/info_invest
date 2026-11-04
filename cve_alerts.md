@@ -1,4 +1,4 @@
-# Daily CVE Alerts - 2026-11-03
+# Daily CVE Alerts - 2026-11-04
 
 Found **1** new CVE(s) across Azure, GCP, and AWS since the previous check.
 
@@ -9,4 +9,4 @@ No new CVEs detected.
 No new CVEs detected.
 
 ## AWS
-- [CVE-2026-121652](https://nvd.nist.gov/vuln/detail/CVE-2026-121652) - Cross-site scripting (XSS) issue in AWS Amplify maplibre-gl-js-amplify before 4.0.3 might allow remote authenticated users to inject arbitrary web script or HTM...
+- [CVE-2026-119084](https://nvd.nist.gov/vuln/detail/CVE-2026-119084) - Unsafe reflection in the connection parameter and credentials profile handling of Amazon Redshift JDBC Driver before 2.3.0 might allow an actor who can influenc...
