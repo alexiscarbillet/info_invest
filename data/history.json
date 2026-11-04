@@ -288,10 +288,11 @@
       "- Associative-Array-Maps | Bash Associative Arrays (Key-Value Pairs) (Date: 2026-10-07)",
       "- Find-Xargs-Safety | Safe Batch Processing with `find` and `xargs` (Date: 2026-10-14)",
       "- CLI-Argument-Parsing-Getopts | Professional Command-Line Argument Parsing with `getopts` (Date: 2026-10-21)",
-      "- IO-Redirection-Mastery | Advanced I/O Redirection and File Descriptors (Date: 2026-10-28)"
+      "- IO-Redirection-Mastery | Advanced I/O Redirection and File Descriptors (Date: 2026-10-28)",
+      "- Dry-Run-Safety-Pattern | Implementing Dry-Run Logic for Destructive Operations (Date: 2026-11-04)"
     ],
     "created_at": "2026-08-19T17:16:59.939897",
-    "updated_at": "2026-10-28T21:24:29.625055"
+    "updated_at": "2026-11-04T22:16:43.814972"
   },
   "python": {
     "entries": [
