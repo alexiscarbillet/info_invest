@@ -1,12 +1,15 @@
-# Daily CVE Alerts - 2026-11-04
+# Daily CVE Alerts - 2026-11-05
 
-Found **1** new CVE(s) across Azure, GCP, and AWS since the previous check.
+Found **5** new CVE(s) across Azure, GCP, and AWS since the previous check.
 
 ## Azure
 No new CVEs detected.
 
 ## GCP
-No new CVEs detected.
+- [CVE-2026-54384](https://nvd.nist.gov/vuln/detail/CVE-2026-54384) - VitaFit cloud API before 2026-10-30 contained an authentication bypass vulnerability that allows remote attackers to obtain a full session for a victim's accoun...
+- [CVE-2026-123025](https://nvd.nist.gov/vuln/detail/CVE-2026-123025) - An OS Command Injection vulnerability was discovered in the Google Cloud DNS validation module of the OPNsense os-acme-client plugin through 4.17. The DnsGcloud...
 
 ## AWS
-- [CVE-2026-119084](https://nvd.nist.gov/vuln/detail/CVE-2026-119084) - Unsafe reflection in the connection parameter and credentials profile handling of Amazon Redshift JDBC Driver before 2.3.0 might allow an actor who can influenc...
+- [CVE-2026-122266](https://nvd.nist.gov/vuln/detail/CVE-2026-122266) - Improper isolation of shared resources in aws-network-policy-agent in Amazon EKS Network Policy Agent before 1.3.7 (VPC CNI before 1.22.3) might allow an authen...
+- [CVE-2026-54378](https://nvd.nist.gov/vuln/detail/CVE-2026-54378) - VitaFit cloud API before 2026-10-30 contained a broken access control vulnerability that allows any authenticated user to obtain temporary AWS credentials by ca...
+- [CVE-2026-54382](https://nvd.nist.gov/vuln/detail/CVE-2026-54382) - VitaFit cloud API before 2026-10-30 contained an improper access control vulnerability in its Cognito-issued AWS role that allows authenticated attackers to per...
