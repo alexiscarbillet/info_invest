@@ -60,6 +60,10 @@ class CanadaNewsGenerator(BaseGenerator):
 
     def __init__(self):
         super().__init__(topic="canada_news")
+        # Ensure model initialization uses a valid model (e.g. gemini-2.5-flash or gemini-1.5-flash)
+        if hasattr(self, "model_name") and "gemini-3-flash-preview" in getattr(self, "model_name", ""):
+            self.model_name = "gemini-2.5-flash"
+
         self.report_path = os.path.join(
             os.path.dirname(os.path.dirname(__file__)), "canada_news.md"
         )
@@ -70,13 +74,18 @@ class CanadaNewsGenerator(BaseGenerator):
         cutoff = self.now - dt.timedelta(hours=24)
         stories = []
 
+        # Standard headers to bypass basic anti-bot / 403 blocks
+        headers = {
+            "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/webp,*/*;q=0.8",
+            "Accept-Language": "en-US,en;q=0.5",
+        }
+
         for source, url in self.FEEDS.items():
             try:
                 response = requests.get(
                     url,
-                    headers={
-                        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko)"
-                    },
+                    headers=headers,
                     timeout=15,
                 )
                 response.raise_for_status()
