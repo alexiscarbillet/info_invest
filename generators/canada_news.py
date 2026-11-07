@@ -14,7 +14,6 @@ from .base import BaseGenerator
 class CanadaNewsGenerator(BaseGenerator):
     """Collect the last 24 hours of Canada-focused RSS stories."""
 
-    # Removed "Grenoble (Place Gre'net)" to avoid 403 Forbidden errors
     FEEDS = {
         "Montreal (CBC)": "https://www.cbc.ca/cmlink/rss-canada-montreal",
         "Montreal (Global News)": "https://globalnews.ca/montreal/feed/",
@@ -61,8 +60,8 @@ class CanadaNewsGenerator(BaseGenerator):
     def __init__(self):
         super().__init__(topic="canada_news")
         
-        # Override the model_name to fix the 404 NOT_FOUND error from invalid/deprecated model ID
-        if hasattr(self, "model_name") and "gemini-3-flash-preview" in str(getattr(self, "model_name", "")):
+        # Ensure model identifier points to a valid Gemini endpoint
+        if hasattr(self, "model_name"):
             self.model_name = "gemini-2.5-flash"
 
         self.report_path = os.path.join(
@@ -75,13 +74,15 @@ class CanadaNewsGenerator(BaseGenerator):
         cutoff = self.now - dt.timedelta(hours=24)
         stories = []
 
+        headers = {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+        }
+
         for source, url in self.FEEDS.items():
             try:
                 response = requests.get(
                     url,
-                    headers={
-                        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-                    },
+                    headers=headers,
                     timeout=15,
                 )
                 response.raise_for_status()
