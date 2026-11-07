@@ -81,7 +81,7 @@ class CanadaNewsGenerator(BaseGenerator):
                 )
                 response.raise_for_status()
                 root = ET.fromstring(response.content)
-            except (requests.RequestException, ET.ParseError) as error:
+            except Exception as error:
                 print(f"⚠️  Could not read {source}: {error}")
                 continue
 
@@ -126,10 +126,8 @@ class CanadaNewsGenerator(BaseGenerator):
         self.stories = stories
         topic_blocks = []
         for topic, pattern in self.TOPICS.items():
-            # Match stories by keyword pattern or by designated regional feed origin
             matching_stories = []
             for story in stories:
-                # Direct match from specialized regional feeds or text regex match
                 is_match = False
                 if topic == "Grenoble" and story["source"].startswith("Grenoble"):
                     is_match = True
