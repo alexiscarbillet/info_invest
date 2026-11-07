@@ -23,7 +23,6 @@ class CanadaNewsGenerator(BaseGenerator):
         "Grenoble (Le Dauphiné Libéré)": "https://www.ledauphine.com/isere/rss",
         "Grenoble (France 3 Alpes)": "https://france3-regions.francetvinfo.fr/auvergne-rhone-alpes/isere/grenoble/rss",
         "Grenoble (Actu Grenoble)": "https://actu.fr/grenoble/rss.xml",
-        "Grenoble (Place Gre'net)": "https://www.placegrenet.fr/feed",
         "France (Le Monde)": "https://www.lemonde.fr/rss/une.xml",
         "France (Franceinfo)": "https://www.francetvinfo.fr/titres.rss",
         "Europe (France 24)": "https://www.france24.com/fr/europe/rss",
