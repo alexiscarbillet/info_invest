@@ -268,10 +268,11 @@
       "- OOM-Orchestrator | Out-of-Memory (OOM) Scoring and Process Protection (Date: 2026-10-10)",
       "- Proc-Probe | Navigating the `/proc` Virtual Filesystem (Date: 2026-10-17)",
       "- Permission-Power-Up | Special Permissions (SUID, SGID, and Sticky Bit) (Date: 2026-10-25)",
-      "- Cgroup-Commander | Resource Isolation with Control Groups (cgroups) v2 (Date: 2026-11-01)"
+      "- Cgroup-Commander | Resource Isolation with Control Groups (cgroups) v2 (Date: 2026-11-01)",
+      "- Find-Filesystem-Explorer | Filesystem Search and Manipulation with `find` (Date: 2026-11-08)"
     ],
     "created_at": "2026-08-15T17:25:25.587640",
-    "updated_at": "2026-11-01T20:55:32.505946"
+    "updated_at": "2026-11-08T20:54:18.199944"
   },
   "sql": {
     "entries": [
