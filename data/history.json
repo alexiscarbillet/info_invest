@@ -81,10 +81,11 @@
       "- AWS Amazon S3 (Date: 2026-10-12)",
       "- Azure Azure Private Link (Date: 2026-10-19)",
       "- GCP Cloud Bigtable (Date: 2026-10-26)",
-      "- AWS Amazon Redshift (Date: 2026-11-02)"
+      "- AWS Amazon Redshift (Date: 2026-11-02)",
+      "- Azure Azure Data Factory (Date: 2026-11-09)"
     ],
     "created_at": "2026-07-01T10:06:13.141904",
-    "updated_at": "2026-11-02T16:46:09.746208",
+    "updated_at": "2026-11-09T17:05:31.769438",
     "migrated_from": "history.txt",
     "entry_count": 21
   },
