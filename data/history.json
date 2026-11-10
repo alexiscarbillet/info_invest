@@ -274,10 +274,11 @@
       "- KEYSET_PAGINATION | Optimizing Large-Scale Paging with Keyset Pagination (Date: 2026-10-12)",
       "- UPSERT_PATTERNS | Atomic \"Upserts\" (Insert or Update) with ON CONFLICT and MERGE (Date: 2026-10-19)",
       "- PARTIAL_INDEXES | Filtered Indexes for Performance and Storage Efficiency (Date: 2026-10-26)",
-      "- GAPS_AND_ISLANDS | Identifying Continuous Sequences (Gaps and Islands) (Date: 2026-11-02)"
+      "- GAPS_AND_ISLANDS | Identifying Continuous Sequences (Gaps and Islands) (Date: 2026-11-02)",
+      "- SUBQUERIES_VS_JOINS | Subqueries vs. Joins: Performance, Readability, and Logic (Date: 2026-11-10)"
     ],
     "created_at": "2026-08-17T17:33:43.271415",
-    "updated_at": "2026-11-02T23:50:10.788632"
+    "updated_at": "2026-11-10T00:38:22.127073"
   },
   "bash": {
     "entries": [
