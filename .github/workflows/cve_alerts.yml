@@ -30,6 +30,7 @@ jobs:
           command: python cli.py cve_alerts
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GOOGLE_GENAI_API_VERSION: v1beta
 
       - name: Check if new CVE report was created
         id: check_cve

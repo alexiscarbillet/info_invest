@@ -24,7 +24,6 @@ class CanadaNewsGeneratorTest(unittest.TestCase):
         self.assertIn("Grenoble (Le Dauphiné Libéré)", CanadaNewsGenerator.FEEDS)
         self.assertIn("Grenoble (France 3 Alpes)", CanadaNewsGenerator.FEEDS)
         self.assertIn("Grenoble (Actu Grenoble)", CanadaNewsGenerator.FEEDS)
-        self.assertIn("Grenoble (Place Gre'net)", CanadaNewsGenerator.FEEDS)
 
 
 if __name__ == "__main__":

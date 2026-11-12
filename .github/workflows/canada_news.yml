@@ -30,6 +30,7 @@ jobs:
           command: python cli.py canada_news
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GOOGLE_GENAI_API_VERSION: v1beta
 
       - name: Commit generated briefing
         uses: stefanzweifel/git-auto-commit-action@v5
