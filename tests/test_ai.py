@@ -57,6 +57,25 @@ class AIGeneratorTest(unittest.TestCase):
             self.assertIn("Decision Trees", content)
             self.assertNotIn("AI_TOPIC: Decision Trees", content)
 
+    def test_generate_fallback_on_404_not_found(self):
+        sample_response = MagicMock()
+        sample_response.text = "AI_TOPIC: Test\nONE_LINER: Test\n# Content\n"
+        
+        # Simulate 404 error on first call (gemini-3-flash-preview) and success on second call
+        error_404 = Exception("404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-3-flash-preview is not found for API version v1'}}")
+        self.generator.client.models.generate_content.side_effect = [error_404, sample_response]
+        
+        with patch.object(self.generator, "get_history", return_value=""), \
+             patch.object(self.generator, "process_response"):
+            self.generator.generate(model="gemini-3-flash-preview")
+        
+        # Verify generate_content was called twice: first with preview model, then with fallback
+        self.assertEqual(self.generator.client.models.generate_content.call_count, 2)
+        first_call = self.generator.client.models.generate_content.call_args_list[0]
+        second_call = self.generator.client.models.generate_content.call_args_list[1]
+        self.assertEqual(first_call.kwargs["model"], "gemini-3-flash-preview")
+        self.assertEqual(second_call.kwargs["model"], "gemini-2.5-flash")
+
 
 if __name__ == "__main__":
     unittest.main()

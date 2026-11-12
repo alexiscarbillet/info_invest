@@ -29,6 +29,7 @@ jobs:
           command: python cli.py bash
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GOOGLE_GENAI_API_VERSION: v1beta
 
       - name: Commit History
         uses: stefanzweifel/git-auto-commit-action@v5

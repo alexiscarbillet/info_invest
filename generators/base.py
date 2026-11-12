@@ -61,7 +61,10 @@ class BaseGenerator(ABC):
     def __init__(self, topic: str, model_name: str = "gemini-2.5-flash"):
         self.topic = topic
         self.model_name = os.getenv("GEMINI_MODEL", model_name)
-        self.client = genai.Client(api_key=os.environ["GEMINI_API_KEY"])
+        self.client = genai.Client(
+            api_key=os.environ.get("GEMINI_API_KEY"),
+            http_options={"api_version": "v1beta"}
+        )
         self.data_manager = DataManager()
 
     def get_history(self) -> str:
@@ -94,10 +97,24 @@ class BaseGenerator(ABC):
         prompt = self.create_prompt(history)
 
         print(f"🔄 Generating {self.topic} using {target_model}...")
-        response = self.client.models.generate_content(
-            model=target_model,
-            contents=prompt
-        )
+        try:
+            response = self.client.models.generate_content(
+                model=target_model,
+                contents=prompt
+            )
+        except Exception as e:
+            if "404" in str(e) or "NOT_FOUND" in str(e) or "not found" in str(e).lower():
+                fallback_model = "gemini-2.5-flash"
+                if target_model != fallback_model:
+                    print(f"⚠️ Warning: Model '{target_model}' failed ({e}). Retrying with fallback model '{fallback_model}'...")
+                    response = self.client.models.generate_content(
+                        model=fallback_model,
+                        contents=prompt
+                    )
+                else:
+                    raise
+            else:
+                raise
 
         self.process_response(response.text)
         print(f"✅ {self.topic} generated successfully!")
