@@ -180,10 +180,11 @@
       "- The Schottky Diode \u2013 The High-Speed Efficiency Expert (2026-10-10) (2026-10-10)",
       "- **The Solenoid \u2013 The Muscle of Electronics** (2026-10-17) (2026-10-17)",
       "- The TRIAC \u2013 The Master of the AC Wave (2026-10-24) (2026-10-24)",
-      "- The Multiplexer (MUX) \u2013 The Traffic Controller of Data (2026-10-31)"
+      "- The Multiplexer (MUX) \u2013 The Traffic Controller of Data (2026-10-31)",
+      "- Flip-Flops: The Building Blocks of Digital Memory (2026-11-14)"
     ],
     "created_at": "2026-07-01T10:06:13.149677",
-    "updated_at": "2026-10-31T13:16:55.298427",
+    "updated_at": "2026-11-14T13:56:19.497401",
     "migrated_from": "electricity_history.txt",
     "entry_count": 16
   },
