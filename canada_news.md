@@ -1,66 +1,58 @@
-# Daily News Briefing - 2026-11-14
+# Daily News Briefing - 2026-11-15
 
 ## Montreal
-A new artificial intelligence (AI) app is helping a Montreal woman with amyotrophic lateral sclerosis (ALS) regain her voice, offering a simulated version that has revitalized family conversations. This highlights the positive impact of AI on individuals facing progressive neurological diseases.
-[https://www.cbc.ca/news/canada/montreal/montreal-woman-als-voice-app-ai-9.7422201?cmp=rss](https://www.cbc.ca/news/canada/montreal/montreal-woman-als-voice-app-ai-9.7422201?cmp=rss)
-
-Montreal is planning a significant $35-million makeover for Dieppe Park, including the replacement of its crumbling riverfront retaining wall. However, this vital infrastructure project will not begin until 2029, pending further planning and environmental approvals.
-[https://www.cbc.ca/news/canada/montreal/dieppe-park-montreal-9.7415951?cmp=rss](https://www.cbc.ca/news/canada/montreal/dieppe-park-montreal-9.7415951?cmp=rss)
-
-Thousands of post-secondary students across Quebec, including those in Montreal, held strikes this week to protest "austerity measures and growing precariousness" amidst rising costs of living and a housing crisis. They are calling for a reform of Quebec's student financial aid program.
-[https://www.cbc.ca/news/canada/montreal/quebec-student-financial-aid-reform-9.7421117?cmp=rss](https://www.cbc.ca/news/canada/montreal/quebec-student-financial-aid-reform-9.7421117?cmp=rss)
+Quebec Premier Paul St-Pierre Plamondon met with federal representative Mark Carney in Cambodia, where they discussed U.S. trade and federal support for Quebec's efforts to end homelessness. An economic summit is also planned for Quebec in 2027, with the province ready to vote independently for Francophonie leadership.
+In sports, the Montreal Canadiens suffered a 4-1 home defeat to the Colorado Avalanche. The Montreal Alouettes are preparing for the 113th Grey Cup in Calgary, while the Montreal Roses soccer team lost their championship final 1-0 to AFC Toronto.
+On the innovation front, McGill University's bioengineering lab is researching new applications for bacteria in computing and fungi for snow-clearing maps.
+*   [Canada (Global News)] Carney, Plamondon agree to Quebec summit and tackling homelessness | https://globalnews.ca/news/12151768/carney-plamondon-meeting-francophonie/
+*   [Canada (CBC)] Carney, Quebec premier discuss U.S. trade, homelessness at first meeting in Cambodia | https://www.cbc.ca/news/canada/montreal/paul-st-pierre-plamondon-mark-carney-sommet-de-la-francophonie-9.7422688?cmp=rss
+*   [Montreal (CBC)] Premier says Quebec ready to vote independently from Canada for Francophonie leadership | https://www.cbc.ca/news/canada/montreal/quebec-paul-st-pierre-plamondon-francophonie-vote-9.7422366?cmp=rss
+*   [Montreal (Global News)] Lehkonen, Blackwood lead Avalanche past Canadiens | https://globalnews.ca/news/12151551/lehkonen-blackwood-lead-avalanche-past-canadiens/
+*   [Montreal (CBC)] Football fans of all stripes gather in Calgary ahead of 113th Grey Cup | https://www.cbc.ca/news/canada/calgary/calgary-cfl-grey-cup-montreal-alouettes-edmonton-elks-9.7422400?cmp=rss
+*   [Montreal (CBC)] Montreal Roses come up short in NSL championship final, losing 1-0 to AFC Toronto | https://www.cbc.ca/player/play/9.7422507?cmp=rss
+*   [Montreal (CBC)] Bacteria computer and fungal snow-clearing maps: inside McGill’s bioengineering lab | https://www.cbc.ca/player/play/9.7422283?cmp=rss
 
 ## Grenoble
-The SNCF rail line connecting Grenoble to Gap in France's Isère department, previously under threat of closure due to aging infrastructure, appears to be "saved" by the prospect of the 2030 Olympic Games. Works are now planned to modernize this crucial link between the Northern and Southern Alps.
-[https://www.ledauphine.com/transport/2026/11/14/sncf-la-ligne-grenoble-gap-sauvee-par-les-jo-de-2030](https://www.ledauphine.com/transport/2026/11/14/sncf-la-ligne-grenoble-gap-sauvee-par-les-jo-de-2030)
-
-Local residents in Grenoble and across France mobilized for environmental and social justice protests on November 14. Organizers reported thousands of participants gathering in a festive atmosphere, advocating for climate action and fair policies.
-[https://france3-regions.franceinfo.fr/auvergne-rhone-alpes/isere/grenoble/manifestation-du-14-novembre-a-grenoble-justice-sociale-et-climatique-l-un-ne-va-pas-sans-l-autre-un-cortege-mobilise-pour-l-environnement-3449718.html](https://france3-regions.franceinfo.fr/auvergne-rhone-alpes/isere/grenoble/manifestation-du-14-novembre-a-grenoble-justice-sociale-et-climatique-l-un-ne-va-pas-sans-l-autre-un-cortege-mobilise-pour-l-environnement-3449718.html)
-
-The Laiterie Gilbert, an emblematic cheese shop chain born in Grenoble, France, nearly 80 years ago in 1948, was highlighted for its enduring presence. This story traces the history of a significant local business that originated in the Alpine capital.
-[https://www.ledauphine.com/economie/2026/11/14/la-laiterie-gilbert-une-enseigne-nee-il-y-a-pres-de-80-ans](https://www.ledauphine.com/economie/2026/11/14/la-laiterie-gilbert-une-enseigne-nee-il-y-a-pres-de-80-ans)
+In Grenoble, France, a section of the RN85 highway will be closed nightly from November 16-20 for ongoing works. The city's Yeti’s roller hockey team voiced frustration over playing in a closed Halle Clémenceau due to delayed municipal renovations.
+Local business news includes the successful opening of a new Master Poulet fast-food chain in Grenoble, and the acquisition of water treatment company Inovaya, based in Chasse-sur-Rhône in the Isère department, by the Alsys group.
+The Samu 38 (emergency services for Isère) published positive results in The Lancet Public Health for its "Dispatch" program, which mobilizes citizen-rescuers for cardiac arrest cases since 2018.
+*   [Grenoble (Le Dauphiné Libéré)] Métropole de Grenoble. RN85 : une portion de route fermée la nuit du 16 au 20 novembre | https://www.ledauphine.com/transport/2026/11/15/rn85-une-portion-de-route-fermee-la-nuit-du-16-au-20-novembre
+*   [Grenoble (Le Dauphiné Libéré)] Roller-hockey - Élite. Les Yeti’s de Grenoble en colère face à la situation de la Halle Clémenceau : « C’est intolérable » | https://www.ledauphine.com/sport/2026/11/15/les-yeti-s-en-colere-face-a-la-situation-de-la-halle-clemenceau-c-est-intolerable
+*   [Grenoble (Le Dauphiné Libéré)] Fast food. Le phénomène Master Poulet s’est installé à Grenoble : « Pour 6 €, tu n’as plus faim, c’est une dinguerie » | https://www.ledauphine.com/economie/2026/11/15/le-phenomene-master-poulet-s-est-installe-a-grenoble-pour-6-tu-n-as-plus-faim-c-est-une-dinguerie
+*   [Grenoble (Le Dauphiné Libéré)] Isère. Quand le Samu 38 fait appel aux... citoyens pour sauver des vies : « On convainc davantage de gens de masser » | https://www.ledauphine.com/sante/2026/11/15/quand-le-samu-38-fait-appel-aux-citoyens-pour-sauver-des-vies-on-convainc-davantage-de-gens-de-masser
+*   [Grenoble (Le Dauphiné Libéré)] Chasse-sur-Rhône. Spécialisée dans le traitement de l’eau, l’entreprise Inovaya rachetée par le groupe Alsys | https://www.ledauphine.com/economie/2026/11/15/specialisee-dans-le-traitement-de-l-eau-l-entreprise-inovaya-rachetee-par-le-groupe-alsys
 
 ## France
-Between 106,000 and 200,000 people demonstrated across France on November 14, according to differing estimates from the Interior Ministry and youth inter-union groups. The protests, which included "gilets jaunes" in Paris, occurred largely without incident, focusing on issues of cost of living and education.
-[https://www.lemonde.fr/politique/article/2026/11/14/manifestations-du-14-novembre-106-000-personnes-ont-defile-samedi-dans-toute-la-france-selon-le-ministere-de-l-interieur-contre-la-vie-chere-pour-la-protection-des-enfants-ou-davantage-de-moyens-pour-l-education_6809818_823449.html](https://www.lemonde.fr/politique/article/2026/11/14/manifestations-du-14-novembre-106-000-personnes-ont-defile-sabedi-dans-toute-la-france-selon-le-ministere-de-l-interieur-contre-la-vie-chere-pour-la-protection-des-enfants-ou-davantage-de-moyens-pour-l-education_6809818_823449.html)
-
-Senate President Gérard Larcher aims to gather presidential hopefuls from the right and center for the 2027 elections to establish a "method of selection" for a single candidate. This initiative seeks to unite figures like Bruno Retailleau, David Lisnard, Gabriel Attal, and Edouard Philippe.
-[https://www.franceinfo.fr/elections/presidentielle-2027-raphael-glucksmann-et-teddy-riner-attendus-au-salon-du-made-in-france_8282213.html#xtor=RSS-3-[lestitres](https://www.franceinfo.fr/elections/presidentielle-2027-raphael-glucksmann-et-teddy-riner-attendus-au-salon-du-made-in-france_8282213.html#xtor=RSS-3-[lestitres)]
-
-A new decree in France formalizes rules to regulate aesthetic medical practices, aiming to "strengthen patient safety, guarantee training quality, and preserve medical time dedicated to care." This measure seeks to enhance oversight in the growing field of cosmetic procedures.
-[https://www.franceinfo.fr/sante/un-decret-formalise-de-nouvelles-regles-pour-encadrer-les-pratiques-esthetiques-des-medecins_8282564.html#xtor=RSS-3-[lestitres](https://www.franceinfo.fr/sante/un-decret-formalise-de-nouvelles-regles-pour-encadrer-les-pratiques-esthetiques-des-medecins_8282564.html#xtor=RSS-3-[lestitres)]
+The French Navy intercepted a semi-submersible vessel carrying several tonnes of cocaine in the Atlantic, leading to the apprehension of four suspects. Internationally, President Emmanuel Macron, speaking from Cambodia, urged unity within the Organisation Internationale de la Francophonie amidst tensions between the DRC and Rwanda.
+Domestically, a recent survey suggests a clived French political landscape where the presidential election is no longer widely seen as a solution. Additionally, an incident in Marseille saw far-right activists reportedly attacked in a bar.
+*   [France (Le Monde)] La marine nationale intercepte un semi-submersible chargé de plusieurs tonnes de cocaïne dans l’Atlantique ; quatre suspects interpellés | https://www.lemonde.fr/societe/article/2026/11/15/la-marine-nationale-intercepte-un-semi-submersible-charge-de-plusieurs-tonnes-de-cocaine-dans-l-atlantique-quatre-suspects-interpelles_6811045_3224.html
+*   [France (Franceinfo)] Au Cambodge, Emmanuel Macron appelle à l'"unité" de l'Organisation internationale de la francophonie, secouée par une rivalité entre la RDC et le Rwanda | https://www.franceinfo.fr/culture/patrimoine/francophonie/au-cambodge-emmanuel-macron-appelle-a-l-unite-de-l-organisation-internationale-de-la-francophonie-secouee-par-une-rivalite-entre-la-rdc-et-le-rwanda_8283593.html#xtor=RSS-3-[lestitres]
+*   [France (Le Monde)] « Fractures françaises » : un paysage politique clivé, dans lequel l’élection présidentielle n’est plus vue comme une solution | https://www.lemonde.fr/politique/article/2026/11/15/fractures-françaises-un-paysage-politique-clive-dans-lequel-l-election-presidentielle-n-est-plus-vue-comme-une-solution_6811038_823448.html
+*   [France (Franceinfo)] Des militants d'extrême droite ont été agressés dans un bar à Marseille | https://www.franceinfo.fr/marseille/des-militants-d-extreme-droite-ont-ete-agresses-dans-un-bar-a-marseille_8283776.html#xtor=RSS-3-[lestitres]
+*   [France (Franceinfo)] Pour le président, la position de Marine Le Pen sur l'Ukraine "est antipatriotique et irréaliste", déclare l'entourage d'Emmanuel Macron | https://www.franceinfo.fr/politique/emmanuel-macron/le-president-veut-maintenir-l-ukraine-en-situation-de-donner-des-coups-alors-que-les-americains-s-occupent-de-l-enfoncer-affirme-l-entourage-d-emmanuel-macron_8283194.html#xtor=RSS-3-[lestitres]
 
 ## EU and Europe
-Italy has fined Meta €805 million for allegedly failing to inform around 20 million users about its access to their photos. This substantial fine underscores Europe's commitment to stringent data privacy regulations against major tech companies.
-[https://www.bbc.co.uk/news/articles/cwn83gxemk35o?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cwn83gxemk35o?at_medium=RSS&at_campaign=rss)
-
-Ukrainian President Volodymyr Zelensky stated that the United States has floated the idea of Ukraine ceding the Donbas region in exchange for NATO membership. Zelensky emphasized that this was the first time the question had been raised, reiterating Ukraine's unwillingness to withdraw troops and insisting any peace agreement would require a referendum.
-[https://www.bbc.co.uk/news/articles/cwvg2l312ylqo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cwvg2l312ylqo?at_medium=RSS&at_campaign=rss)
-
-The European Union is urging Israel to permit "immediate" and "unhindered" access for humanitarian aid into Gaza, which has been severely affected by recent torrential rain and floods. The extreme weather has inundated tens of thousands of displaced persons' tents, causing at least five deaths according to Palestinian relief services.
-[https://www.franceinfo.fr/monde/proche-orient/israel-palestine/l-union-europeenne-exhorte-israel-a-permettre-l-acces-immediat-et-sans-entrave-de-l-aide-humanitaire-a-gaza_8282525.html#xtor=RSS-3-[lestitres](https://www.franceinfo.fr/monde/proche-orient/israel-palestine/l-union-europeenne-exhorte-israel-a-permettre-l-acces-immediat-et-sans-entrave-de-l-aide-humanitaire-a-gaza_8282525.html#xtor=RSS-3-[lestitres)]
+Estonia announced it would close its border with Russia starting December 1st, following a foiled sabotage attempt of a defense company attributed to Russian military intelligence. Meanwhile, Ukrainian drones struck a petrochemical plant in central Russia, causing an explosion and injuries.
+Ukrainian President Volodymyr Zelensky appealed to the US and Elon Musk to lift Starlink restrictions, arguing they hinder Ukraine's ability to counter Russian missile attacks. In the Czech Republic, mass protests took place against proposed reforms to public media funding, which critics fear could undermine media independence.
+*   [Europe (France 24)] L'Estonie accuse Moscou de tentative de sabotage et décide de fermer sa frontière | https://www.france24.com/fr/europe/20261115-estonie-accuse-russie-tentative-sabotage-et-d%C3%A9cide-de-fermer-fronti%C3%A8re
+*   [France (Le Monde)] EN DIRECT, guerre en Ukraine : l’Estonie va fermer sa frontière avec la Russie après une nouvelle tentative de sabotage | https://www.lemonde.fr/international/live/2026/11/15/en-direct-guerre-en-ukraine-les-restrictions-d-acces-a-starshield-persistent-et-empechent-kiev-de-se-proteger-des-attaques-russes-dit-volodymyr-zelensky_6810982_3210.html
+*   [Europe (France 24)] Une usine pétrochimique frappée par des drones ukrainiens dans le centre de la Russie | https://www.france24.com/fr/europe/20261115-usine-p%C3%A9trochimique-frapp%C3%A9e-par-drones-ukrainiens-dans-centre-russie
+*   [Europe (BBC)] Zelensky urges US and Musk to lift Starlink restrictions and be on 'right side of history' | https://www.bbc.co.uk/news/articles/c6m25zg88k45o?at_medium=RSS&at_campaign=rss
+*   [Europe (BBC)] Czechs rally against plan to switch funding of public media | https://www.bbc.co.uk/news/articles/cm8e0knr7604o?at_medium=RSS&at_campaign=rss
 
 ## Canada-US Relations
-Air travel operations in Canada and the U.S. are expected to largely recover by Sunday following a U.S. ground stop order on Friday due to an air traffic control communications failure. Montreal's Trudeau airport reported a gradual return to normal after thousands of flights were delayed or cancelled.
-[https://globalnews.ca/news/12151096/flights-resume-delays-cancellations-continue/](https://globalnews.ca/news/12151096/flights-resume-delays-cancellations-continue/)
-[https://www.cbc.ca/news/canada/montreal/montreal-airport-flight-delays-9.7421497?cmp=rss](https://www.cbc.ca/news/canada/montreal/montreal-airport-flight-delays-9.7421497?cmp=rss)
-
-Prime Minister Mark Carney affirmed that Canada-U.S. trade talks are progressing, but Ottawa will not accept a deal that does not ensure a viable auto sector. This signals a firm stance from Canada on key economic conditions during ongoing bilateral negotiations.
-[https://globalnews.ca/news/12151109/canada-us-trade-deal-conditions/](https://globalnews.ca/news/12151109/canada-us-trade-deal-conditions/)
+Quebec Premier Paul St-Pierre Plamondon and federal representative Mark Carney discussed U.S. trade as part of their recent meeting in Cambodia. This signals ongoing engagement on economic ties between Canada and the United States.
+Separately, a promising NCAA football prospect from Nova Scotia, Marcellus Young, who was set to play at an American college, has tragically passed away.
+*   [Canada (CBC)] Carney, Quebec premier discuss U.S. trade, homelessness at first meeting in Cambodia | https://www.cbc.ca/news/canada/montreal/paul-st-pierre-plamondon-mark-carney-sommet-de-la-francophonie-9.7422688?cmp=rss
+*   [Canada (CBC)] 'He lived and breathed it': NCAA football prospect from N.S. has died | https://www.cbc.ca/news/canada/nova-scotia/marcellus-young-casario-rabun-gap-halifax-nova-scotia-university-of-georgia-9.7422636?cmp=rss
 
 ## Technology and Innovation
-Microsoft announced the full restoration of its services after a global outage on Thursday, which paralyzed online communications for numerous businesses, administrations, and individuals worldwide for over 24 hours. The incident was attributed to an issue with the tech giant's software.
-[https://www.franceinfo.fr/internet/panne-informatique-mondiale/microsoft-annonce-le-retablissement-total-de-ses-services-apres-la-panne-mondiale-survenue-jeudi_8282405.html#xtor=RSS-3-[lestitres](https://www.franceinfo.fr/internet/panne-informatique-mondiale/microsoft-annonce-le-retablissement-total-de-ses-services-apres-la-panne-mondiale-survenue-jeudi_8282405.html#xtor=RSS-3-[lestitres)]
-
-An Elora, Ontario, appliance manufacturer, Stirling Marathon, became the victim of an AI-generated YouTube scam that falsely claimed they sold a "revolutionary" washing machine. The company received hundreds of inquiries for a product they do not make, highlighting the potential for AI misuse in consumer fraud.
-[https://www.cbc.ca/news/canada/kitchener-waterloo/stirling-marathon-9.7421011?cmp=rss](https://www.cbc.ca/news/canada/kitchener-waterloo/stirling-marathon-9.7421011?cmp=rss)
+Maileva, a subsidiary of France's La Poste group, announced a significant cyberattack resulting in the theft of data impacting 22 million individuals, with concerns that personal correspondence may have been accessed. Law enforcement is currently investigating the incident.
+In Montreal, McGill University’s bioengineering lab is pushing technological boundaries by researching bacteria for computing applications and fungi for developing advanced snow-clearing maps. Meanwhile, Ukrainian President Zelensky has appealed to the US and Elon Musk to remove Starlink restrictions, highlighting the technology's critical role and current limitations in defense against Russian attacks.
+*   [France (Franceinfo)] Victime d'une cyberattaque, Maileva, une filiale du groupe La Poste, annonce un vol de données touchant 22 millions de personnes | https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/victime-d-une-cyberattaque-maileva-une-filiale-du-groupe-la-poste-annonce-un-vol-de-donnees-touchant-22-millions-de-personnes_8282825.html#xtor=RSS-3-[lestitres]
+*   [France (Franceinfo)] "Des courriers ont pu être lus" : ce que l'on sait de la cyberattaque contre Maileva, filiale de La Poste, qui a conduit au vol de données de 22 millions de personnes | https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/des-courriers-ont-pu-etre-lus-ce-que-l-on-sait-de-la-cyberattaque-contre-maileva-filiale-de-la-poste-qui-a-conduit-au-vol-de-donnees-de-22-millions-de-personnes_8283266.html#xtor=RSS-3-[lestitres]
+*   [Montreal (CBC)] Bacteria computer and fungal snow-clearing maps: inside McGill’s bioengineering lab | https://www.cbc.ca/player/play/9.7422283?cmp=rss
+*   [Europe (BBC)] Zelensky urges US and Musk to lift Starlink restrictions and be on 'right side of history' | https://www.bbc.co.uk/news/articles/c6m25zg88k45o?at_medium=RSS&at_campaign=rss
 
 ## What to Watch
-The White House announced that leaders Trump, Putin, and Xi are planning an historic joint meeting in China next week, where discussions will include the "reduction of nuclear weapons." This unprecedented summit could have significant global geopolitical implications.
-[https://www.bbc.co.uk/news/articles/ckz74jzpy18do?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/ckz74jzpy18do?at_medium=RSS&at_campaign=rss)
-
-The Montreal Canadiens are set to host the Colorado Avalanche on Saturday night, with forward Chris Kreider expected to miss up to eight weeks due to a lower-body injury. Florian Xhekaj is anticipated to replace Kreider in the lineup.
-[https://www.cbc.ca/news/canada/montreal/chris-kreider-injury-montreal-canadiens-9.7422247?cmp=rss](https://www.cbc.ca/news/canada/montreal/chris-kreider-injury-montreal-canadiens-9.7422247?cmp=rss)
-
-Montreal's Dieppe Park is slated for a $35-million makeover to replace its deteriorating riverfront retaining wall. However, construction is not expected to commence until 2029, dependent on ongoing planning and environmental approvals.
-[https://www.cbc.ca/news/canada/montreal/dieppe-park-montreal-9.7415951?cmp=rss](https://www.cbc.ca/news/canada/montreal/dieppe-park-montreal-9.7415951?cmp=rss)
+The election for a new secretary-general of the Organisation Internationale de la Francophonie will take place on Monday, with Quebec intending to vote independently. The ongoing investigation into the Maileva cyberattack and its implications for data privacy in France will continue to unfold. Additionally, Estonia's decision to close its border with Russia on December 1st marks a significant development in European security.
