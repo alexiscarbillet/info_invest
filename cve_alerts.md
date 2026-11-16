@@ -1,13 +1,13 @@
-# Daily CVE Alerts - 2026-11-14
+# Daily CVE Alerts - 2026-11-16
 
-Found **2** new CVE(s) across Azure, GCP, and AWS since the previous check.
+Found **3** new CVE(s) across Azure, GCP, and AWS since the previous check.
 
 ## Azure
-No new CVEs detected.
+- [CVE-2026-129851](https://nvd.nist.gov/vuln/detail/CVE-2026-129851) - SeaweedFS before 4.42 contains a server-side request forgery vulnerability in the VolumeServer.FetchAndWriteNeedle gRPC method that allows unauthenticated attac...
 
 ## GCP
-- [CVE-2026-127217](https://nvd.nist.gov/vuln/detail/CVE-2026-127217) - Post to Google My Business plugin for WordPress before 3.5.7 contains a blind server-side request forgery vulnerability that allows authenticated users with Con...
-- [CVE-2026-120522](https://nvd.nist.gov/vuln/detail/CVE-2026-120522) - The Cloud Storage Manager for Fluent Forms – Google Drive, Dropbox, OneDrive, S3 Uploads plugin for WordPress is vulnerable to Arbitrary File Write in all versi...
+No new CVEs detected.
 
 ## AWS
-No new CVEs detected.
+- [CVE-2026-126816](https://nvd.nist.gov/vuln/detail/CVE-2026-126816) - Improper limitation of a pathname to a restricted directory in the cost report generation tool in AWS Pricing MCP Server (aws-pricing-mcp-server) before 1.0.31 ...
+- [CVE-2026-126681](https://nvd.nist.gov/vuln/detail/CVE-2026-126681) - Improper restriction of intended endpoints in the connection configuration handling of the AWS Labs Timestream for InfluxDB MCP Server (awslabs.timestream-for-i...
