@@ -1,14 +1,12 @@
-# Daily CVE Alerts - 2026-11-17
+# Daily CVE Alerts - 2026-11-18
 
-Found **3** new CVE(s) across Azure, GCP, and AWS since the previous check.
+Found **2** new CVE(s) across Azure, GCP, and AWS since the previous check.
 
 ## Azure
-No new CVEs detected.
+- [CVE-2026-129509](https://nvd.nist.gov/vuln/detail/CVE-2026-129509) - In the Apache Airflow Microsoft Azure provider 10.2.0 through 15.3.0, `S3ToAzureBlobStorageOperator` turned off TLS certificate verification for its connection ...
 
 ## GCP
 No new CVEs detected.
 
 ## AWS
-- [CVE-2026-130621](https://nvd.nist.gov/vuln/detail/CVE-2026-130621) - A time-of-check time-of-use (TOCTOU) race condition in the local port selection in AWS efs-utils (amazon-efs-utils) before 3.3.5 might allow a user that can sta...
-- [CVE-2026-130622](https://nvd.nist.gov/vuln/detail/CVE-2026-130622) - Incorrect authorization in the credential loading logic in AWS Private CA Connector for Kubernetes (aws-privateca-issuer) before 1.12.0 might allow an authentic...
-- [CVE-2026-130623](https://nvd.nist.gov/vuln/detail/CVE-2026-130623) - Incorrect authorization in the credential handling for namespace-scoped issuers in AWS Private CA Connector for Kubernetes (aws-privateca-issuer) before 1.12.0 ...
+- [CVE-2026-71861](https://nvd.nist.gov/vuln/detail/CVE-2026-71861) - The Chainguard SDK is a public Go SDK for integrating with the Chainguard platform. Prior to 0.1.107, auth/aws.VerifyToken trusts the Chainguard-Audience and Ch...
