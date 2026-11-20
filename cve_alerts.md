@@ -1,14 +1,13 @@
-# Daily CVE Alerts - 2026-11-19
+# Daily CVE Alerts - 2026-11-20
 
-Found **3** new CVE(s) across Azure, GCP, and AWS since the previous check.
+Found **4** new CVE(s) across Azure, GCP, and AWS since the previous check.
 
 ## Azure
-No new CVEs detected.
+- [CVE-2026-55216](https://nvd.nist.gov/vuln/detail/CVE-2026-55216) - Logto is the modern, open-source auth infrastructure for SaaS and AI apps. Prior to 1.46.0, social account linking can use an unverified email returned by the s...
 
 ## GCP
-No new CVEs detected.
+- [CVE-2026-126054](https://nvd.nist.gov/vuln/detail/CVE-2026-126054) - A Path Traversal vulnerability in workspace directory handling and Git integration in Google Cloud Dataform, BigQuery Studio and Colab Enterprise on Google Clou...
 
 ## AWS
-- [CVE-2026-133048](https://nvd.nist.gov/vuln/detail/CVE-2026-133048) - In JetBrains TeamCity before 2026.2.1 improper authorization allowed using AWS connections of other projects in cloud profiles
-- [CVE-2026-133173](https://nvd.nist.gov/vuln/detail/CVE-2026-133173) - WatchAlert 2.0.0 through 3.9.20 contains an insecure direct object reference vulnerability in the /api/w8t/datasource/dataSourceGet endpoint that lets authentic...
-- [CVE-2026-132607](https://nvd.nist.gov/vuln/detail/CVE-2026-132607) - Insufficient verification of data authenticity in the decryption component of Amazon S3 Encryption Client for PHP in AWS SDK for PHP before 3.383.1 might allow ...
+- [CVE-2026-133199](https://nvd.nist.gov/vuln/detail/CVE-2026-133199) - Incorrect privilege assignment in the user and group reconciliation logic in AWS ssosync before 2.9.5 might allow an authenticated remote user who is assigned a...
+- [CVE-2026-130901](https://nvd.nist.gov/vuln/detail/CVE-2026-130901) - Improper limitation of a pathname to a restricted directory in the file access checks in Amazon awslabs.document-loader-mcp-server 1.0.10 through 1.0.20 might a...
