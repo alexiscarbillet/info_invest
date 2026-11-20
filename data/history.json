@@ -218,10 +218,11 @@
       "- **** DirectStorage 3.0 \"GPU-Native\" SSDs (2026 Edition) (2026-10-16)",
       "- Modular I/O Motherboards (The \"Lego\" Rear-IO Revolution) (2026-10-23)",
       "- ** Integrated HBM4 \"Mega-Cache\" CPUs (2026 Edition)** (2026-10-30)",
-      "- Universal Chiplet Interconnect Express (UCIe) 2.0/3.0 (2026 Edition) (2026-11-13)"
+      "- Universal Chiplet Interconnect Express (UCIe) 2.0/3.0 (2026 Edition) (2026-11-13)",
+      "- Hardware Component 2026-11-20 (2026-11-20)"
     ],
     "created_at": "2026-07-01T10:06:13.151752",
-    "updated_at": "2026-11-13T15:05:28.288049",
+    "updated_at": "2026-11-20T15:54:37.136851",
     "migrated_from": "hardware_history.txt",
     "entry_count": 13
   },
