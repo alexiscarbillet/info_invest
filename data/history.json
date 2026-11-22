@@ -282,10 +282,11 @@
       "- Permission-Power-Up | Special Permissions (SUID, SGID, and Sticky Bit) (Date: 2026-10-25)",
       "- Cgroup-Commander | Resource Isolation with Control Groups (cgroups) v2 (Date: 2026-11-01)",
       "- Find-Filesystem-Explorer | Filesystem Search and Manipulation with `find` (Date: 2026-11-08)",
-      "- Disk-Space-Strategist | Mastering Disk Usage with `df`, `du`, and `ncdu` (Date: 2026-11-15)"
+      "- Disk-Space-Strategist | Mastering Disk Usage with `df`, `du`, and `ncdu` (Date: 2026-11-15)",
+      "- Package-Power-Up | Package Management with `apt` and `dnf` (Date: 2026-11-22)"
     ],
     "created_at": "2026-08-15T17:25:25.587640",
-    "updated_at": "2026-11-15T21:25:20.137359"
+    "updated_at": "2026-11-22T22:14:57.903593"
   },
   "sql": {
     "entries": [
