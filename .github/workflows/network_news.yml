@@ -11,10 +11,10 @@ jobs:
       contents: write
     steps:
       - name: Checkout Repo
-        uses: actions/checkout@v4
+        uses: actions/checkout@v4.4.0
 
       - name: Set up Python
-        uses: actions/setup-python@v4
+        uses: actions/setup-python@v4.9.1
         with:
           python-version: '3.11'
 
@@ -22,7 +22,7 @@ jobs:
         run: pip install google-genai requests
 
       - name: Generate Network Report
-        uses: nick-fields/retry@v3
+        uses: nick-fields/retry@v3.0.2
         with:
           timeout_minutes: 5
           max_attempts: 3
@@ -32,13 +32,13 @@ jobs:
           GOOGLE_GENAI_API_VERSION: v1beta
 
       - name: Commit History
-        uses: stefanzweifel/git-auto-commit-action@v5
+        uses: stefanzweifel/git-auto-commit-action@v5.2.0
         with:
           commit_message: "Update History"
           file_pattern: 'data/history.json'
 
       - name: Send Email
-        uses: dawidd6/action-send-mail@v3
+        uses: dawidd6/action-send-mail@v3.11.0
         with:
           server_address: smtp.gmail.com
           server_port: 465
