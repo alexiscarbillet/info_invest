@@ -12,10 +12,10 @@ jobs:
       contents: write
     steps:
       - name: Checkout Repo
-        uses: actions/checkout@v4
+        uses: actions/checkout@v4.4.0
 
       - name: Set up Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v5.6.0
         with:
           python-version: '3.11'
 
@@ -23,7 +23,7 @@ jobs:
         run: pip install google-genai requests
 
       - name: Check for new CVEs
-        uses: nick-fields/retry@v3
+        uses: nick-fields/retry@v3.0.2
         with:
           timeout_minutes: 5
           max_attempts: 3
@@ -43,14 +43,14 @@ jobs:
 
       - name: Commit tracked CVE history
         if: steps.check_cve.outputs.has_cves == 'true'
-        uses: stefanzweifel/git-auto-commit-action@v5
+        uses: stefanzweifel/git-auto-commit-action@v5.2.0
         with:
           commit_message: "Update tracked CVE alerts and history"
           file_pattern: 'cve_alerts.md data/history.json'
 
       - name: Send CVE alert email
         if: steps.check_cve.outputs.has_cves == 'true'
-        uses: dawidd6/action-send-mail@v3
+        uses: dawidd6/action-send-mail@v3.11.0
         with:
           server_address: smtp.gmail.com
           server_port: 465
