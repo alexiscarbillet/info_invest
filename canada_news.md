@@ -1,71 +1,59 @@
-# Daily News Briefing - 2026-11-22
+# Daily News Briefing - 2026-11-24
 
 ## Montreal
-Post-secondary students in Montreal, Canada, are considering an indefinite strike to protest a perceived lack of funding for higher education and the affordability crisis. A vote on the matter was held on Saturday by students gathered in the city.
-[https://www.cbc.ca/news/canada/montreal/quebec-students-consider-strike-affordability-crisis-9.7431808?cmp=rss](https://www.cbc.ca/news/canada/montreal/quebec-students-consider-strike-affordability-crisis-9.7431808?cmp=rss)
+Montreal Mayor Soraya Martinez Ferrada announced a 10% tax hike for 2027 to tackle a significant infrastructure maintenance backlog, a move exceeding previous pledges to limit increases to inflation. This represents a substantial financial decision for the city and its residents.
+[https://globalnews.ca/news/12164300/montreal-budget-2027-tax-increase/](https://globalnews.ca/news/12164300/montreal-budget-2027-tax-increase/)
 
-The iconic Canadian board game Trivial Pursuit, celebrating its 45th anniversary, was inspired by a rainy afternoon in Montreal, Canada. Co-creator John Haney shares this personal account in his new book, detailing the creation of the game that has sold over 100 million copies worldwide.
-[https://www.cbc.ca/radio/sunday/how-a-rainy-afternoon-in-montreal-inspired-an-iconic-canadian-board-game-9.7425059?cmp=rss](https://www.cbc.ca/radio/sunday/how-a-rainy-afternoon-in-montreal-inspired-an-iconic-canadian-board-game-9.7425059?cmp=rss)
+Quebec opposition leaders are urging Premier Paul St-Pierre Plamondon not to delay the opening of the parliamentary session over the oath to the King. This highlights an ongoing political contention in the province regarding constitutional protocol.
+[https://globalnews.ca/news/12164381/quebec-king-oath/](https://globalnews.ca/news/12164381/quebec-king-oath/)
 
-Montreal's "Tupperware queen," Maria Meriano, leads one of the world's top-selling Tupperware teams and is the subject of a new CBC Gem docuseries. The series explores her empire and the community she has built, even as the container company faces possible bankruptcy.
-[https://www.cbc.ca/player/play/9.7430484?cmp=rss](https://www.cbc.ca/player/play/9.7430484?cmp=rss)
+Montreal is actively bidding to host the NATO Defence, Security and Resilience Bank, leveraging its strengths in aerospace and artificial intelligence. If successful, this initiative could bring up to 700 employees and significant economic activity to the city within a decade.
+[https://globalnews.ca/news/12163120/montreal-defence-security-and-resilience-bank-bid/](https://globalnews.ca/news/12163120/montreal-defence-security-and-resilience-bank-bid/)
 
-The Montreal Canadiens faced a setback at home, losing to the Philadelphia Flyers after a recent victory over the Stanley Cup champions. This loss continues the team's struggles on home ice.
-[https://globalnews.ca/news/12161198/call-of-the-wilde-philadelphia-flyers-upset-the-montreal-canadiens-as-the-home-woes-continue/](https://globalnews.ca/news/12161198/call-of-the-wilde-philadelphia-flyers-upset-the-montreal-canadiens-as-the-home-woes-continue/)
+Transport Minister Steven MacKinnon is defending new land seizure powers proposed for a high-speed rail project linking Toronto and Quebec City. The proposal signals potential controversy over property rights in major infrastructure developments.
+[https://globalnews.ca/news/12164356/transport-minister-defends-new-land-seizure-powers-proposed-for-high-speed-rail/](https://globalnews.ca/news/12164356/transport-minister-defends-new-land-seizure-powers-proposed-for-high-speed-rail/)
 
 ## Grenoble
-Four individuals, including three adults and one child, were hospitalized in Grenoble, France, due to carbon monoxide poisoning in their apartment. Emergency services, including firefighters and Samu, responded to the incident on Sunday evening.
-[https://www.ledauphine.com/faits-divers-justice/2026/11/22/trois-adultes-et-un-enfant-victimes-d-une-intoxication-au-monoxyde-de-carbone](https://www.ledauphine.com/faits-divers-justice/2026/11/22/trois-adultes-et-un-enfant-victimes-d-une-intoxication-au-monoxyde-de-carbone)
+In Grenoble, France, the significant presence of CRS and mobile gendarmes conducting searches and pat-downs at Vaucanson high school is dividing opinion among students. This reflects ongoing security concerns and debates over police intervention in educational settings in the Isère department.
+[https://www.ledauphine.com/social/2026/11/24/isere-grenoble-fouilles-et-palpations-devant-le-lycee-vaucanson-la-presence-massive-des-forces-de-l-ordre-divise](https://www.ledauphine.com/social/2026/11/24/isere-grenoble-fouilles-et-palpations-devant-le-lycee-vaucanson-la-presence-massive-des-forces-de-l-ordre-divise)
 
-The Grenoble "Brûleurs de Loups" hockey team achieved a decisive victory over Cergy in Ligue Magnus, with Sacha Treille scoring a hat-trick. This dominant performance highlights the team's strength in the league.
-[https://www.ledauphine.com/sport/2026/11/22/grenoble-pulverise-cergy-grace-a-un-triple-de-sacha-treille-les-resultats-de-dimanche](https://www.ledauphine.com/sport/2026/11/22/grenoble-pulverise-cergy-grace-a-un-triple-de-sacha-treille-les-resultats-de-dimanche)
+The association Attac Isère is challenging the tax practices of STMicroelectronics, claiming a €150 million annual public finance shortfall due to the company paying a majority of its taxes in Switzerland. The Franco-Italian electronics manufacturer refutes these allegations, stirring an economic debate in the region.
+[https://www.ledauphine.com/economie/2026/11/24/isere-crolles-les-pratiques-fiscales-de-stmicroelectronics-ciblees-par-attac](https://www.ledauphine.com/economie/2026/11/24/isere-crolles-les-pratiques-fiscales-de-stmicroelectronics-ciblees-par-attac)
 
-A group of young people in Isère, France, required rescue after attempting to climb the Croix de Chamrousse in the Belledonne massif despite severe weather warnings. The incident underscores the dangers of disregarding adverse mountain conditions.
-[https://www.ledauphine.com/faits-divers-justice/2026/11/22/ils-s-engagent-dans-l-ascension-de-la-croix-de-chamrousse-malgre-le-mauvais-temps-et-sollicitent-les-secours](https://www.ledauphine.com/faits-divers-justice/2026/11/22/ils-s-engagent-dans-l-ascension-de-la-croix-de-chamrousse-malgre-le-mauvais-temps-et-sollicitent-les-secours)
+Philippe Dulbecco, rector of the academy of Grenoble, confirmed that there are no longer any blockades related to the student movement in the region. While difficulties have lessened, caution remains regarding the broader mobilization.
+[https://www.ledauphine.com/education/2026/11/24/education-crise-lyceenne-il-n-y-a-plus-aucun-blocage-dans-l-academie](https://www.ledauphine.com/education/2026/11/24/education-crise-lyceenne-il-n-y-a-plus-aucun-blocage-dans-l-academi)
 
 ## France
-The COP31 climate summit in Antalya, Turkey, concluded without a final agreement, as countries remained deeply divided on the issue of fossil fuels. The European Union, whose position was represented by Ireland, notably rejected signing a text that did not explicitly mention fossil fuel reduction.
-[https://www.franceinfo.fr/environnement/crise-climatique/cop-climat/direct-l-union-europeenne-s-oppose-a-l-adoption-de-la-declaration-finale-de-la-cop31-apres-pres-de-deux-jours-de-prolongations_8294819.html#xtor=RSS-3-[lestitres]](https://www.franceinfo.fr/environnement/crise-climatique/cop-climat/direct-l-union-europeenne-s-oppose-a-l-adoption-de-la-declaration-finale-de-la-cop31-apres-pres-de-deux-jours-de-prolongations_8294819.html#xtor=RSS-3-[lestitres])
+Chinese automaker BYD announced its intention to establish a presence in France, with plans to acquire a factory in Hambach, Moselle. This strategic move aims to enable the production of its vehicles in Europe, bypassing customs duties.
+[https://www.lemonde.fr/economie/article/2026/11/24/le-constructeur-automobile-chinois-byd-va-s-implanter-en-france_6814850_3234.html](https://www.lemonde.fr/economie/article/2026/11/24/le-constructeur-automobile-chinois-byd-va-s-implanter-en-france_6814850_3234.html)
 
-The idea of implementing a "golden rule" for public deficit limits within the French Constitution has garnered support from figures like Marine Le Pen and Thierry Breton. However, this proposal faces criticism from economist Gabriel Zucman, highlighting an ongoing debate over fiscal policy ahead of the presidential election.
-[https://www.lemonde.fr/politique/article/2026/11/22/l-idee-d-une-regle-d-or-budgetaire-dans-la-constitution-soutenue-par-marine-le-pen-et-thierry-breton-critiquee-par-gabriel-zucman_6814238_823448.html](https://www.lemonde.fr/politique/article/2026/11/22/l-idee-d-une-regle-d-or-budgetaire-dans-la-constitution-soutenue-par-marine-le-pen-et-thierry-breton-critiquee-par-gabriel-zucman_6814238_823448.html)
+The French National Assembly adopted a housing bill with support from the Rassemblement national party. Housing Minister Vincent Jeanbrun expects a controversial RN amendment, which aims to end the ban on renting energy-inefficient properties, to be removed during a joint committee in December.
+[https://www.lemonde.fr/societe/article/2026/11/24/l-assemblee-nationale-adopte-le-projet-de-loi-sur-le-logement-avec-les-voix-du-rassemblement-national_6814849_3224.html](https://www.lemonde.fr/societe/article/2026/11/24/l-assemblee-nationale-adopte-le-projet-de-loi-sur-le-logement-avec-les-voix-du-rassemblement-national_6814849_3224.html)
 
-French tennis duo Albano Olivetti and Théo Arribagé achieved a surprising victory at the Turin Masters, winning a doubles title in their debut participation. Their "éclair" ascent marks them as "masters" of the ATP Finals after less than a year as a team.
-[https://www.franceinfo.fr/sports/tennis/masters/les-surprenants-francais-albano-olivetti-et-theo-arribage-s-offrent-un-premier-sacre-au-masters-de-turin-des-leur-premiere-participation_8294963.html#xtor=RSS-3-[lestitres]](https://www.franceinfo.fr/sports/tennis/masters/les-surprenants-francais-albano-olivetti-et-theo-arribage-s-offrent-un-premier-sacre-au-masters-de-turin-des-leur-premiere-participation_8294963.html#xtor=RSS-3-[lestitres])
-
-Météo-France has issued an orange alert for violent winds in Corsica, expected to reach up to 170 km/h in the Cap-Corse peninsula starting Monday. Additionally, the Ain and Jura departments are bracing for heavy rains and potential flood risks over the weekend.
-[https://www.lemonde.fr/climat/article/2026/11/22/la-corse-placee-en-vigilance-orange-pour-des-vents-violents-a-partir-de-lundi-l-ain-et-le-jura-touches-par-de-fortes-pluies-et-face-a-des-risques-d-inondations_6814193_1652613.html](https://www.lemonde.fr/climat/article/2026/11/22/la-corse-placee-en-vigilance-orange-pour-des-vents-violents-a-partir-de-lundi-l-ain-et-le-jura-touches-par-de-fortes-pluies-et-face-a-des-risques-d-inondations_6814193_1652613.html)
+An investigation has been opened in Paris for attempted murder after an adolescent suffered a lung injury from a projectile during a demonstration on October 17. Authorities are conducting extensive investigations to identify the perpetrator.
+[https://www.franceinfo.fr/societe/mobilisation-du-17-octobre/une-enquete-ouverte-pour-tentative-de-meurtre-sur-un-adolescent-a-paris-lors-de-la-manifestation-du-17-octobre_8298381.html#xtor=RSS-3-[lestitres]](https://www.franceinfo.fr/societe/mobilisation-du-17-octobre/une-enquete-ouverte-pour-tentative-de-meurtre-sur-un-adolescent-a-paris-lors-de-la-manifestation-du-17-octobre_8298381.html#xtor=RSS-3-[lestitres])
 
 ## EU and Europe
-The COP31 climate summit in Antalya, Turkey, concluded without a final agreement, with the European Union explicitly rejecting a draft declaration that omitted mention of fossil fuels. Ireland's climate minister, Darragh O’Brien, emphasized the EU's firm stance against such a text, highlighting deep global divisions on climate action.
-[https://www.franceinfo.fr/environnement/crise-climatique/cop-climat/direct-l-union-europeenne-s-oppose-a-l-adoption-de-la-declaration-finale-de-la-cop31-apres-pres-de-deux-jours-de-prolongations_8294819.html#xtor=RSS-3-[lestitres]](https://www.franceinfo.fr/environnement/crise-climatique/cop-climat/direct-l-union-europeenne-s-oppose-a-l-adoption-de-la-declaration-finale-de-la-cop31-apres-pres-de-deux-jours-de-prolongations_8294819.html#xtor=RSS-3-[lestitres])
+Independent media outlets, utilizing leaked Russian statistics, estimate that over 700,000 Russian military personnel have died in Ukraine since February 2022. This figure, significantly higher than official counts, reveals the immense human cost of the ongoing conflict.
+[https://www.france24.com/fr/europe/20261124-plus-700-000-soldats-russes-morts-ukraine-sait-cette-nouvelle-estimation](https://www.france24.com/fr/europe/20261124-plus-700-000-soldats-russes-morts-ukraine-sait-cette-nouvelle-estimation)
+[https://www.lemonde.fr/international/article/2026/11/24/hackers-et-medias-revelent-ce-que-le-kremlin-voulait-cacher-le-bilan-de-500-000-morts-au-moins-sur-le-front-ukrainien_6814823_3210.html](https://www.lemonde.fr/international/article/2026/11/24/hackers-et-medias-revelent-ce-que-le-kremlin-voulait-cacher-le-bilan-de-500-000-morts-au-moins-sur-le-front-ukrainien_6814823_3210.html)
 
-Rescue operations continue near Kyiv, Ukraine, following a Russian drone attack that caused a five-story residential building to collapse in Dymer. The strike resulted in two fatalities and left eleven individuals missing, with searches ongoing amidst the debris.
-[https://www.lemonde.fr/international/live/2026/11/22/en-direct-guerre-en-ukraine-les-secours-poursuivent-leurs-interventions-apres-l-attaque-d-un-immeuble-d-habitation-par-un-drone-russe-pres-de-kiev_6814183_3210.html](https://www.lemonde.fr/international/live/2026/11/22/en-direct-guerre-en-ukraine-les-secours-poursuivent-leurs-interventions-apres-l-attaque-d-un-immeuble-d-habitation-par-un-drone-russe-pres-de-kiev_6814183_3210.html)
+The UK has issued an alert to its companies supplying Ukraine, warning of an increased risk of Russian sabotage, including arson and threats to staff. Businesses are advised to enhance digital security and report hostile reconnaissance.
+[https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/le-royaume-uni-alerte-ses-entreprises-fournissant-l-ukraine-sur-le-risque-de-sabotage-russe_8298273.html#xtor=RSS-3-[lestitres]](https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/le-royaume-uni-alerte-ses-entreprises-fournissant-l-ukraine-sur-le-risque-de-sabotage-russe_8298273.html#xtor=RSS-3-[lestitres])
+[https://www.bbc.co.uk/news/articles/ckpdw4d0z2dwo?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/ckpdw4d0z2dwo?at_medium=RSS&at_campaign=rss)
 
-Schools in Odesa, Ukraine, have transitioned to remote learning after Russian strikes extensively damaged the city's power grid, making it "physically impossible" to supply sufficient electricity. This disruption impacts education and daily life amidst ongoing conflict.
-[https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-les-ecoles-d-odessa-passent-a-l-enseignement-en-distanciel-apres-des-frappes-russes-sur-le-reseau-electrique_8294744.html#xtor=RSS-3-[lestitres]](https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-les-ecoles-d-odessa-passent-a-l-enseignement-en-distanciel-apres-des-frappes-russes-sur-le-reseau-electrique_8294744.html#xtor=RSS-3-[lestitres])
-
-Concerns are rising about a potential escalation between Russia and NATO following a surge in military incidents across Eastern Europe. Finnish defense forces suspect a Ukrainian drone attack on a Russia-bound ship in the Gulf of Finland, alongside a suspected Russian helicopter violating Finnish airspace.
-[https://www.bbc.co.uk/news/articles/cj752ddve27ko?at_medium=RSS&at_campaign=rss](https://www.bbc.co.uk/news/articles/cj752ddve27ko?at_medium=RSS&at_campaign=rss)
-[https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/la-multiplication-des-incidents-militaires-fait-craindre-une-escalade-entre-la-russie-et-l-otan_8294615.html#xtor=RSS-3-[lestitres]](https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/la-multiplication-des-incidents-militaires-fait-craindre-une-escalade-entre-la-russie-et-l-otan_8294615.html#xtor=RSS-3-[lestitres])
+The European Space Agency announced that the BepiColombo European-Japanese mission safely reached Mercury despite a glitch during its orbit insertion. This marks a successful milestone for European space exploration after an eight-year journey.
+[https://www.cbc.ca/news/science/bepicolombo-spacecraft-mercury-glitch-9.7434242?cmp=rss](https://www.cbc.ca/news/science/bepicolombo-spacecraft-mercury-glitch-9.7434242?cmp=rss)
 
 ## Canada-US Relations
-Trump’s trade representative, Jamieson Greer, indicated that a trade deal with Canada is "close," despite talks having collapsed in August due to last-minute terms from Ottawa. This suggests a potential thawing in bilateral trade relations.
-[https://globalnews.ca/news/12161554/jamieson-greer-trade-deal-canada-positive/](https://globalnews.ca/news/12161554/jamieson-greer-trade-deal-canada-positive/)
-
-Canada was reportedly unaware of recent changes to U.S. military cooperation policy, according to McGuinty. The Pentagon stated that its engagements with Canada would now focus on advancing "tangible U.S. defense objectives," potentially signaling a shift in bilateral defense priorities.
-[https://globalnews.ca/news/12160884/canada-us-defence/](https://globalnews.ca/news/12160884/canada-us-defence/)
+There are no relevant stories specifically addressing Canada-US relations in the provided RSS feeds.
 
 ## Technology and Innovation
-Mathematician Etienne Ghys highlighted the accelerating influence of Artificial Intelligence on mathematics, urging for a deeper understanding of the discipline beyond mere results. His commentary emphasizes the need for thoughtful consideration as AI reshapes scientific fields.
-[https://www.lemonde.fr/sciences/article/2026/11/22/mathematiques-et-ia-prenons-le-temps-de-comprendre_6814234_1650684.html](https://www.lemonde.fr/sciences/article/2026/11/22/mathematiques-et-ia-prenons-le-temps-de-comprendre_6814234_1650684.html)
+Hacker communities are reportedly using AI to adapt the pirated Xbox Series version of "GTA VI" for PC, showcasing the evolving role of AI in illicit software modification. This highlights complex challenges in video game security and the capabilities of advanced AI.
+[https://www.lemonde.fr/pixels/article/2026/11/24/gta-vi-pirate-comment-des-hackeurs-assistates-par-ia-font-la-course-pour-adapter-le-jeu-video-sur-pc_6814851_4408996.html](https://www.lemonde.fr/pixels/article/2026/11/24/gta-vi-pirate-comment-des-hackeurs-assistates-par-ia-font-la-course-pour-adapter-le-jeu-video-sur-pc_6814851_4408996.html)
+
+Manitoba schools have expanded their cellphone ban to include smartwatches, AI glasses, and other wearable technologies, effective since September 2024. This policy aims to address concerns regarding academic integrity and privacy in the digital age.
+[https://www.cbc.ca/news/canada/manitoba/wearable-technology-ban-schools-manitoba-9.7433957?cmp=rss](https://www.cbc.ca/news/canada/manitoba/wearable-technology-ban-schools-manitoba-9.7433957?cmp=rss)
 
 ## What to Watch
-**Global Climate Action:** The failure of COP31 to reach a final agreement, particularly concerning fossil fuels, sets a challenging tone for future international climate negotiations, with the EU's strong stance signaling potential continued divisions.
-
-**Ukraine Conflict & Regional Tensions:** Ongoing Russian strikes on Ukrainian civilian infrastructure and residential areas, coupled with increased military incidents between Russia and its neighbors (like the suspected drone attack on a Russian ship and Finnish airspace violation), heighten concerns about regional escalation.
-
-**Canada-US Trade & Defense:** Developments in Canada-US trade talks, following Trump's trade representative's optimistic outlook, will be crucial. Simultaneously, Canada's reported unawareness of U.S. shifts in military cooperation policy suggests potential adjustments in bilateral defense strategy.
-
-**French Domestic Politics:** The debate around a "golden rule" for the national budget, supported by prominent political figures but also criticized by economists, will continue to be a key economic and constitutional discussion in France.
+The proposed 10% tax hike in Montreal, announced by Mayor Soraya Martinez Ferrada, is likely to generate significant public and business reaction in the coming days. The ongoing political debate in Quebec regarding the oath to the King and the potential delay of the parliamentary session will also continue to unfold. Internationally, the newly revealed estimations of Russian military casualties in Ukraine could intensify discussions about the conflict's human toll and strategic implications.
