@@ -304,10 +304,11 @@
       "- PARTIAL_INDEXES | Filtered Indexes for Performance and Storage Efficiency (Date: 2026-10-26)",
       "- GAPS_AND_ISLANDS | Identifying Continuous Sequences (Gaps and Islands) (Date: 2026-11-02)",
       "- SUBQUERIES_VS_JOINS | Subqueries vs. Joins: Performance, Readability, and Logic (Date: 2026-11-10)",
-      "- MATERIALIZED_VIEWS | Optimizing Reports with Materialized Views (Date: 2026-11-17)"
+      "- MATERIALIZED_VIEWS | Optimizing Reports with Materialized Views (Date: 2026-11-17)",
+      "- EXPLAIN_QUERY_PLANS | Unlocking Performance with Query Plans (EXPLAIN) (Date: 2026-11-24)"
     ],
     "created_at": "2026-08-17T17:33:43.271415",
-    "updated_at": "2026-11-17T00:42:54.704001"
+    "updated_at": "2026-11-24T03:14:17.247130"
   },
   "bash": {
     "entries": [
