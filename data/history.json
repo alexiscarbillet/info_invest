@@ -18,10 +18,11 @@
       "- Diffusion Models | A way to create high-quality images by starting with a screen full of static and slowly cl (Date: 2026-10-29)",
       "- Convolutional Neural Networks (CNNs) | A smart way for computers to \"see\" by scanning images for small patterns\u2014like edges and cu (Date: 2026-11-05)",
       "- Transformers & Self-Attention | Transformers are a powerful neural network architecture that allows AI to understand conte (Date: 2026-11-12)",
-      "- Recurrent Neural Networks (RNNs) & LSTMs | Recurrent Neural Networks (RNNs) are a type of neural network designed to process sequence (Date: 2026-11-19)"
+      "- Recurrent Neural Networks (RNNs) & LSTMs | Recurrent Neural Networks (RNNs) are a type of neural network designed to process sequence (Date: 2026-11-19)",
+      "- Generative Adversarial Networks (GANs) | GANs are like a game between two AI networks\u2014a \"forger\" creating fakes and a \"detective\" t (Date: 2026-11-26)"
     ],
     "created_at": "2026-07-01T10:06:13.138434",
-    "updated_at": "2026-11-19T16:24:05.268627",
+    "updated_at": "2026-11-26T17:35:31.457651",
     "migrated_from": "ai_history.txt",
     "entry_count": 1
   },
