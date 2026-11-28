@@ -188,10 +188,11 @@
       "- The TRIAC \u2013 The Master of the AC Wave (2026-10-24) (2026-10-24)",
       "- The Multiplexer (MUX) \u2013 The Traffic Controller of Data (2026-10-31)",
       "- Flip-Flops: The Building Blocks of Digital Memory (2026-11-14)",
-      "- Digital-to-Analog Converters (DACs) \u2013 Bringing Digital to Life (2026-11-21) (2026-11-21)"
+      "- Digital-to-Analog Converters (DACs) \u2013 Bringing Digital to Life (2026-11-21) (2026-11-21)",
+      "- Fuses and Circuit Breakers: The Guardians of Your Circuits (2026-11-28) (2026-11-28)"
     ],
     "created_at": "2026-07-01T10:06:13.149677",
-    "updated_at": "2026-11-21T15:04:56.962754",
+    "updated_at": "2026-11-28T15:57:12.483581",
     "migrated_from": "electricity_history.txt",
     "entry_count": 16
   },
