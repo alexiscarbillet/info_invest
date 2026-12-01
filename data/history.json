@@ -312,10 +312,11 @@
       "- GAPS_AND_ISLANDS | Identifying Continuous Sequences (Gaps and Islands) (Date: 2026-11-02)",
       "- SUBQUERIES_VS_JOINS | Subqueries vs. Joins: Performance, Readability, and Logic (Date: 2026-11-10)",
       "- MATERIALIZED_VIEWS | Optimizing Reports with Materialized Views (Date: 2026-11-17)",
-      "- EXPLAIN_QUERY_PLANS | Unlocking Performance with Query Plans (EXPLAIN) (Date: 2026-11-24)"
+      "- EXPLAIN_QUERY_PLANS | Unlocking Performance with Query Plans (EXPLAIN) (Date: 2026-11-24)",
+      "- CTE_STRUCTURING | Structuring Complex Queries with Common Table Expressions (CTEs) (Date: 2026-12-01)"
     ],
     "created_at": "2026-08-17T17:33:43.271415",
-    "updated_at": "2026-11-24T03:14:17.247130"
+    "updated_at": "2026-12-01T07:35:29.695348"
   },
   "bash": {
     "entries": [
