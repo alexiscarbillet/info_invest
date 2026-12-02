@@ -253,10 +253,11 @@
       "- QoS-Traffic-Prioritization | An architecture firm\u2019s crucial client Zoom calls are soundin... (Date: 2026-11-03)",
       "- NAT-Shared-Internet | A bustling co-working space, \"The Digital Hub,\" provides Wi-... (Date: 2026-11-10)",
       "- HTTP-Web-Conversation | A popular online art gallery, \"PixelCanvas,\" launches its an... (Date: 2026-11-17)",
-      "- Firewall-Access-Control | A new online educational platform, \"LearnSmart,\" is experien... (Date: 2026-11-24)"
+      "- Firewall-Access-Control | A new online educational platform, \"LearnSmart,\" is experien... (Date: 2026-11-24)",
+      "- Proxy-Reverse-SecureGate | A boutique digital bank, \"VaultLine,\" needs a single public ... (Date: 2026-12-02)"
     ],
     "created_at": "2026-07-01T10:06:13.153355",
-    "updated_at": "2026-11-24T18:48:45.989557",
+    "updated_at": "2026-12-02T04:15:56.315153",
     "migrated_from": "network_history.txt",
     "entry_count": 1
   },
