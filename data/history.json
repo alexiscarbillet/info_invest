@@ -322,10 +322,11 @@
       "- Dry-Run-Safety-Pattern | Implementing Dry-Run Logic for Destructive Operations (Date: 2026-11-04)",
       "- Robust-Exit-Codes | Robust Command Chaining with Exit Codes, `&&`, and `||` (Date: 2026-11-11)",
       "- Quoting-Fundamentals | Bash Quoting (Single vs. Double Quotes) (Date: 2026-11-18)",
-      "- Here-Docs-Here-Strings | Bash Here Documents and Here Strings (Date: 2026-11-26)"
+      "- Here-Docs-Here-Strings | Bash Here Documents and Here Strings (Date: 2026-11-26)",
+      "- Builtin-Test-Brackets-Eval | Conditional Evaluation with `[[ ]]`, `[ ]`, and `(( ))` (Date: 2026-12-03)"
     ],
     "created_at": "2026-08-19T17:16:59.939897",
-    "updated_at": "2026-11-26T00:46:14.371816"
+    "updated_at": "2026-12-03T18:32:49.205985"
   },
   "python": {
     "entries": [
