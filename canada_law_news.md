@@ -1,80 +1,105 @@
-# Canada & Quebec: New Laws, Plainly Explained - October 2026
+# Canada & Quebec: New Laws, Plainly Explained - November 2026
+
+Welcome to your monthly legal-rights update. This newsletter translates federal and provincial legal updates into clear, plain language so you can understand how your rights, duties, and choices may be affected.
+
+---
 
 ## The Short Version
-October 2026 was a busy month for new rules in Canada. At the federal level, the government finalized a major bill regarding fuel costs and recognized the self-government of the Tlegohli Got’ine. New rules were also introduced to handle eligibility errors in the Canadian Dental Care Plan. In Quebec, officials are proposing changes to how psychotherapists from other provinces can get licensed to work here, and employers have new insurance rates for the upcoming year.
+In November 2026, Canada's federal government enacted two new Acts following Royal Assent, while several federal regulations and Quebec updates—ranging from daycare cost protections to workplace safety and cross-border social security—were officially published. 
 
 ---
 
 ## Federal Laws (Canada)
-*These bills have received **Royal Assent**, which is the final step for a proposal (a bill) to become an official law.*
+*Federal Acts become law after passing through Parliament and receiving **Royal Assent** (formal approval from the Crown). A "bill" is simply a proposal until it receives this approval.*
 
-**Lowering Fuel Costs: The Canadian Fuel Affordability Act (Bill C-38)**
-This Act became law on October 29, 2026. It is designed to address the cost of fuel across the country. 
-*   **Who is affected:** All Canadian consumers and businesses that purchase fuel.
-*   **What changed:** While the specific pricing mechanisms are detailed in the full text, the law aims to improve affordability.
-*   **Next Step:** Monitor local fuel prices for changes as the specific measures in this Act are rolled out. 
-*   **Source:** [Bill C-38](https://www.parl.ca/legisinfo/en/bill/45-1/c-38)
+*   **Commissioner for Modern Treaty Implementation Act (Bill C-10)**
+    *   **Status:** Received Royal Assent on November 19, 2026.
+    *   **Details:** This new Act establishes a commissioner position focused on modern treaties. 
+    *   **Official Source:** [LegisInfo Bill C-10](https://www.parl.ca/legisinfo/en/bill/45-1/c-10)
 
-**Indigenous Self-Government: Tlegohli Got’ine Act (Bill C-27)**
-This Act, which became law on October 8, 2026, confirms a self-government agreement for the Tlegohli Got’ine. 
-*   **What this means:** "Self-government" means the First Nation has the legal authority to make its own decisions regarding its community, land, and resources, rather than being governed solely by federal rules like the *Indian Act*.
-*   **Source:** [Bill C-27](https://www.parl.ca/legisinfo/en/bill/45-1/c-27)
+*   **Living Donor Recognition Medal Act (Bill C-234)**
+    *   **Status:** Received Royal Assent on November 19, 2026.
+    *   **Details:** This Act creates an official recognition medal for living organ donors.
+    *   **Official Source:** [LegisInfo Bill C-234](https://www.parl.ca/legisinfo/en/bill/45-1/c-234)
 
-**Ukrainian Heritage Month Act (Bill S-210)**
-As of October 29, 2026, the federal government officially recognizes a specific month to celebrate Ukrainian-Canadian heritage.
-*   **Source:** [Bill S-210](https://www.parl.ca/legisinfo/en/bill/45-1/s-210)
+*(Note: Exact coming-into-force dates for these Acts are not confirmed in the sources.)*
 
 ---
 
 ## Federal Regulations
-*Regulations are specific rules created by departments or agencies to carry out laws passed by Parliament.*
+*Federal regulations are rules created under the authority of existing Acts, often managed by government departments.*
 
-**Canadian Dental Care Plan: Remission Order**
-The government issued a "Remission Order" regarding eligibility for the dental plan. In legal terms, a **remission** means the government is waiving or "forgiving" a debt or a requirement to pay money back.
-*   **The Issue:** Some people were told they were eligible for the Dental Care Plan between May 2024 and June 2026 when they might not have been.
-*   **Your Right:** If the government later determines you received benefits you weren't technically eligible for due to these specific administrative issues, this order allows them to "forgive" those amounts if collecting them would be unreasonable.
-*   **Source:** [SOR/2026-204](https://gazette.gc.ca/rp-pr/p2/2026/2026-10-21/html/sor-dors204-eng.html)
+*   **Social Security Agreement with Argentina**
+    *   **Published:** November 18, 2026 (Canada Gazette, Part II).
+    *   **Details:** A proclamation giving notice that the Agreement on Social Security between Canada and Argentina enters into force on December 1, 2026, affecting old age security provisions.
+    *   **Official Source:** [Canada Gazette SI/2026-73](https://gazette.gc.ca/rp-pr/p2/2026/2026-11-18/html/si-tr73-eng.html)
 
-**Safety and Explosives: Protecting "Vulnerable Places"**
-New updates to the Explosives Regulations change the definition of a "vulnerable place" to include more types of infrastructure.
-*   **What changed:** "Vulnerable places" now clearly include energy infrastructure (like pipelines), communication towers, and public pathways.
-*   **Practical Impact:** If you work with explosives or high-power rocket motors, there are stricter limits on how close you can be to these newly defined areas.
-*   **Source:** [SOR/2026-206](https://gazette.gc.ca/rp-pr/p2/2026/2026-10-21/html/sor-dors206-eng.html)
+*   **Canadian Payments Association By-law No. 6 — Compliance**
+    *   **Published:** November 18, 2026.
+    *   **Details:** Amendments to the Canadian Payments Act regarding compliance definitions and dispute procedures.
+    *   **Official Source:** [Canada Gazette SOR/2026-232](https://gazette.gc.ca/rp-pr/p2/2026/2026-11-18/html/sor-dors232-eng.html)
 
-**Sex Offender Registration Update**
-The government set a start date for new changes to the *Sex Offender Information Registration Act*.
-*   **Timeline:** These specific changes (Section 35) will come into effect 90 days after October 9, 2026 (roughly early January 2027).
-*   **Source:** [SI/2026-58](https://gazette.gc.ca/rp-pr/p2/2026/2026-10-21/html/si-tr58-eng.html)
+*   **Public Service Transfers & Administrative Orders**
+    *   **Published:** November 18, 2026.
+    *   **Details:** Several administrative reassignments under the *Public Service Rearrangement and Transfer of Duties Act* and *Financial Administration Act*, including transferring the Federal Anti-Racism Secretariat to Canadian Heritage, shifting bridge project business units to Housing, Infrastructure and Communities, and designating appropriate ministers for federal bridge corporations.
+    *   **Official Sources:** 
+        *   [Anti-Racism Secretariat Transfer (SI/2026-69)](https://gazette.gc.ca/rp-pr/p2/2026/2026-11-18/html/si-tr69-eng.html)
+        *   [Alexandra Bridge Project Transfer (SI/2026-68)](https://gazette.gc.ca/rp-pr/p2/2026/2026-11-18/html/si-tr68-eng.html)
+        *   [Eastern Bridge Project Transfer (SI/2026-67)](https://gazette.gc.ca/rp-pr/p2/2026/2026-11-18/html/si-tr67-eng.html)
+        *   [Foreign Interference and Security Information Act Schedule Amendment (SOR/2026-229)](https://gazette.gc.ca/rp-pr/p2/2026/2026-11-18/html/sor-dors229-eng.html)
+        *   [Nazko First Nation Council Elections Order (SOR/2026-231)](https://gazette.gc.ca/rp-pr/p2/2026/2026-11-18/html/sor-dors231-eng.html)
+        *   [Federal Bridge Corporation Minister Designation (SI/2026-63)](https://gazette.gc.ca/rp-pr/p2/2026/2026-11-18/html/si-tr63-eng.html)
 
 ---
 
 ## Quebec Laws and Regulations
+*Provincial notices, draft regulations, and ministerial orders published in the Gazette officielle du Québec.*
 
-**Draft Rule: Licensing for Psychotherapists**
-The *Office des professions du Québec* has published a **Draft Regulation**. A draft is a proposal—it is not law yet. It is published so the public can comment on it.
-*   **The Goal:** To make it easier for psychotherapists who are already licensed in other Canadian provinces or territories to get a permit to practice in Quebec.
-*   **Your Right to Comment:** You have 45 days from October 28, 2026, to submit written comments on this proposal to the Secretary of the *Office des professions*.
-*   **Source:** [Gazette officielle, 28 Oct 2026](https://www.publicationsduquebec.gouv.qc.ca/fileadmin/gazette/pdf_encrypte/lois_reglements/2026A/108422.pdf)
+*   **Reduced Contribution (Childcare) Amendment**
+    *   **Published:** November 25, 2026.
+    *   **Details:** A draft regulation aiming to set the January 1, 2027 indexation of subsidized educational childcare contributions at $0.30, preventing a potential 9.99% indexation spike and saving parents approximately $170 per child annually on a full-time basis.
+    *   **Official Source:** [Draft Reduced Contribution Regulation](https://www.publicationsduquebec.gouv.qc.ca/fileadmin/gazette/pdf_encrypte/lois_reglements/2026A/108432.pdf)
 
-**Workplace Insurance: CNESST Rates for 2027**
-The CNESST (the board that handles workplace safety and insurance) has set the assessment percentages for 2027.
-*   **Who is affected:** Employers in Quebec.
-*   **What this means:** This determines how much money employers must pay into the provincial fund to cover the costs of workplace accidents and illnesses.
-*   **Source:** [Gazette officielle, 7 Oct 2026](https://www.publicationsduquebec.gouv.qc.ca/fileadmin/gazette/pdf_encrypte/lois_reglements/2026A/108416.pdf)
+*   **Security Guards Decree Amendment**
+    *   **Published:** November 25, 2026.
+    *   **Details:** A draft regulation modifying rules on medical certificates under collective agreement decrees, aligning with labour standard changes aimed at reducing administrative burdens for physicians.
+    *   **Official Source:** [Draft Security Guards Regulation](https://www.publicationsduquebec.gouv.qc.ca/fileadmin/gazette/pdf_encrypte/lois_reglements/2026A/108431.pdf)
 
-**Voter List Corrections (Groulx and D’Arcy-McGee)**
-The Chief Electoral Officer issued a special decision to fix an error where seven specific voters were accidentally left off the official lists for the October 5, 2026, election. 
-*   **Source:** [Gazette officielle, 21 Oct 2026](https://www.publicationsduquebec.gouv.qc.ca/fileadmin/gazette/pdf_encrypte/lois_reglements/2026A/108421.pdf)
+*   **Agricultural Land Applications**
+    *   **Published:** November 18, 2026 (with an erratum on November 25).
+    *   **Details:** Amends rules for presentations and processing under the *Act respecting the preservation of agricultural land and agricultural activities*, simplifying declaration requirements by removing the need to include copies of proposed deeds of alienation.
+    *   **Official Source:** [Agricultural Land Applications By-law](https://www.publicationsduquebec.gouv.qc.ca/fileadmin/gazette/pdf_encrypte/lois_reglements/2026A/108426.pdf)
+
+*   **Environmental Emissions Reporting**
+    *   **Published:** November 18, 2026.
+    *   **Details:** Draft updates to mandatory reporting of greenhouse gas emissions and global warming potentials under the *Environment Quality Act*.
+    *   **Official Source:** [Mandatory Reporting Draft Regulation](https://www.publicationsduquebec.gouv.qc.ca/fileadmin/gazette/pdf_encrypte/lois_reglements/2026A/108427.pdf)
+
+*   **Dangerous Substances Transport Suspension**
+    *   **Published:** November 16, 2026.
+    *   **Details:** An order by the Minister of Transport suspending certain prohibitions to allow double train tank trucks (between 25m and 27.5m in length) to transport dangerous substances under specific safety placard guidelines.
+    *   **Official Source:** [Transport Order 2026-12](https://www.publicationsduquebec.gouv.qc.ca/fileadmin/gazette/pdf_encrypte/lois_reglements/2026A/108430.pdf)
+
+*   **Occupational Health & Safety / Construction Code**
+    *   **Published:** November 11, 2026.
+    *   **Details:** Proposed amendments to extend machinery safety rules to construction sites and update airborne contaminant exposure values.
+    *   **Official Source:** [OHS Construction Draft Regulation](https://www.publicationsduquebec.gouv.qc.ca/fileadmin/gazette/pdf_encrypte/lois_reglements/2026A/108423.pdf)
+
+*   **Diane-Cyr-Kakebeeke Nature Reserve**
+    *   **Published:** November 11, 2026.
+    *   **Details:** Official recognition of a 7.96-hectare private property in Stanstead as a nature reserve in perpetuity under the *Natural Heritage Conservation Act*.
+    *   **Official Source:** [Nature Reserve Notice](https://www.publicationsduquebec.gouv.qc.ca/fileadmin/gazette/pdf_encrypte/lois_reglements/2026A/108425.pdf)
 
 ---
 
 ## What This Means for Your Rights
+*   **Parents in Quebec:** Proposed childcare regulations may protect you from a steep indexation increase on subsidized childcare starting January 1, 2027, maintaining a predictable $0.30 adjustment.
+*   **Workers & Employers:** Proposed changes in Quebec security guard rules and OHS construction standards aim to streamline medical certificate requirements and improve machinery safety guidelines.
+*   **Seniors / International Workers:** The new social security agreement with Argentina takes effect on December 1, 2026, which may affect individuals with pension or social security ties between Canada and Argentina.
 
-1.  **For Drivers:** The *Canadian Fuel Affordability Act* is now law. If you feel fuel prices are not reflecting federal promises, you can now reference this specific Act when contacting your representative.
-2.  **For Dental Care Recipients:** If you were worried about having to pay back dental benefits because of an eligibility mix-up, the new Remission Order provides a legal path for the government to waive those debts.
-3.  **For Professionals:** If you are a psychotherapist elsewhere in Canada looking to move to Quebec, keep a close eye on the new licensing draft. It may soon be much simpler to transfer your credentials.
+**Sensible Next Step:** If any of these updates apply to your family, business, or workplace, review the linked official gazette documents to evaluate how specific transition dates or comment periods affect your situation.
 
 ---
 
 ## Important Note
-This newsletter provides general information about new laws and regulations. It is **not legal advice**. Laws often have exceptions and complexities that depend on your specific situation. For the final word on how these rules apply to you, please consult a legal professional or read the official texts linked in the sources above.
+This newsletter provides general legal information, not individualized legal advice. Laws and regulations can contain exceptions, limitations, and specific conditions. For complete accuracy and to ensure you understand your precise legal obligations and rights, always consult the official texts linked above or seek guidance from a qualified legal professional.
