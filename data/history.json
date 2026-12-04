@@ -228,10 +228,11 @@
       "- ** Integrated HBM4 \"Mega-Cache\" CPUs (2026 Edition)** (2026-10-30)",
       "- Universal Chiplet Interconnect Express (UCIe) 2.0/3.0 (2026 Edition) (2026-11-13)",
       "- Hardware Component 2026-11-20 (2026-11-20)",
-      "- Wi-Fi 7 (802.11be) \"Extremely High Throughput\" Adapters (2026-11-20) (2026-11-27)"
+      "- Wi-Fi 7 (802.11be) \"Extremely High Throughput\" Adapters (2026-11-20) (2026-11-27)",
+      "- **PCIe 7.0 \"Ultra-Link\" Motherboards (2026 Edition)** (2026-12-04)"
     ],
     "created_at": "2026-07-01T10:06:13.151752",
-    "updated_at": "2026-11-27T17:12:53.741391",
+    "updated_at": "2026-12-04T15:39:45.570000",
     "migrated_from": "hardware_history.txt",
     "entry_count": 13
   },
