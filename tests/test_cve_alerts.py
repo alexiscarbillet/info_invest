@@ -1,127 +1,153 @@
+import io
 import os
 import unittest
-from unittest.mock import patch, MagicMock
+from unittest.mock import MagicMock, patch
 
-from generators.cve_alerts import CVEAlertsGenerator
+from generators.cve_alerts import STACK, CVEAlertsGenerator
 
 
-class CVEAlertsGeneratorTest(unittest.TestCase):
+def cve(cve_id, description="", cpes=(), references=(), score=None, severity=""):
+    return {
+        "id": cve_id,
+        "link": f"https://nvd.nist.gov/vuln/detail/{cve_id}",
+        "description": description,
+        "full_description": description,
+        "cpes": set(cpes),
+        "references": list(references),
+        "score": score,
+        "severity": severity,
+    }
+
+
+def name_of(item):
+    hit = CVEAlertsGenerator.match(item)
+    return hit[0].name if hit else None
+
+
+class MatchTest(unittest.TestCase):
+    def test_matches_by_cpe_repository_and_description(self):
+        self.assertEqual(name_of(cve("CVE-1", "x", cpes=["traefik:traefik"])), "Traefik")
+        self.assertEqual(name_of(cve("CVE-2", "x", references=["https://github.com/argoproj/argo-cd/security/advisories/GHSA-x"])), "Argo CD")
+        self.assertEqual(name_of(cve("CVE-3", "x", references=["https://github.com/VictoriaMetrics/VictoriaLogs/pull/1"])),
+                         "VictoriaMetrics / Logs / Traces")
+        self.assertEqual(name_of(cve("CVE-4", "A flaw in Ollama allows path traversal")), "Ollama")
+        self.assertEqual(name_of(cve("CVE-5", "kubelet in Kubernetes before 1.33 mounts ...")), "Kubernetes")
+        self.assertEqual(name_of(cve("CVE-6", "x", references=["https://nodejs.org/en/blog/vulnerability/may-2026-security-releases"])),
+                         "Node.js")
+        self.assertEqual(name_of(cve("CVE-7", "Argo CD through 3.6.4 contains an authorization bypass")), "Argo CD")
+        self.assertEqual(name_of(cve("CVE-8", "A user can read dashboards in Grafana without permission")), "Grafana")
+        self.assertEqual(name_of(cve("CVE-10", "The Kubernetes-style snapshot API in Grafana authorized deletion")), "Grafana")
+        self.assertEqual(name_of(cve("CVE-11", "When NGINX Open Source uses the mp4 module, a crafted file crashes a worker")),
+                         "nginx")
+
+    def test_ignores_unrelated_software(self):
+        for text in (
+            "A Node.js package for parsing YAML allows prototype pollution",   # an npm package, not Node.js
+            "SQL injection in the product's SQLite query builder",             # mentions SQLite, not SQLite itself
+            "awstats.pl in AWStats allows remote command execution",
+            "The Linux kernel ext4 driver has a use-after-free",
+            "A WordPress plugin stores Helm settings insecurely",
+            # Seen in NVD's feed: the product is mentioned, not the one affected.
+            "HAXcms Node.js 25.0.0 before 26.11.0 contains a stored cross-site scripting vulnerability",
+            "The salt-ssh option filter that blocks ProxyCommand used a case-sensitive check, but OpenSSH treats option names",
+            "LaraDashboard through 1.5.2 contains a server-side request forgery in OllamaUrlValidator for Ollama hosts",
+            "Nginx Proxy Manager before 2.17.0 contains an authentication bypass vulnerability",
+            "NGINX Unit 1.29.0 through 1.35.0 contain an OS command injection vulnerability",
+            "Tinyauth from 5.0.5 until 5.2.0: the /api/auth/nginx endpoint trusts forwarded headers",
+            "In the Linux kernel, the following vulnerability has been resolved: net: fix Cilium and Ubuntu reports",
+        ):
+            self.assertIsNone(name_of(cve("CVE-9", text)), text)
+        self.assertIsNone(name_of(cve("CVE-9", "x", references=["https://github.com/someone/argo-cd-fork"])))
+
+    def test_every_technology_has_a_signal(self):
+        for t in STACK:
+            self.assertTrue(t.pattern or t.cpes or t.repos, t.name)
+
+    def test_parse_reads_cpes_and_scores(self):
+        raw = {
+            "id": "CVE-2026-1",
+            "descriptions": [{"lang": "es", "value": "otra"}, {"lang": "en", "value": "Traefik issue\nmore"}],
+            "configurations": [{"nodes": [{"cpeMatch": [{"criteria": "cpe:2.3:a:traefik:traefik:*:*:*:*:*:*:*:*"}]}]}],
+            "metrics": {"cvssMetricV31": [{"cvssData": {"baseScore": 7.5, "baseSeverity": "HIGH"}}]},
+            "references": [{"url": "https://github.com/traefik/traefik/releases"}],
+        }
+        item = CVEAlertsGenerator.parse(raw)
+        self.assertEqual(item["description"], "Traefik issue")
+        self.assertEqual(item["cpes"], {"traefik:traefik"})
+        self.assertEqual((item["score"], item["severity"]), (7.5, "HIGH"))
+
+
+class GeneratorTest(unittest.TestCase):
     def setUp(self):
         self.generator = CVEAlertsGenerator()
 
-    def tearDown(self):
-        if os.path.exists("test_cve_report.md"):
-            os.remove("test_cve_report.md")
-
-    @patch("generators.cve_alerts.DataManager.load_history")
-    def test_get_seen_cves(self, mock_load):
-        mock_load.return_value = "CVE-2026-1111 | Azure\nCVE-2026-2222 | AWS\n"
-        with patch("generators.cve_alerts.open", create=True) as mock_open:
-            import io
+    def test_get_seen_cves(self):
+        with patch("generators.cve_alerts.DataManager.ensure_data_file"), \
+             patch("generators.cve_alerts.open", create=True) as mock_open:
             mock_open.return_value.__enter__.return_value = io.StringIO(
-                '{"cve_alerts": {"entries": ["CVE-2026-1111 | Azure", "CVE-2026-2222 | AWS"]}}'
+                '{"cve_alerts": {"entries": ["CVE-2026-1111 | Azure | 2026-01-01", "cve-2026-2222 | Traefik | 2026-01-02"]}}'
             )
             seen = self.generator.get_seen_cves()
-            self.assertIn("CVE-2026-1111", seen)
-            self.assertIn("CVE-2026-2222", seen)
-
-    def test_is_aws_cve(self):
-        # 1. Matches Amazon CNA
-        cve_cna = {
-            "source_identifier": "ff89ba41-3aa1-4d27-914a-91399e9639e5",
-            "description": "Some vulnerability",
-            "references": [],
-        }
-        self.assertTrue(self.generator.is_aws_cve(cve_cna))
-
-        # 2. Matches Amazon reference URL
-        cve_ref = {
-            "source_identifier": "other",
-            "description": "Some vulnerability",
-            "references": ["https://aws.amazon.com/security/security-bulletins/AWS-2026-001/"],
-        }
-        self.assertTrue(self.generator.is_aws_cve(cve_ref))
-
-        # 3. Matches Amazon product in description
-        cve_desc = {
-            "source_identifier": "other",
-            "description": "Missing authorization in Amazon Athena engine version 3",
-            "references": [],
-        }
-        self.assertTrue(self.generator.is_aws_cve(cve_desc))
-
-        # 4. Rejects false positives like AWStats or unrelated plugins
-        cve_false_positive = {
-            "source_identifier": "other",
-            "description": "awstats.pl in AWStats 6.2 allows remote command execution",
-            "references": [],
-        }
-        self.assertFalse(self.generator.is_aws_cve(cve_false_positive))
+        self.assertEqual(seen, {"CVE-2026-1111", "CVE-2026-2222"})
 
     @patch("time.sleep", return_value=None)
-    @patch.object(CVEAlertsGenerator, "get_seen_cves")
-    @patch.object(CVEAlertsGenerator, "fetch_nvd_cves")
-    def test_collect_new_cves_filters_seen(self, mock_nvd, mock_seen, mock_sleep):
-        mock_seen.return_value = {"CVE-2026-1000"}
+    @patch("generators.cve_alerts.requests.get")
+    def test_fetch_pages_through_results(self, mock_get, _sleep):
+        def page(ids, total):
+            response = MagicMock(status_code=200)
+            response.json.return_value = {"totalResults": total, "vulnerabilities": [{"cve": {"id": i}} for i in ids]}
+            return response
+        mock_get.side_effect = [page(["CVE-1", "CVE-2"], 3), page(["CVE-3"], 3)]
+        items = self.generator.fetch_recent_cves()
+        self.assertEqual([i["id"] for i in items], ["CVE-1", "CVE-2", "CVE-3"])
+        self.assertEqual(mock_get.call_args_list[1].kwargs["params"]["startIndex"], 2)
 
-        def fake_fetch(query):
-            if query == "Azure":
-                return [
-                    {"id": "CVE-2026-1000", "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-1000", "description": "old azure"},
-                    {"id": "CVE-2026-2000", "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-2000", "description": "new azure"},
-                ]
-            elif query in ("Google Cloud", "GCP"):
-                return [
-                    {"id": "CVE-2026-3000", "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-3000", "description": "new gcp"}
-                ]
-            elif query in ("AWS", "Amazon Web Services"):
-                return [
-                    {
-                        "id": "CVE-2026-4000",
-                        "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-4000",
-                        "description": "Vulnerability in AWS Lambda runtime",
-                        "source_identifier": "ff89ba41-3aa1-4d27-914a-91399e9639e5",
-                        "references": [],
-                    }
-                ]
-            return []
+    @patch("time.sleep", return_value=None)
+    @patch("generators.cve_alerts.requests.get")
+    def test_fetch_fails_loudly_when_nvd_is_down(self, mock_get, _sleep):
+        mock_get.return_value = MagicMock(status_code=503)
+        with self.assertRaises(RuntimeError):
+            self.generator.fetch_recent_cves()
 
-        mock_nvd.side_effect = fake_fetch
-
+    @patch.object(CVEAlertsGenerator, "get_seen_cves", return_value={"CVE-2026-1000"})
+    @patch.object(CVEAlertsGenerator, "fetch_recent_cves")
+    def test_collect_keeps_new_homelab_cves_only(self, mock_fetch, _seen):
+        mock_fetch.return_value = [
+            cve("CVE-2026-1000", "Traefik old one", cpes=["traefik:traefik"]),
+            cve("CVE-2026-2000", "Traefik low", cpes=["traefik:traefik"], score=3.1),
+            cve("CVE-2026-2001", "Traefik high", cpes=["traefik:traefik"], score=9.8),
+            cve("CVE-2026-3000", "Grafana XSS", score=6.1),
+            cve("CVE-2026-4000", "Some router firmware bug"),
+        ]
         result = self.generator.collect_new_cves()
-
-        self.assertEqual(len(result["Azure"]), 1)
-        self.assertEqual(result["Azure"][0]["id"], "CVE-2026-2000")
-        self.assertEqual(len(result["GCP"]), 1)
-        self.assertEqual(result["GCP"][0]["id"], "CVE-2026-3000")
-        self.assertEqual(len(result["AWS"]), 1)
-        self.assertEqual(result["AWS"][0]["id"], "CVE-2026-4000")
+        self.assertEqual(set(result), {"Traefik", "Grafana"})
+        self.assertEqual([c["id"] for c in result["Traefik"]], ["CVE-2026-2001", "CVE-2026-2000"])
 
     @patch.object(CVEAlertsGenerator, "collect_new_cves")
-    def test_generate_creates_markdown_with_working_links(self, mock_collect):
+    def test_generate_writes_grouped_report_and_history(self, mock_collect):
         self.generator.report_path = "test_cve_report.md"
         mock_collect.return_value = {
-            "Azure": [{"id": "CVE-2026-2000", "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-2000", "description": "Azure vuln"}],
-            "GCP": [{"id": "CVE-2026-3000", "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-3000", "description": "GCP vuln"}],
-            "AWS": [{"id": "CVE-2026-4000", "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-4000", "description": "AWS vuln"}],
+            "Grafana": [{**cve("CVE-2026-3000", "Grafana XSS", score=6.1, severity="MEDIUM"), "matched_by": "description"}],
+            "K3s": [{**cve("CVE-2026-5000", "K3s token leak"), "matched_by": "project repository"}],
         }
+        written = []
+        with patch("builtins.open", create=True) as mock_file, \
+             patch.object(self.generator.data_manager, "append_entry") as mock_append:
+            mock_file.return_value.__enter__.return_value.write.side_effect = written.append
+            self.assertTrue(self.generator.generate())
+        output = "".join(written)
+        self.assertLess(output.index("## Cluster"), output.index("## Observability"))
+        self.assertIn("[CVE-2026-3000](https://nvd.nist.gov/vuln/detail/CVE-2026-3000) **6.1 Medium**", output)
+        self.assertIn("### K3s", output)
+        self.assertEqual(mock_append.call_count, 2)
+        self.assertIn("CVE-2026-5000 | K3s |", mock_append.call_args_list[0].args[1])
 
-        with patch("builtins.open", create=True) as mock_file:
-            written_data = []
-            mock_file.return_value.__enter__.return_value.write.side_effect = written_data.append
-            with patch.object(self.generator.data_manager, "append_entry") as mock_append:
-                res = self.generator.generate()
-                self.assertTrue(res)
-                output = "".join(written_data)
-                self.assertIn("https://nvd.nist.gov/vuln/detail/CVE-2026-2000", output)
-                self.assertIn("https://nvd.nist.gov/vuln/detail/CVE-2026-3000", output)
-                self.assertIn("https://nvd.nist.gov/vuln/detail/CVE-2026-4000", output)
-                self.assertEqual(mock_append.call_count, 3)
-
-        if os.path.exists("test_cve_report.md"):
-            os.remove("test_cve_report.md")
+    @patch.object(CVEAlertsGenerator, "collect_new_cves", return_value={})
+    def test_generate_without_news(self, _collect):
+        self.generator.report_path = "test_cve_report_none.md"
+        self.assertFalse(self.generator.generate())
+        self.assertFalse(os.path.exists("test_cve_report_none.md"))
 
 
 if __name__ == "__main__":
     unittest.main()
-
