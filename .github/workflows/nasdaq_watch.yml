@@ -1,0 +1,45 @@
+name: Nasdaq-100 stocks to watch
+
+# Top 50 of the year and bottom 20 of the day, written to stocks_to_watch.md. Weekdays after the
+# US close (16:00 New York = 21:00 UTC in winter, 20:00 in summer). No secrets needed.
+on:
+  schedule:
+    - cron: '30 21 * * 1-5'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: nasdaq-watch
+  cancel-in-progress: false
+
+jobs:
+  nasdaq_watch:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout Repo
+        uses: actions/checkout@v4.4.0
+
+      - name: Set up uv
+        uses: astral-sh/setup-uv@v10.4.0
+        with:
+          enable-cache: true
+
+      - name: Install dependencies (exact versions from uv.lock)
+        run: uv sync --locked
+
+      - name: Rank the Nasdaq-100
+        uses: nick-fields/retry@v3.0.2
+        with:
+          timeout_minutes: 5
+          max_attempts: 3
+          command: uv run --locked python cli.py nasdaq_watch
+
+      - name: Commit the list
+        uses: stefanzweifel/git-auto-commit-action@v5.2.0
+        with:
+          commit_message: "Update Nasdaq-100 stocks to watch"
+          file_pattern: 'stocks_to_watch.md'

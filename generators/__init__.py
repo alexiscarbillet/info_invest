@@ -17,6 +17,7 @@ from .linux import generate_linux
 from .canada_news import generate_canada_news
 from .canada_law_news import generate_canada_law_news
 from .cve_alerts import generate_cve_alerts
+from .nasdaq import generate_nasdaq_watch
 
 __all__ = [
     "generate_ai",
@@ -33,5 +34,6 @@ __all__ = [
     "generate_canada_news",
     "generate_canada_law_news",
     "generate_cve_alerts",
+    "generate_nasdaq_watch",
 ]
 

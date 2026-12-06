@@ -1,7 +1,6 @@
 # Ignore generated report files
 *_report.md
 weekly_newsletter.md
-weekly_crypto_newsletter.md
 
 # Python cache
 __pycache__/
