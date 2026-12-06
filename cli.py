@@ -16,7 +16,7 @@ Usage:
     python cli.py bash              # Generate Bash tips
     python cli.py python            # Generate Python tips
     python cli.py linux             # Generate Linux tips
-    python cli.py cve_alerts        # Check and alert for new Azure/GCP/GitHub CVEs
+    python cli.py cve_alerts        # Check and alert for new CVEs in the homelab stack
     python cli.py all               # Run all generators sequentially
 """
 
