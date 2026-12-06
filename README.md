@@ -30,6 +30,7 @@ The CLI exposes these generator names:
 - `canada_news`
 - `canada_law_news`
 - `cve_alerts`
+- `nasdaq_watch`: the Nasdaq-100's top 50 of the year and bottom 20 of the day (`stocks_to_watch.md`, every weekday after the US close; no API key)
 - `all`
 
 ## Repository layout
@@ -51,6 +52,7 @@ info_invest/
 │   ├── electricity.py
 │   ├── hardware.py
 │   ├── linux.py
+│   ├── nasdaq.py              # Nasdaq-100 stocks to watch (Wikipedia + Yahoo Finance)
 │   ├── network.py
 │   ├── python.py
 │   └── sql.py
@@ -59,13 +61,15 @@ info_invest/
 ├── tests/                     # unittest coverage for key generators
 ├── canada_news.md             # generated Canada briefing example
 ├── cve_alerts.md              # generated CVE alert example
+├── stocks_to_watch.md         # generated Nasdaq-100 list, updated every weekday
+├── pyproject.toml / uv.lock   # dependencies; uv.lock pins exact versions with hashes
 ├── migrate_to_json.py         # data migration helper
 └── README.md
 ```
 
 ## Prerequisites
 
-- Python 3.9+
+- [uv](https://docs.astral.sh/uv/) (it installs Python 3.13 from `.python-version`)
 - A Gemini API key from Google AI Studio / Vertex-style access
 - Internet access for RSS feeds and public source retrieval
 
@@ -78,35 +82,14 @@ git clone <repo-url>
 cd info_invest
 ```
 
-2. Create and activate a virtual environment:
+2. Install the locked dependencies (creates `.venv`):
 
 ```bash
-python -m venv .venv
+uv sync --locked
 ```
 
-On Windows PowerShell:
-
-```powershell
-.\.venv\Scripts\Activate.ps1
-```
-
-On macOS/Linux:
-
-```bash
-source .venv/bin/activate
-```
-
-3. Install dependencies:
-
-```bash
-pip install requests google-genai
-```
-
-If you plan to run the test suite, also install:
-
-```bash
-pip install pytest
-```
+The GitHub Actions workflows run the same command, so they use exactly the versions in `uv.lock`.
+Dependabot proposes updates to `uv.lock` weekly.
 
 ## Configuration
 
@@ -129,22 +112,22 @@ export GEMINI_API_KEY="your_api_key_here"
 Run a single generator:
 
 ```bash
-python cli.py canada_news
-python cli.py cve_alerts
-python cli.py canada_law_news
+uv run python cli.py canada_news
+uv run python cli.py cve_alerts
+uv run python cli.py nasdaq_watch
 ```
 
 Run multiple generators in one call:
 
 ```bash
-python cli.py ai architecture cloud
-python cli.py canada_news cve_alerts
+uv run python cli.py ai cloud
+uv run python cli.py canada_news cve_alerts
 ```
 
 Run everything:
 
 ```bash
-python cli.py all
+uv run python cli.py all
 ```
 
 ## Output behavior
@@ -170,7 +153,7 @@ The project uses `unittest`-style tests in the `tests/` folder.
 Run the suite with:
 
 ```bash
-python -m unittest discover -s tests
+uv run python -m unittest discover -s tests
 ```
 
 ## Notes
