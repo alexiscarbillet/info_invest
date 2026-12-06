@@ -15,6 +15,7 @@ Usage:
     python cli.py bash              # Generate Bash tips
     python cli.py python            # Generate Python tips
     python cli.py linux             # Generate Linux tips
+    python cli.py nasdaq_watch      # Nasdaq-100: top 50 of the year, bottom 20 of the day
     python cli.py cve_alerts        # Check and alert for new CVEs in the homelab stack
     python cli.py all               # Run all generators sequentially
 """
@@ -35,6 +36,7 @@ from generators import (
     generate_canada_news,
     generate_canada_law_news,
     generate_cve_alerts,
+    generate_nasdaq_watch,
 )
 
 
@@ -52,6 +54,7 @@ GENERATORS = {
     "canada_news": generate_canada_news,
     "canada_law_news": generate_canada_law_news,
     "cve_alerts": generate_cve_alerts,
+    "nasdaq_watch": generate_nasdaq_watch,
 }
 
 
