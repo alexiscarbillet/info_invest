@@ -21,7 +21,7 @@ jobs:
       contents: write
     steps:
       - name: Checkout Repo
-        uses: actions/checkout@v4.4.0
+        uses: actions/checkout@v7.0.1
 
       - name: Set up uv
         uses: astral-sh/setup-uv@v10.4.0
@@ -32,14 +32,14 @@ jobs:
         run: uv sync --locked
 
       - name: Rank the Nasdaq-100
-        uses: nick-fields/retry@v3.0.2
+        uses: nick-fields/retry@v4.0.0
         with:
           timeout_minutes: 5
           max_attempts: 3
           command: uv run --locked python cli.py nasdaq_watch
 
       - name: Commit the list
-        uses: stefanzweifel/git-auto-commit-action@v5.2.0
+        uses: stefanzweifel/git-auto-commit-action@v7.2.1
         with:
           commit_message: "Update Nasdaq-100 stocks to watch"
           file_pattern: 'stocks_to_watch.md'
