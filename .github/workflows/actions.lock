@@ -4,92 +4,92 @@
 version: 'v0.0.3'
 workflows:
     '.github/workflows/ai_news.yml':
-        - 'actions/checkout@v4.4.0'
+        - 'actions/checkout@v7.0.1'
         - 'astral-sh/setup-uv@v10.4.0'
-        - 'dawidd6/action-send-mail@v3.11.0'
-        - 'nick-fields/retry@v3.0.2'
-        - 'stefanzweifel/git-auto-commit-action@v5.2.0'
+        - 'dawidd6/action-send-mail@v3.12.0'
+        - 'nick-fields/retry@v4.0.0'
+        - 'stefanzweifel/git-auto-commit-action@v7.2.1'
     '.github/workflows/bash_tips.yml':
-        - 'actions/checkout@v4.4.0'
+        - 'actions/checkout@v7.0.1'
         - 'astral-sh/setup-uv@v10.4.0'
-        - 'dawidd6/action-send-mail@v3.11.0'
-        - 'nick-fields/retry@v3.0.2'
-        - 'stefanzweifel/git-auto-commit-action@v5.2.0'
+        - 'dawidd6/action-send-mail@v3.12.0'
+        - 'nick-fields/retry@v4.0.0'
+        - 'stefanzweifel/git-auto-commit-action@v7.2.1'
     '.github/workflows/canada_law_news.yml':
-        - 'actions/checkout@v4.4.0'
+        - 'actions/checkout@v7.0.1'
         - 'astral-sh/setup-uv@v10.4.0'
-        - 'dawidd6/action-send-mail@v3.11.0'
-        - 'nick-fields/retry@v3.0.2'
-        - 'stefanzweifel/git-auto-commit-action@v5.2.0'
+        - 'dawidd6/action-send-mail@v3.12.0'
+        - 'nick-fields/retry@v4.0.0'
+        - 'stefanzweifel/git-auto-commit-action@v7.2.1'
     '.github/workflows/canada_news.yml':
-        - 'actions/checkout@v4.4.0'
+        - 'actions/checkout@v7.0.1'
         - 'astral-sh/setup-uv@v10.4.0'
-        - 'dawidd6/action-send-mail@v3.11.0'
-        - 'nick-fields/retry@v3.0.2'
-        - 'stefanzweifel/git-auto-commit-action@v5.2.0'
+        - 'dawidd6/action-send-mail@v3.12.0'
+        - 'nick-fields/retry@v4.0.0'
+        - 'stefanzweifel/git-auto-commit-action@v7.2.1'
     '.github/workflows/cloud_news.yml':
-        - 'actions/checkout@v4.4.0'
+        - 'actions/checkout@v7.0.1'
         - 'astral-sh/setup-uv@v10.4.0'
-        - 'dawidd6/action-send-mail@v3.11.0'
-        - 'nick-fields/retry@v3.0.2'
-        - 'stefanzweifel/git-auto-commit-action@v5.2.0'
+        - 'dawidd6/action-send-mail@v3.12.0'
+        - 'nick-fields/retry@v4.0.0'
+        - 'stefanzweifel/git-auto-commit-action@v7.2.1'
     '.github/workflows/cncf_news.yml':
-        - 'actions/checkout@v4.4.0'
+        - 'actions/checkout@v7.0.1'
         - 'astral-sh/setup-uv@v10.4.0'
-        - 'dawidd6/action-send-mail@v3.11.0'
-        - 'nick-fields/retry@v3.0.2'
-        - 'stefanzweifel/git-auto-commit-action@v5.2.0'
+        - 'dawidd6/action-send-mail@v3.12.0'
+        - 'nick-fields/retry@v4.0.0'
+        - 'stefanzweifel/git-auto-commit-action@v7.2.1'
     '.github/workflows/cve_alerts.yml':
-        - 'actions/checkout@v4.4.0'
+        - 'actions/checkout@v7.0.1'
         - 'astral-sh/setup-uv@v10.4.0'
-        - 'dawidd6/action-send-mail@v3.11.0'
-        - 'nick-fields/retry@v3.0.2'
-        - 'stefanzweifel/git-auto-commit-action@v5.2.0'
+        - 'dawidd6/action-send-mail@v3.12.0'
+        - 'nick-fields/retry@v4.0.0'
+        - 'stefanzweifel/git-auto-commit-action@v7.2.1'
     '.github/workflows/electricity_news.yml':
-        - 'actions/checkout@v4.4.0'
+        - 'actions/checkout@v7.0.1'
         - 'astral-sh/setup-uv@v10.4.0'
-        - 'dawidd6/action-send-mail@v3.11.0'
-        - 'nick-fields/retry@v3.0.2'
-        - 'stefanzweifel/git-auto-commit-action@v5.2.0'
+        - 'dawidd6/action-send-mail@v3.12.0'
+        - 'nick-fields/retry@v4.0.0'
+        - 'stefanzweifel/git-auto-commit-action@v7.2.1'
     '.github/workflows/hardware_news.yml':
-        - 'actions/checkout@v4.4.0'
+        - 'actions/checkout@v7.0.1'
         - 'astral-sh/setup-uv@v10.4.0'
-        - 'dawidd6/action-send-mail@v3.11.0'
-        - 'nick-fields/retry@v3.0.2'
-        - 'stefanzweifel/git-auto-commit-action@v5.2.0'
+        - 'dawidd6/action-send-mail@v3.12.0'
+        - 'nick-fields/retry@v4.0.0'
+        - 'stefanzweifel/git-auto-commit-action@v7.2.1'
     '.github/workflows/linux_tips.yml':
-        - 'actions/checkout@v4.4.0'
+        - 'actions/checkout@v7.0.1'
         - 'astral-sh/setup-uv@v10.4.0'
-        - 'dawidd6/action-send-mail@v3.11.0'
-        - 'nick-fields/retry@v3.0.2'
-        - 'stefanzweifel/git-auto-commit-action@v5.2.0'
+        - 'dawidd6/action-send-mail@v3.12.0'
+        - 'nick-fields/retry@v4.0.0'
+        - 'stefanzweifel/git-auto-commit-action@v7.2.1'
     '.github/workflows/nasdaq_watch.yml':
-        - 'actions/checkout@v4.4.0'
+        - 'actions/checkout@v7.0.1'
         - 'astral-sh/setup-uv@v10.4.0'
-        - 'nick-fields/retry@v3.0.2'
-        - 'stefanzweifel/git-auto-commit-action@v5.2.0'
+        - 'nick-fields/retry@v4.0.0'
+        - 'stefanzweifel/git-auto-commit-action@v7.2.1'
     '.github/workflows/network_news.yml':
-        - 'actions/checkout@v4.4.0'
+        - 'actions/checkout@v7.0.1'
         - 'astral-sh/setup-uv@v10.4.0'
-        - 'dawidd6/action-send-mail@v3.11.0'
-        - 'nick-fields/retry@v3.0.2'
-        - 'stefanzweifel/git-auto-commit-action@v5.2.0'
+        - 'dawidd6/action-send-mail@v3.12.0'
+        - 'nick-fields/retry@v4.0.0'
+        - 'stefanzweifel/git-auto-commit-action@v7.2.1'
     '.github/workflows/python_tips.yml':
-        - 'actions/checkout@v4.4.0'
+        - 'actions/checkout@v7.0.1'
         - 'astral-sh/setup-uv@v10.4.0'
-        - 'dawidd6/action-send-mail@v3.11.0'
-        - 'nick-fields/retry@v3.0.2'
-        - 'stefanzweifel/git-auto-commit-action@v5.2.0'
+        - 'dawidd6/action-send-mail@v3.12.0'
+        - 'nick-fields/retry@v4.0.0'
+        - 'stefanzweifel/git-auto-commit-action@v7.2.1'
     '.github/workflows/sql_tips.yml':
-        - 'actions/checkout@v4.4.0'
+        - 'actions/checkout@v7.0.1'
         - 'astral-sh/setup-uv@v10.4.0'
-        - 'dawidd6/action-send-mail@v3.11.0'
-        - 'nick-fields/retry@v3.0.2'
-        - 'stefanzweifel/git-auto-commit-action@v5.2.0'
+        - 'dawidd6/action-send-mail@v3.12.0'
+        - 'nick-fields/retry@v4.0.0'
+        - 'stefanzweifel/git-auto-commit-action@v7.2.1'
 dependencies:
-    'actions/checkout@v4.4.0':
-        ref: 'v4.4.0'
-        commit: 'sha1-11d5960a326750d5838078e36cf38b85af677262'
+    'actions/checkout@v7.0.1':
+        ref: 'v7.0.1'
+        commit: 'sha1-3d3c42e5aac5ba805825da76410c181273ba90b1'
         owner_id: 44036562
         repo_id: 197814629
     'astral-sh/setup-uv@v10.4.0':
@@ -97,18 +97,18 @@ dependencies:
         commit: 'sha1-1db35dd8eee11c5894872e0b383ae6c406cf738d'
         owner_id: 115962839
         repo_id: 846733598
-    'dawidd6/action-send-mail@v3.11.0':
-        ref: 'v3.11.0'
-        commit: 'sha1-4226df7daafa6fc901a43789c49bf7ab309066e7'
+    'dawidd6/action-send-mail@v3.12.0':
+        ref: 'v3.12.0'
+        commit: 'sha1-2cea9617b09d79a095af21254fbcb7ae95903dde'
         owner_id: 9713907
         repo_id: 222439721
-    'nick-fields/retry@v3.0.2':
-        ref: 'v3.0.2'
-        commit: 'sha1-ce71cc2ab81d554ebbe88c79ab5975992d79ba08'
+    'nick-fields/retry@v4.0.0':
+        ref: 'v4.0.0'
+        commit: 'sha1-ad984534de44a9489a53aefd81eb77f87c70dc60'
         owner_id: 46869826
         repo_id: 240192823
-    'stefanzweifel/git-auto-commit-action@v5.2.0':
-        ref: 'v5.2.0'
-        commit: 'sha1-b863ae1933cb653a53c021fe36dbb774e1fb9403'
+    'stefanzweifel/git-auto-commit-action@v7.2.1':
+        ref: 'v7.2.1'
+        commit: 'sha1-d0b01107b5db882071f96de5dd4b54961ea93f4c'
         owner_id: 1080923
         repo_id: 191163758

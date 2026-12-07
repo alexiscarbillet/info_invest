@@ -12,7 +12,7 @@ jobs:
       contents: write
     steps:
       - name: Checkout Repo
-        uses: actions/checkout@v4.4.0
+        uses: actions/checkout@v7.0.1
 
       - name: Set up uv
         uses: astral-sh/setup-uv@v10.4.0
@@ -23,7 +23,7 @@ jobs:
         run: uv sync --locked
 
       - name: Check for new CVEs
-        uses: nick-fields/retry@v3.0.2
+        uses: nick-fields/retry@v4.0.0
         with:
           timeout_minutes: 5
           max_attempts: 3
@@ -43,14 +43,14 @@ jobs:
 
       - name: Commit tracked CVE history
         if: steps.check_cve.outputs.has_cves == 'true'
-        uses: stefanzweifel/git-auto-commit-action@v5.2.0
+        uses: stefanzweifel/git-auto-commit-action@v7.2.1
         with:
           commit_message: "Update tracked CVE alerts and history"
           file_pattern: 'cve_alerts.md data/history.json'
 
       - name: Send CVE alert email
         if: steps.check_cve.outputs.has_cves == 'true'
-        uses: dawidd6/action-send-mail@v3.11.0
+        uses: dawidd6/action-send-mail@v3.12.0
         with:
           server_address: smtp.gmail.com
           server_port: 465
