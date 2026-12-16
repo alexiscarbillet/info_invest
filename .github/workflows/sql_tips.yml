@@ -1,7 +1,6 @@
 name: Weekly SQL Tips
 on:
-  schedule:
-    - cron: '0 17 * * 1'  # Every Monday at 17:00 UTC
+  # Started by newsletter_scheduler.yml; the sending time is in scheduler.py.
   workflow_dispatch:
 
 jobs:
@@ -46,6 +45,6 @@ jobs:
           password: ${{ secrets.EMAIL_PASSWORD }}
           subject: "🗃️ Weekly SQL Tips"
           to: ${{ secrets.EMAIL_USERNAME }}
-          from: "Gemini SQL Mentor"
+          from: "Gemini SQL Mentor <${{ secrets.EMAIL_USERNAME }}>"
           convert_markdown: true
           html_body: file://sql_tips.md

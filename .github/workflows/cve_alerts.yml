@@ -1,8 +1,7 @@
 name: Daily CVE Alerts
 
 on:
-  schedule:
-    - cron: '0 14 * * *'
+  # Started by newsletter_scheduler.yml; the sending time is in scheduler.py.
   workflow_dispatch:
 
 jobs:
@@ -58,6 +57,6 @@ jobs:
           password: ${{ secrets.EMAIL_PASSWORD }}
           subject: "Daily CVE Alert: homelab stack"
           to: ${{ secrets.EMAIL_USERNAME }}
-          from: "CVE Alerts Monitor"
+          from: "CVE Alerts Monitor <${{ secrets.EMAIL_USERNAME }}>"
           convert_markdown: true
           html_body: file://cve_alerts.md

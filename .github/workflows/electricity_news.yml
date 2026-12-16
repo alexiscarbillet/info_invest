@@ -1,7 +1,6 @@
 name: Weekly Electricity & Electronics
 on:
-  schedule:
-    - cron: '0 7 * * 6'  # Every Saturday at 10:00 UTC
+  # Started by newsletter_scheduler.yml; the sending time is in scheduler.py.
   workflow_dispatch:
 
 jobs:
@@ -46,6 +45,6 @@ jobs:
           password: ${{ secrets.EMAIL_PASSWORD }}
           subject: "⚡ Electricity & Logic: Saturday Deep Dive"
           to: ${{ secrets.EMAIL_USERNAME }}
-          from: "Gemini Electricity Tutor"
+          from: "Gemini Electricity Tutor <${{ secrets.EMAIL_USERNAME }}>"
           convert_markdown: true
           html_body: file://electricity_report.md

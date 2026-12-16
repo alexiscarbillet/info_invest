@@ -146,6 +146,18 @@ Generated content is written to files such as:
 - `cve_alerts.md`
 - other report outputs depending on the generator
 
+## Email schedule
+
+`newsletter_scheduler.yml` checks every 30 minutes and starts the newsletters that are due, between 7:30 and 21:00 Toronto time. GitHub can delay or skip checks, so an email may arrive later than planned, but not at night. Change the times in `scheduler.py`.
+
+| Time (Toronto) | Newsletter |
+| --- | --- |
+| 7:30 | Canada news (daily) |
+| 10:00 | CVE alerts (daily) |
+| 12:30 | Cloud (Mon), Network (Tue), CNCF (Wed), AI (Thu), Hardware (Fri), Electricity (Sat), Linux (Sun) |
+| 14:30 | Canada and Quebec law (2nd of the month) |
+| 16:30 | SQL (Mon), Bash (Wed), Python (Thu) |
+
 ## Testing
 
 The project uses `unittest`-style tests in the `tests/` folder.

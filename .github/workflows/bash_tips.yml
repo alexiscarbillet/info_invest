@@ -1,7 +1,6 @@
 name: Weekly Bash Tips
 on:
-  schedule:
-    - cron: '0 17 * * 3'  # Every Wednesday at 17:00 UTC
+  # Started by newsletter_scheduler.yml; the sending time is in scheduler.py.
   workflow_dispatch:
 
 jobs:
@@ -46,6 +45,6 @@ jobs:
           password: ${{ secrets.EMAIL_PASSWORD }}
           subject: "🐚 Weekly Bash Tips"
           to: ${{ secrets.EMAIL_USERNAME }}
-          from: "Gemini Bash Coach"
+          from: "Gemini Bash Coach <${{ secrets.EMAIL_USERNAME }}>"
           convert_markdown: true
           html_body: file://bash_tips.md

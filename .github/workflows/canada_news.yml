@@ -1,8 +1,7 @@
 name: Daily Canada News
 
 on:
-  schedule:
-    - cron: '0 12 * * *'
+  # Started by newsletter_scheduler.yml; the sending time is in scheduler.py.
   workflow_dispatch:
 
 jobs:
@@ -47,6 +46,6 @@ jobs:
           password: ${{ secrets.EMAIL_PASSWORD }}
           subject: "Canada Daily News"
           to: ${{ secrets.EMAIL_ADDITIONAL_RECIPIENT && format('{0},{1}', secrets.EMAIL_USERNAME, secrets.EMAIL_ADDITIONAL_RECIPIENT) || secrets.EMAIL_USERNAME }}
-          from: "Canada Daily News"
+          from: "Canada Daily News <${{ secrets.EMAIL_USERNAME }}>"
           convert_markdown: true
           html_body: file://canada_news.md
