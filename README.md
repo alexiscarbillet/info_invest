@@ -30,7 +30,6 @@ The CLI exposes these generator names:
 - `canada_news`
 - `canada_law_news`
 - `cve_alerts`
-- `nasdaq_watch`: the Nasdaq-100's top 50 of the year and bottom 20 of the day (`stocks_to_watch.md`, every weekday after the US close; no API key)
 - `all`
 
 ## Repository layout
@@ -52,16 +51,12 @@ info_invest/
 │   ├── electricity.py
 │   ├── hardware.py
 │   ├── linux.py
-│   ├── nasdaq.py              # Nasdaq-100 stocks to watch (Wikipedia + Yahoo Finance)
 │   ├── network.py
 │   ├── python.py
 │   └── sql.py
 ├── data/
 │   └── history.json           # persisted topic history
 ├── tests/                     # unittest coverage for key generators
-├── canada_news.md             # generated Canada briefing example
-├── cve_alerts.md              # generated CVE alert example
-├── stocks_to_watch.md         # generated Nasdaq-100 list, updated every weekday
 ├── pyproject.toml / uv.lock   # dependencies; uv.lock pins exact versions with hashes
 ├── migrate_to_json.py         # data migration helper
 └── README.md
@@ -114,7 +109,6 @@ Run a single generator:
 ```bash
 uv run python cli.py canada_news
 uv run python cli.py cve_alerts
-uv run python cli.py nasdaq_watch
 ```
 
 Run multiple generators in one call:
@@ -145,6 +139,8 @@ Generated content is written to files such as:
 - `canada_news.md`
 - `cve_alerts.md`
 - other report outputs depending on the generator
+
+These Markdown files are git-ignored. In GitHub Actions they stay inside the run: each workflow emails the report and shows it in the run summary, and only `data/history.json` is committed back.
 
 ## Email schedule
 

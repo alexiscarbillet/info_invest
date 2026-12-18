@@ -31,11 +31,14 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GOOGLE_GENAI_API_VERSION: v1beta
 
-      - name: Commit generated briefing
+      - name: Commit History
         uses: stefanzweifel/git-auto-commit-action@v7.2.1
         with:
-          commit_message: "Update daily Canada news"
-          file_pattern: 'canada_news.md data/history.json'
+          commit_message: "Update History"
+          file_pattern: 'data/history.json'
+
+      - name: Show the report in the run summary
+        run: cat canada_news.md >> "$GITHUB_STEP_SUMMARY"
 
       - name: Send Canada news email
         uses: dawidd6/action-send-mail@v24

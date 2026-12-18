@@ -30,11 +30,14 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GOOGLE_GENAI_API_VERSION: v1beta
 
-      - name: Commit generated newsletter
+      - name: Commit History
         uses: stefanzweifel/git-auto-commit-action@v7.2.1
         with:
-          commit_message: "Update monthly Canada and Quebec law newsletter"
-          file_pattern: 'canada_law_news.md data/history.json'
+          commit_message: "Update History"
+          file_pattern: 'data/history.json'
+
+      - name: Show the report in the run summary
+        run: cat canada_law_news.md >> "$GITHUB_STEP_SUMMARY"
 
       - name: Send newsletter email
         uses: dawidd6/action-send-mail@v24

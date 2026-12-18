@@ -40,12 +40,16 @@ jobs:
             echo "has_cves=false" >> "$GITHUB_OUTPUT"
           fi
 
-      - name: Commit tracked CVE history
+      - name: Commit CVE history
         if: steps.check_cve.outputs.has_cves == 'true'
         uses: stefanzweifel/git-auto-commit-action@v7.2.1
         with:
-          commit_message: "Update tracked CVE alerts and history"
-          file_pattern: 'cve_alerts.md data/history.json'
+          commit_message: "Update CVE history"
+          file_pattern: 'data/history.json'
+
+      - name: Show the report in the run summary
+        if: steps.check_cve.outputs.has_cves == 'true'
+        run: cat cve_alerts.md >> "$GITHUB_STEP_SUMMARY"
 
       - name: Send CVE alert email
         if: steps.check_cve.outputs.has_cves == 'true'

@@ -1,6 +1,10 @@
 # Ignore generated report files
 *_report.md
 weekly_newsletter.md
+*_tips.md
+canada_news.md
+canada_law_news.md
+cve_alerts.md
 
 # Python cache
 __pycache__/
