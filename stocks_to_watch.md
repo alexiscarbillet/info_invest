@@ -1,83 +1,83 @@
 # Nasdaq-100: stocks to watch
 
-_Closing prices of Tuesday December 15, 2026. 101 index members, prices adjusted for splits and dividends (Yahoo Finance). Updated every weekday after the US close. Not investment advice._
+_Closing prices of Thursday December 17, 2026. 101 index members, prices adjusted for splits and dividends (Yahoo Finance). Updated every weekday after the US close. Not investment advice._
 
 ## Top 50 of 2026 (year to date)
 
 | # | Ticker | Company | Year to date | Today | Close |
 |---:|---|---|---:|---:|---:|
-| 1 | MRNA | Moderna | +641.4 % | -3.8 % | 218.63 |
-| 2 | SNDK | Sandisk | +177.2 % | -4.6 % | 82.25 |
-| 3 | MU | Micron Technology | +160.6 % | +0.5 % | 743.26 |
-| 4 | PANW | Palo Alto Networks | +138.7 % | +2.2 % | 439.64 |
-| 5 | FTNT | Fortinet | +116.1 % | +1.9 % | 171.60 |
-| 6 | CRWD | CrowdStrike | +97.8 % | +1.9 % | 231.75 |
-| 7 | AMD | Advanced Micro Devices | +94.1 % | +1.8 % | 415.79 |
-| 8 | STX | Seagate Technology | +86.0 % | -2.9 % | 510.69 |
-| 9 | WDC | Western Digital | +82.1 % | -0.7 % | 313.16 |
-| 10 | MRVL | Marvell Technology | +75.8 % | +1.1 % | 149.16 |
-| 11 | LITE | Lumentum | +58.8 % | +1.8 % | 585.28 |
-| 12 | CSCO | Cisco | +56.6 % | -0.5 % | 118.44 |
-| 13 | TXN | Texas Instruments | +52.6 % | -1.1 % | 259.04 |
-| 14 | AMGN | Amgen | +45.5 % | -2.3 % | 464.08 |
-| 15 | ARM | Arm Holdings | +43.1 % | +3.0 % | 156.44 |
-| 16 | MPWR | Monolithic Power Systems | +42.0 % | -0.6 % | 1,280.33 |
-| 17 | INTC | Intel | +39.1 % | -1.0 % | 51.32 |
-| 18 | DDOG | Datadog | +37.5 % | +6.3 % | 187.03 |
-| 19 | ABNB | Airbnb | +32.7 % | -3.0 % | 180.12 |
-| 20 | CCEP | Coca-Cola Europacific Partners | +32.5 % | +0.5 % | 117.29 |
-| 21 | REGN | Regeneron Pharmaceuticals | +31.6 % | -2.3 % | 1,010.46 |
-| 22 | CSX | CSX Corporation | +31.2 % | -1.8 % | 47.01 |
-| 23 | FAST | Fastenal | +30.6 % | -1.0 % | 51.32 |
-| 24 | MAR | Marriott International | +29.3 % | -2.8 % | 398.01 |
-| 25 | GILD | Gilead Sciences | +28.7 % | -2.8 % | 154.43 |
-| 26 | SBUX | Starbucks | +25.1 % | -1.5 % | 102.90 |
-| 27 | COST | Costco | +21.3 % | -2.4 % | 1,011.81 |
-| 28 | AAPL | Apple Inc. | +21.0 % | -1.5 % | 327.68 |
-| 29 | MDLZ | Mondelez International | +20.7 % | +0.5 % | 63.32 |
-| 30 | ADI | Analog Devices | +20.6 % | -1.1 % | 323.19 |
-| 31 | ADP | Automatic Data Processing | +20.2 % | -2.5 % | 300.71 |
-| 32 | ASML | ASML Holding | +19.6 % | +0.0 % | 1,271.99 |
-| 33 | KDP | Keurig Dr Pepper | +19.0 % | -2.0 % | 32.30 |
-| 34 | CTAS | Cintas | +16.3 % | -1.8 % | 216.53 |
-| 35 | LIN | Linde plc | +15.9 % | -2.6 % | 487.88 |
-| 36 | DXCM | DexCom | +15.7 % | -1.0 % | 76.76 |
-| 37 | VRTX | Vertex Pharmaceuticals | +14.7 % | -1.8 % | 519.85 |
-| 38 | AMAT | Applied Materials | +13.5 % | -2.4 % | 290.13 |
-| 39 | NXPI | NXP Semiconductors | +13.2 % | +0.5 % | 241.66 |
-| 40 | MNST | Monster Beverage | +13.2 % | +1.1 % | 43.40 |
-| 41 | ALAB | Astera Labs | +12.9 % | +1.9 % | 187.80 |
-| 42 | TER | Teradyne | +12.8 % | -1.0 % | 217.92 |
-| 43 | FANG | Diamondback Energy | +10.9 % | -1.8 % | 162.85 |
-| 44 | KLAC | KLA Corporation | +9.8 % | -1.9 % | 132.71 |
-| 45 | WMT | Walmart | +8.9 % | -1.8 % | 120.36 |
-| 46 | AMZN | Amazon | +8.7 % | -1.0 % | 250.87 |
-| 47 | AEP | American Electric Power | +8.2 % | -1.5 % | 121.02 |
-| 48 | HON | Honeywell Technologies | +8.0 % | -3.1 % | 217.28 |
-| 49 | ROST | Ross Stores | +7.8 % | -0.2 % | 192.51 |
-| 50 | XEL | Xcel Energy | +6.8 % | +0.2 % | 77.13 |
+| 1 | MRNA | Moderna | +720.8 % | +9.6 % | 242.05 |
+| 2 | SNDK | Sandisk | +225.4 % | +4.9 % | 96.55 |
+| 3 | MU | Micron Technology | +201.5 % | +7.2 % | 859.81 |
+| 4 | PANW | Palo Alto Networks | +153.0 % | +2.4 % | 465.99 |
+| 5 | AMD | Advanced Micro Devices | +136.8 % | +11.6 % | 507.18 |
+| 6 | STX | Seagate Technology | +129.8 % | +11.1 % | 630.78 |
+| 7 | FTNT | Fortinet | +126.0 % | +3.1 % | 179.48 |
+| 8 | WDC | Western Digital | +121.0 % | +9.3 % | 380.03 |
+| 9 | MRVL | Marvell Technology | +108.3 % | +11.0 % | 176.68 |
+| 10 | CRWD | CrowdStrike | +105.7 % | +2.5 % | 241.10 |
+| 11 | LITE | Lumentum | +89.8 % | +10.9 % | 699.42 |
+| 12 | ARM | Arm Holdings | +76.2 % | +12.8 % | 192.60 |
+| 13 | TXN | Texas Instruments | +71.3 % | +6.4 % | 290.88 |
+| 14 | MPWR | Monolithic Power Systems | +70.8 % | +11.4 % | 1,539.97 |
+| 15 | CSCO | Cisco | +65.6 % | +4.2 % | 125.22 |
+| 16 | INTC | Intel | +58.8 % | +9.2 % | 58.59 |
+| 17 | AMGN | Amgen | +48.0 % | +1.1 % | 471.95 |
+| 18 | DDOG | Datadog | +48.0 % | +8.0 % | 201.23 |
+| 19 | ALAB | Astera Labs | +42.9 % | +14.7 % | 237.81 |
+| 20 | ADI | Analog Devices | +35.4 % | +7.0 % | 362.86 |
+| 21 | ABNB | Airbnb | +34.4 % | +0.1 % | 182.45 |
+| 22 | REGN | Regeneron Pharmaceuticals | +33.3 % | +0.1 % | 1,023.72 |
+| 23 | TER | Teradyne | +32.1 % | +7.4 % | 255.20 |
+| 24 | CCEP | Coca-Cola Europacific Partners | +32.0 % | -0.4 % | 116.86 |
+| 25 | FAST | Fastenal | +32.0 % | +1.2 % | 51.84 |
+| 26 | CSX | CSX Corporation | +31.8 % | +0.8 % | 47.20 |
+| 27 | ASML | ASML Holding | +31.3 % | +5.0 % | 1,396.20 |
+| 28 | MAR | Marriott International | +29.3 % | +0.6 % | 398.22 |
+| 29 | GILD | Gilead Sciences | +28.9 % | -0.4 % | 154.56 |
+| 30 | NXPI | NXP Semiconductors | +27.8 % | +8.0 % | 272.76 |
+| 31 | AMAT | Applied Materials | +27.7 % | +7.1 % | 326.57 |
+| 32 | KLAC | KLA Corporation | +25.2 % | +7.4 % | 151.30 |
+| 33 | SBUX | Starbucks | +25.0 % | +2.2 % | 102.78 |
+| 34 | ADP | Automatic Data Processing | +22.6 % | +0.5 % | 306.51 |
+| 35 | COST | Costco | +22.3 % | +0.6 % | 1,019.70 |
+| 36 | NBIS | Nebius Group | +22.3 % | +9.6 % | 102.34 |
+| 37 | AAPL | Apple Inc. | +21.3 % | +0.7 % | 328.73 |
+| 38 | CTAS | Cintas | +21.0 % | +3.6 % | 225.39 |
+| 39 | KDP | Keurig Dr Pepper | +20.8 % | +1.4 % | 32.78 |
+| 40 | DXCM | DexCom | +19.8 % | +2.1 % | 79.50 |
+| 41 | MDLZ | Mondelez International | +19.4 % | +0.0 % | 62.62 |
+| 42 | LRCX | Lam Research | +17.2 % | +8.0 % | 199.65 |
+| 43 | LIN | Linde plc | +16.9 % | +0.9 % | 492.24 |
+| 44 | VRTX | Vertex Pharmaceuticals | +16.5 % | +2.2 % | 528.35 |
+| 45 | MNST | Monster Beverage | +14.3 % | -0.3 % | 43.81 |
+| 46 | FANG | Diamondback Energy | +13.4 % | +2.4 % | 166.49 |
+| 47 | AVGO | Broadcom | +13.0 % | +7.9 % | 389.05 |
+| 48 | AMZN | Amazon | +12.4 % | +3.7 % | 259.43 |
+| 49 | ROST | Ross Stores | +10.9 % | +0.1 % | 198.21 |
+| 50 | AEP | American Electric Power | +10.4 % | +1.7 % | 123.54 |
 
 ## Bottom 20 of the day
 
 | # | Ticker | Company | Today | Year to date | Close |
 |---:|---|---|---:|---:|---:|
-| 1 | ORLY | O'Reilly Automotive | -4.6 % | -5.9 % | 85.83 |
-| 2 | SNDK | Sandisk | -4.6 % | +177.2 % | 82.25 |
-| 3 | TRI | Thomson Reuters | -4.3 % | -21.0 % | 99.74 |
-| 4 | ADSK | Autodesk | -4.0 % | -26.7 % | 216.88 |
-| 5 | MSTR | MicroStrategy | -3.9 % | -62.6 % | 56.76 |
-| 6 | MRNA | Moderna | -3.8 % | +641.4 % | 218.63 |
-| 7 | NVDA | Nvidia | -3.6 % | -35.8 % | 119.22 |
-| 8 | ADBE | Adobe Inc. | -3.3 % | -43.4 % | 198.12 |
-| 9 | BKNG | Booking Holdings | -3.2 % | -30.9 % | 146.51 |
-| 10 | HON | Honeywell Technologies | -3.1 % | +8.0 % | 217.28 |
-| 11 | ABNB | Airbnb | -3.0 % | +32.7 % | 180.12 |
-| 12 | STX | Seagate Technology | -2.9 % | +86.0 % | 510.69 |
-| 13 | MAR | Marriott International | -2.8 % | +29.3 % | 398.01 |
-| 14 | GILD | Gilead Sciences | -2.8 % | +28.7 % | 154.43 |
-| 15 | PCAR | Paccar | -2.7 % | -4.3 % | 103.54 |
-| 16 | PAYX | Paychex | -2.7 % | -0.9 % | 106.38 |
-| 17 | DASH | DoorDash | -2.6 % | -25.9 % | 167.88 |
-| 18 | LIN | Linde plc | -2.6 % | +15.9 % | 487.88 |
-| 19 | ADP | Automatic Data Processing | -2.5 % | +20.2 % | 300.71 |
-| 20 | PYPL | PayPal | -2.5 % | -8.1 % | 53.05 |
+| 1 | FER | Ferrovial | -2.5 % | -4.6 % | 60.05 |
+| 2 | SHOP | Shopify | -1.0 % | +3.5 % | 166.63 |
+| 3 | CPRT | Copart | -0.8 % | -16.8 % | 32.57 |
+| 4 | GEHC | GE HealthCare | -0.6 % | -6.3 % | 76.73 |
+| 5 | GILD | Gilead Sciences | -0.4 % | +28.9 % | 154.56 |
+| 6 | CCEP | Coca-Cola Europacific Partners | -0.4 % | +32.0 % | 116.86 |
+| 7 | MNST | Monster Beverage | -0.3 % | +14.3 % | 43.81 |
+| 8 | PDD | PDD Holdings | -0.3 % | -23.9 % | 86.29 |
+| 9 | CMCSA | Comcast | -0.2 % | -3.9 % | 25.54 |
+| 10 | ROP | Roper Technologies | +0.0 % | +1.0 % | 445.42 |
+| 11 | MDLZ | Mondelez International | +0.0 % | +19.4 % | 62.62 |
+| 12 | ROST | Ross Stores | +0.1 % | +10.9 % | 198.21 |
+| 13 | REGN | Regeneron Pharmaceuticals | +0.1 % | +33.3 % | 1,023.72 |
+| 14 | ABNB | Airbnb | +0.1 % | +34.4 % | 182.45 |
+| 15 | PCAR | Paccar | +0.2 % | -4.6 % | 103.26 |
+| 16 | PEP | PepsiCo | +0.3 % | -1.0 % | 136.47 |
+| 17 | TRI | Thomson Reuters | +0.3 % | -21.4 % | 99.24 |
+| 18 | APP | AppLovin | +0.4 % | -33.2 % | 450.08 |
+| 19 | ADP | Automatic Data Processing | +0.5 % | +22.6 % | 306.51 |
+| 20 | WMT | Walmart | +0.6 % | +8.7 % | 120.12 |
