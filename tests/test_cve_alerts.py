@@ -30,7 +30,12 @@ class MatchTest(unittest.TestCase):
         self.assertEqual(name_of(cve("CVE-2", "x", references=["https://github.com/argoproj/argo-cd/security/advisories/GHSA-x"])), "Argo CD")
         self.assertEqual(name_of(cve("CVE-3", "x", references=["https://github.com/VictoriaMetrics/VictoriaLogs/pull/1"])),
                          "VictoriaMetrics / Logs / Traces")
-        self.assertEqual(name_of(cve("CVE-4", "A flaw in Ollama allows path traversal")), "Ollama")
+        self.assertEqual(name_of(cve("CVE-4", "A flaw in Dex allows a crafted connector request to bypass login")), "Dex")
+        self.assertEqual(name_of(cve("CVE-12", "x", cpes=["php:php"])), "PHP")
+        self.assertEqual(name_of(cve("CVE-13", "x", references=["https://github.com/symfony/symfony/security/advisories/GHSA-x"])),
+                         "Symfony / Twig / API Platform")
+        self.assertEqual(name_of(cve("CVE-14", "x", references=["https://github.com/enix/x509-certificate-exporter/pull/1"])),
+                         "Exporters and sidecars")
         self.assertEqual(name_of(cve("CVE-5", "kubelet in Kubernetes before 1.33 mounts ...")), "Kubernetes")
         self.assertEqual(name_of(cve("CVE-6", "x", references=["https://nodejs.org/en/blog/vulnerability/may-2026-security-releases"])),
                          "Node.js")
@@ -51,6 +56,12 @@ class MatchTest(unittest.TestCase):
             "HAXcms Node.js 25.0.0 before 26.11.0 contains a stored cross-site scripting vulnerability",
             "The salt-ssh option filter that blocks ProxyCommand used a case-sensitive check, but OpenSSH treats option names",
             "LaraDashboard through 1.5.2 contains a server-side request forgery in OllamaUrlValidator for Ollama hosts",
+            # No longer run: Ollama and Mealie left the homelab.
+            "A flaw in Ollama allows path traversal",
+            "Mealie before 3.1 allows SSRF via recipe import",
+            # Any PHP project, not PHP itself.
+            "SQL injection in PHP Online Shopping System 1.0 via the id parameter",
+            "A flaw was found in the Ansible Automation Platform (AAP) gateway.",
             "Nginx Proxy Manager before 2.17.0 contains an authentication bypass vulnerability",
             "NGINX Unit 1.29.0 through 1.35.0 contain an OS command injection vulnerability",
             "Tinyauth from 5.0.5 until 5.2.0: the /api/auth/nginx endpoint trusts forwarded headers",
@@ -58,6 +69,7 @@ class MatchTest(unittest.TestCase):
         ):
             self.assertIsNone(name_of(cve("CVE-9", text)), text)
         self.assertIsNone(name_of(cve("CVE-9", "x", references=["https://github.com/someone/argo-cd-fork"])))
+        self.assertIsNone(name_of(cve("CVE-9", "x", references=["https://github.com/symfony/ux/security/advisories/GHSA-x"])))
 
     def test_every_technology_has_a_signal(self):
         for t in STACK:

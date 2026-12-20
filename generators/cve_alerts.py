@@ -55,10 +55,11 @@ def tech(name, group, words="", cpes=(), repos=(), sites=()) -> Technology:
 # Priority order: a CVE matching several technologies is listed under the first.
 STACK: List[Technology] = [
     # Cluster
-    tech("K3s", "Cluster", subject(r"K3s"), ["k3s:k3s", "suse:k3s", "rancher:k3s"], ["k3s-io/k3s"]),
+    tech("K3s", "Cluster", subject(r"K3s"), ["k3s:k3s", "suse:k3s", "rancher:k3s"],
+         ["k3s-io/k3s", "rancher/local-path-provisioner", "k3s-io/klipper-lb", "k3s-io/klipper-helm"]),
     tech("Kubernetes", "Cluster", subject(r"Kubernetes|kube-apiserver|kubelet|kube-proxy|kubectl"),
          ["kubernetes:kubernetes", "kubernetes:kubelet", "kubernetes:kubectl", "kubernetes:apiserver"],
-         ["kubernetes/kubernetes"]),
+         ["kubernetes/kubernetes", "kubernetes/kube-state-metrics", "kubernetes-sigs/metrics-server"]),
     tech("containerd", "Cluster", subject(r"containerd"), ["linuxfoundation:containerd", "containerd:containerd"],
          ["containerd/containerd"]),
     tech("runc", "Cluster", subject(r"runc"), ["linuxfoundation:runc"], ["opencontainers/runc"]),
@@ -82,6 +83,10 @@ STACK: List[Technology] = [
     tech("Argo Workflows", "GitOps", subject(r"Argo Workflows"), ["argoproj:argo_workflows", "linuxfoundation:argo_workflows"],
          ["argoproj/argo-workflows"]),
     tech("Sealed Secrets", "GitOps", subject(r"Sealed[ -]Secrets"), ["bitnami:sealed_secrets"], ["bitnami-labs/sealed-secrets"]),
+    # Argo CD's own cache; nothing else uses Redis.
+    tech("Redis", "GitOps", subject(r"Redis"), ["redis:redis", "redislabs:redis"], ["redis/redis"]),
+    # Sign-in to Argo CD (certificate authproxy connector).
+    tech("Dex", "GitOps", subject(r"Dex"), ["linuxfoundation:dex", "dexidp:dex"], ["dexidp/dex"]),
     # Observability
     tech("VictoriaMetrics / Logs / Traces", "Observability", subject(r"Victoria(?:Metrics|Logs|Traces)"),
          ["victoriametrics:victoriametrics"], ["VictoriaMetrics/"]),
@@ -91,14 +96,14 @@ STACK: List[Technology] = [
          subject(r"Prometheus|Alertmanager|node_exporter|blackbox_exporter"),
          ["prometheus:prometheus", "prometheus:alertmanager", "prometheus:node_exporter"], ["prometheus/"]),
     tech("OpenTelemetry", "Observability", subject(r"OpenTelemetry"), [], ["open-telemetry/"]),
+    tech("ntfy", "Observability", subject(r"ntfy"), ["heckel:ntfy", "binwiederhier:ntfy"], ["binwiederhier/ntfy"]),
+    # Small cluster tools, matched by their repository only.
+    tech("Exporters and sidecars", "Observability", "", [],
+         ["enix/x509-certificate-exporter", "staslevchenko/kent", "kiwigrid/k8s-sidecar"]),
     # Security
     tech("Falco", "Security", subject(r"Falco(?:sidekick)?"), ["sysdig:falco", "falco:falco"], ["falcosecurity/"]),
     tech("Tetragon", "Security", subject(r"Tetragon"), [], ["cilium/tetragon"]),
     tech("Trivy", "Security", subject(r"Trivy"), ["aquasec:trivy", "aquasecurity:trivy"], ["aquasecurity/trivy"]),
-    # AI
-    tech("Ollama", "AI", subject(r"Ollama"), ["ollama:ollama"], ["ollama/ollama"]),
-    tech("llama.cpp", "AI", subject(r"llama\.cpp"), ["ggml:llama.cpp", "ggerganov:llama.cpp"],
-         ["ggml-org/llama.cpp", "ggerganov/llama.cpp"]),
     # Apps and runtimes. Node.js and SQLite descriptions are left out: countless packages
     # "for Node.js" or products "using SQLite" have CVEs; their own CVEs carry the CPE or links.
     tech("Node.js", "Apps and runtimes", "", ["nodejs:node.js"], ["nodejs/node"],
@@ -106,9 +111,20 @@ STACK: List[Technology] = [
     tech("SQLite", "Apps and runtimes", "", ["sqlite:sqlite"], ["sqlite/sqlite"], ["sqlite.org/"]),
     tech("PostgreSQL", "Apps and runtimes", "", ["postgresql:postgresql"], ["postgres/postgres"],
          ["postgresql.org/support/security"]),
+    # PHP descriptions are left out too: "in PHP <app>" names thousands of PHP projects.
+    tech("PHP", "Apps and runtimes", "", ["php:php"], ["php/php-src"], ["php.net/"]),
+    # Inventory and Library (Koillection forks): Symfony, Twig and API Platform on FrankenPHP (Caddy).
+    tech("Symfony / Twig / API Platform", "Apps and runtimes", subject(r"Symfony|Twig|API Platform"),
+         ["sensiolabs:symfony", "symfony:symfony", "symfony:twig", "api-platform:core"],
+         # Not the whole symfony/ org: Symfony UX (live components, icons) is not used.
+         ["symfony/symfony", "twigphp/Twig", "api-platform/core"], ["symfony.com/cve-"]),
+    tech("FrankenPHP / Caddy", "Apps and runtimes", subject(r"FrankenPHP|Caddy"), ["caddyserver:caddy"],
+         ["php/frankenphp", "dunglas/frankenphp", "caddyserver/caddy"]),
+    # Base of every app image (node:24-alpine, postgres:18-alpine).
+    tech("Alpine (musl, apk-tools)", "Apps and runtimes", subject(r"Alpine Linux|apk-tools|musl(?: libc)?"),
+         ["alpinelinux:alpine_linux", "alpinelinux:apk-tools", "musl-libc:musl"], []),
     tech("Python (CPython)", "Apps and runtimes", subject(r"CPython"), ["python:python"], ["python/cpython"]),
     tech("Dashy", "Apps and runtimes", subject(r"Dashy"), ["lissy93:dashy"], ["lissy93/dashy"]),
-    tech("Mealie", "Apps and runtimes", subject(r"Mealie"), ["mealie:mealie"], ["mealie-recipes/mealie", "hay-kot/mealie"]),
     tech("Koillection", "Apps and runtimes", subject(r"Koillection"), ["koillection:koillection"],
          ["benjaminjonard/koillection"]),
     tech("chess.js / chessground", "Apps and runtimes", subject(r"chess\.js|chessground"), [],
@@ -121,6 +137,8 @@ STACK: List[Technology] = [
          ["sudo-project/sudo", "trifectatechfoundation/sudo-rs"], ["sudo.ws/security"]),
     tech("systemd", "Host", subject(r"systemd"), ["systemd_project:systemd"], ["systemd/systemd"]),
     tech("restic", "Host", subject(r"restic"), ["restic:restic"], ["restic/restic"]),
+    # ansible-core only, not Red Hat's Ansible Automation Platform.
+    tech("Ansible", "Host", subject(r"ansible-core"), ["redhat:ansible_core", "ansible:ansible"], ["ansible/ansible"]),
 ]
 GROUPS = list(dict.fromkeys(t.group for t in STACK))
 
