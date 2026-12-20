@@ -296,10 +296,11 @@
       "- Package-Power-Up | Package Management with `apt` and `dnf` (Date: 2026-11-22)",
       "- Systemd-Service-Squad | Systemd Service Management and Targets (Date: 2026-11-29)",
       "- Container-Capability-Clarity | Linux Capabilities and Privilege Escalation Prevention (Date: 2026-12-06)",
-      "- Sysctl-Sovereign | Kernel Runtime Tuning with `sysctl` (Date: 2026-12-14)"
+      "- Sysctl-Sovereign | Kernel Runtime Tuning with `sysctl` (Date: 2026-12-14)",
+      "- Namespace-Navigator | Process and Resource Isolation with Linux Namespaces (Date: 2026-12-20)"
     ],
     "created_at": "2026-08-15T17:25:25.587640",
-    "updated_at": "2026-12-14T06:53:06.978056"
+    "updated_at": "2026-12-20T20:04:43.140714"
   },
   "sql": {
     "entries": [
