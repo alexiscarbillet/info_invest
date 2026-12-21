@@ -42,7 +42,7 @@ jobs:
 
       - name: Commit CVE history
         if: steps.check_cve.outputs.has_cves == 'true'
-        uses: stefanzweifel/git-auto-commit-action@v7.2.1
+        uses: stefanzweifel/git-auto-commit-action@v7.3.1
         with:
           commit_message: "Update CVE history"
           file_pattern: 'data/history.json'
