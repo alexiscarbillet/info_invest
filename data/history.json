@@ -271,10 +271,11 @@
       "- Firewall-Access-Control | A new online educational platform, \"LearnSmart,\" is experien... (Date: 2026-11-24)",
       "- Proxy-Reverse-SecureGate | A boutique digital bank, \"VaultLine,\" needs a single public ... (Date: 2026-12-02)",
       "- VPN-Remote-SecureTunnel | A remote software engineer trying to access sensitive intern... (Date: 2026-12-08)",
-      "- Subnetting-Network-Slicing | A fast-growing regional hospital network is adding hundreds ... (Date: 2026-12-16)"
+      "- Subnetting-Network-Slicing | A fast-growing regional hospital network is adding hundreds ... (Date: 2026-12-16)",
+      "- Anycast-Global-Routing | A high-profile flash sale for a limited-edition sneaker drop... (Date: 2026-12-22)"
     ],
     "created_at": "2026-07-01T10:06:13.153355",
-    "updated_at": "2026-12-16T02:53:27.900504",
+    "updated_at": "2026-12-22T21:57:04.959956",
     "migrated_from": "network_history.txt",
     "entry_count": 1
   },
