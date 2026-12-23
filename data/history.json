@@ -1400,10 +1400,23 @@
       "CVE-2026-151727 | Symfony / Twig / API Platform | 2026-12-21",
       "CVE-2026-151732 | Symfony / Twig / API Platform | 2026-12-21",
       "CVE-2026-152711 | Symfony / Twig / API Platform | 2026-12-21",
-      "CVE-2026-152718 | Symfony / Twig / API Platform | 2026-12-21"
+      "CVE-2026-152718 | Symfony / Twig / API Platform | 2026-12-21",
+      "CVE-2026-142621 | Grafana | 2026-12-23",
+      "CVE-2026-130389 | Grafana | 2026-12-23",
+      "CVE-2026-130388 | Grafana | 2026-12-23",
+      "CVE-2026-111023 | Grafana | 2026-12-23",
+      "CVE-2026-130404 | Grafana | 2026-12-23",
+      "CVE-2026-111019 | Grafana | 2026-12-23",
+      "CVE-2026-110329 | Grafana | 2026-12-23",
+      "CVE-2026-119063 | Grafana | 2026-12-23",
+      "CVE-2026-155469 | OpenTelemetry | 2026-12-23",
+      "CVE-2026-156287 | Symfony / Twig / API Platform | 2026-12-23",
+      "CVE-2026-156288 | Symfony / Twig / API Platform | 2026-12-23",
+      "CVE-2026-156285 | Symfony / Twig / API Platform | 2026-12-23",
+      "CVE-2026-156286 | Symfony / Twig / API Platform | 2026-12-23"
     ],
     "created_at": "2026-09-13T08:24:43.694311",
-    "updated_at": "2026-12-21T19:53:46.870593"
+    "updated_at": "2026-12-23T16:41:42.017887"
   },
   "canada_law_news": {
     "entries": [
