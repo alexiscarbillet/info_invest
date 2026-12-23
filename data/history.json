@@ -349,10 +349,11 @@
       "- Here-Docs-Here-Strings | Bash Here Documents and Here Strings (Date: 2026-11-26)",
       "- Builtin-Test-Brackets-Eval | Conditional Evaluation with `[[ ]]`, `[ ]`, and `(( ))` (Date: 2026-12-03)",
       "- Safe-Eval-Indirect-Expansion | Indirect Variable Expansion and Avoiding `eval` (Date: 2026-12-10)",
-      "- Safe-Path-Traversal-Binds | Safe Directory Handling and Path Traversal with `pushd`, `popd`, and `cd` Guardrails (Date: 2026-12-17)"
+      "- Safe-Path-Traversal-Binds | Safe Directory Handling and Path Traversal with `pushd`, `popd`, and `cd` Guardrails (Date: 2026-12-17)",
+      "- Array-Slicing-And-Manipulation | Advanced Bash Array Slicing and Subsetting (Date: 2026-12-23)"
     ],
     "created_at": "2026-08-19T17:16:59.939897",
-    "updated_at": "2026-12-17T16:41:15.557732"
+    "updated_at": "2026-12-23T21:40:59.944818"
   },
   "python": {
     "entries": [
