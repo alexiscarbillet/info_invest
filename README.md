@@ -149,7 +149,7 @@ These Markdown files are git-ignored. In GitHub Actions they stay inside the run
 | Time (Toronto) | Newsletter |
 | --- | --- |
 | 7:30 | Canada news (daily) |
-| 10:00 | CVE alerts (daily) |
+| 10:00 | Critical CVE alerts (daily, only when there are any) |
 | 12:30 | Cloud (Mon), Network (Tue), CNCF (Wed), AI (Thu), Hardware (Fri), Electricity (Sat), Linux (Sun) |
 | 14:30 | Canada and Quebec law (2nd of the month) |
 | 16:30 | SQL (Mon), Bash (Wed), Python (Thu) |
