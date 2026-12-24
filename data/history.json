@@ -374,10 +374,11 @@
       "- Packaging-Python-Projects | Python Project Packaging (Date: 2026-11-27)",
       "- Descriptor-Protocol-Deep-Dive | The Python Descriptor Protocol (Custom Attribute Access) (Date: 2026-12-04)",
       "- Memory-Efficient-Streaming-Itertools | Advanced Iteration and Memory Optimization with `itertools` (Date: 2026-12-11)",
-      "- Subprocess-Process-Pool-Async-Pipelines | Subprocess Management and Safe External Command Execution (Date: 2026-12-18)"
+      "- Subprocess-Process-Pool-Async-Pipelines | Subprocess Management and Safe External Command Execution (Date: 2026-12-18)",
+      "- Async-Iterator-Pipelines | Asynchronous Iterators and Streams (Date: 2026-12-24)"
     ],
     "created_at": "2026-08-20T07:40:24.885224",
-    "updated_at": "2026-12-18T00:33:42.293806"
+    "updated_at": "2026-12-24T21:38:10.347151"
   },
   "canada_news": {
     "entries": [
