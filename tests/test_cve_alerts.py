@@ -123,24 +123,27 @@ class GeneratorTest(unittest.TestCase):
 
     @patch.object(CVEAlertsGenerator, "get_seen_cves", return_value={"CVE-2026-1000"})
     @patch.object(CVEAlertsGenerator, "fetch_recent_cves")
-    def test_collect_keeps_new_homelab_cves_only(self, mock_fetch, _seen):
+    def test_collect_keeps_new_critical_homelab_cves_only(self, mock_fetch, _seen):
         mock_fetch.return_value = [
-            cve("CVE-2026-1000", "Traefik old one", cpes=["traefik:traefik"]),
+            cve("CVE-2026-1000", "Traefik old one", cpes=["traefik:traefik"], score=9.8),
             cve("CVE-2026-2000", "Traefik low", cpes=["traefik:traefik"], score=3.1),
-            cve("CVE-2026-2001", "Traefik high", cpes=["traefik:traefik"], score=9.8),
+            cve("CVE-2026-2001", "Traefik high", cpes=["traefik:traefik"], score=8.9),
+            cve("CVE-2026-2002", "Traefik not scored yet", cpes=["traefik:traefik"]),
+            cve("CVE-2026-2003", "Traefik critical", cpes=["traefik:traefik"], score=9.0),
+            cve("CVE-2026-2004", "Traefik worst", cpes=["traefik:traefik"], score=10.0),
             cve("CVE-2026-3000", "Grafana XSS", score=6.1),
-            cve("CVE-2026-4000", "Some router firmware bug"),
+            cve("CVE-2026-4000", "Some router firmware bug", score=9.8),
         ]
         result = self.generator.collect_new_cves()
-        self.assertEqual(set(result), {"Traefik", "Grafana"})
-        self.assertEqual([c["id"] for c in result["Traefik"]], ["CVE-2026-2001", "CVE-2026-2000"])
+        self.assertEqual(set(result), {"Traefik"})
+        self.assertEqual([c["id"] for c in result["Traefik"]], ["CVE-2026-2004", "CVE-2026-2003"])
 
     @patch.object(CVEAlertsGenerator, "collect_new_cves")
     def test_generate_writes_grouped_report_and_history(self, mock_collect):
         self.generator.report_path = "test_cve_report.md"
         mock_collect.return_value = {
-            "Grafana": [{**cve("CVE-2026-3000", "Grafana XSS", score=6.1, severity="MEDIUM"), "matched_by": "description"}],
-            "K3s": [{**cve("CVE-2026-5000", "K3s token leak"), "matched_by": "project repository"}],
+            "Grafana": [{**cve("CVE-2026-3000", "Grafana RCE", score=9.1, severity="CRITICAL"), "matched_by": "description"}],
+            "K3s": [{**cve("CVE-2026-5000", "K3s token leak", score=9.8, severity="CRITICAL"), "matched_by": "project repository"}],
         }
         written = []
         with patch("builtins.open", create=True) as mock_file, \
@@ -149,7 +152,7 @@ class GeneratorTest(unittest.TestCase):
             self.assertTrue(self.generator.generate())
         output = "".join(written)
         self.assertLess(output.index("## Cluster"), output.index("## Observability"))
-        self.assertIn("[CVE-2026-3000](https://nvd.nist.gov/vuln/detail/CVE-2026-3000) **6.1 Medium**", output)
+        self.assertIn("[CVE-2026-3000](https://nvd.nist.gov/vuln/detail/CVE-2026-3000) **9.1 Critical**", output)
         self.assertIn("### K3s", output)
         self.assertEqual(mock_append.call_count, 2)
         self.assertIn("CVE-2026-5000 | K3s |", mock_append.call_args_list[0].args[1])

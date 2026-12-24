@@ -1,4 +1,4 @@
-"""Daily CVE alerts for the technologies the homelab runs.
+"""Daily critical CVE alerts for the technologies the homelab runs.
 
 Fetches every CVE that NVD published in the last week (one or a few paged requests, not one
 search per technology: NVD allows 5 requests per 30 s without a key) and matches each against
@@ -6,6 +6,8 @@ the stack below by any of three signals:
   - CPE: the affected product in NVD's configurations (vendor:product)
   - repository: a reference to the project's GitHub repository
   - description: a pattern specific enough not to catch unrelated software
+Only critical CVEs (CVSS 9.0 or higher) are reported. The others, and those NVD has not scored yet,
+are not recorded as seen: one that is rated critical later in the week is still reported.
 Already reported IDs (data/history.json) are skipped, so the week-long window only catches
 CVEs that NVD published late. Set NVD_API_KEY for the higher rate limit (optional).
 
@@ -144,13 +146,14 @@ GROUPS = list(dict.fromkeys(t.group for t in STACK))
 
 NVD_URL = "https://services.nvd.nist.gov/rest/json/cves/2.0"
 PAGE = 2000
+CRITICAL_SCORE = 9.0   # CVSS v3 and v4 both rate 9.0 to 10.0 as critical
 CPE = re.compile(r"^cpe:2\.3:[aho]:([^:]+):([^:]+):")
 KERNEL = re.compile(r"\s*In the Linux kernel\b", re.I)
 REPO = re.compile(r"github\.com/([^/\s]+)/([^/\s#?]+)", re.I)
 
 
 class CVEAlertsGenerator:
-    """Report new CVEs for the technologies the homelab runs."""
+    """Report new critical CVEs for the technologies the homelab runs."""
 
     def __init__(self, days_back: int = 7):
         self.topic = "cve_alerts"
@@ -273,11 +276,13 @@ class CVEAlertsGenerator:
         return None
 
     def collect_new_cves(self) -> Dict[str, List[Dict[str, Any]]]:
-        """New CVEs by technology name (only technologies with any), highest score first."""
+        """New critical CVEs by technology name (only technologies with any), highest score first."""
         seen = self.get_seen_cves()
         found: Dict[str, List[Dict[str, Any]]] = {}
         for cve in self.fetch_recent_cves():
             if not cve["id"] or cve["id"].upper() in seen:
+                continue
+            if (cve.get("score") or 0) < CRITICAL_SCORE:
                 continue
             hit = self.match(cve)
             if hit:
@@ -290,22 +295,22 @@ class CVEAlertsGenerator:
     # ------------------------------------------------------------------ report
 
     def generate(self) -> bool:
-        """Find new CVEs, update history, and write the markdown report."""
-        print(f"[*] Checking NVD for new CVEs affecting {len(STACK)} homelab technologies...")
+        """Find new critical CVEs, update history, and write the markdown report."""
+        print(f"[*] Checking NVD for new critical CVEs affecting {len(STACK)} homelab technologies...")
         new_cves = self.collect_new_cves()
         total_new = sum(len(items) for items in new_cves.values())
         if total_new == 0:
-            print("[INFO] No new CVEs detected since last run.")
+            print("[INFO] No new critical CVEs detected since last run.")
             if os.path.exists(self.report_path):
                 os.remove(self.report_path)
             return False
 
-        print(f"[ALERT] Found {total_new} new CVE(s)!")
+        print(f"[ALERT] Found {total_new} new critical CVE(s)!")
         date_str = self.now.date().isoformat()
         lines = [
-            f"# Homelab CVE Alerts - {date_str}",
+            f"# Homelab Critical CVE Alerts - {date_str}",
             "",
-            f"Found **{total_new}** new CVE(s) affecting the homelab stack since the previous check.",
+            f"Found **{total_new}** new critical CVE(s) affecting the homelab stack since the previous check.",
             "",
         ]
         for group in GROUPS:
@@ -322,7 +327,7 @@ class CVEAlertsGenerator:
                     lines.append(f"- [{item['id']}]({item['link']}){score} - {desc}{why}")
                     self.data_manager.append_entry(self.topic, f"{item['id']} | {name} | {date_str}")
                 lines.append("")
-        lines.append(f"_Watched: {', '.join(t.name for t in STACK)}. Linux kernel CVEs are not listed._")
+        lines.append(f"_Only critical CVEs (CVSS {CRITICAL_SCORE} or higher) are listed. Watched: {', '.join(t.name for t in STACK)}. Linux kernel CVEs are not listed._")
 
         with open(self.report_path, "w", encoding="utf-8") as f:
             f.write("\n".join(lines) + "\n")
@@ -331,7 +336,7 @@ class CVEAlertsGenerator:
 
 
 def generate_cve_alerts() -> bool:
-    """Generate the daily homelab CVE alerts report."""
+    """Generate the daily homelab critical CVE alerts report."""
     return CVEAlertsGenerator().generate()
 
 
