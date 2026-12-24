@@ -32,7 +32,7 @@ jobs:
           GOOGLE_GENAI_API_VERSION: v1beta
 
       - name: Commit History
-        uses: stefanzweifel/git-auto-commit-action@v7.2.1
+        uses: stefanzweifel/git-auto-commit-action@v7.3.1
         with:
           commit_message: "Update History"
           file_pattern: 'data/history.json'
