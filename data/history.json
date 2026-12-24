@@ -22,10 +22,11 @@
       "- Generative Adversarial Networks (GANs) | GANs are like a game between two AI networks\u2014a \"forger\" creating fakes and a \"detective\" t (Date: 2026-11-26)",
       "- Backpropagation & Gradient Descent | Backpropagation and Gradient Descent work together like a hiker blindfolded in a hilly lan (Date: 2026-12-04)",
       "- Autoencoders | Autoencoders are a clever type of neural network that learn to compress data into a tiny s (Date: 2026-12-10)",
-      "- Decision Trees & Random Forests | Decision Trees and Random Forests are intuitive, flowchart-like algorithms that make predi (Date: 2026-12-17)"
+      "- Decision Trees & Random Forests | Decision Trees and Random Forests are intuitive, flowchart-like algorithms that make predi (Date: 2026-12-17)",
+      "- K-Means Clustering | K-Means Clustering is an unsupervised machine learning algorithm that groups unlabeled dat (Date: 2026-12-24)"
     ],
     "created_at": "2026-07-01T10:06:13.138434",
-    "updated_at": "2026-12-17T20:48:33.434941",
+    "updated_at": "2026-12-24T21:34:11.260711",
     "migrated_from": "ai_history.txt",
     "entry_count": 1
   },
